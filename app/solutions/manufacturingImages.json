@@ -1,0 +1,116 @@
+{
+  "factory": [
+    {
+      "src": "/images/solutions/manufacturing/factory-campus.jpg",
+      "alt": "Aerial view of factory buildings and the surrounding landscape",
+      "caption": "Factory Campus"
+    },
+    {
+      "src": "/images/solutions/manufacturing/robotic-production-equipment.jpg",
+      "alt": "Blue robotic arms arranged along a factory production line",
+      "caption": "Robotic Production Equipment"
+    },
+    {
+      "src": "/images/solutions/manufacturing/metal-coil-processing-line.jpg",
+      "alt": "Metal coils feeding into processing equipment on the workshop floor",
+      "caption": "Metal Coil Processing Line"
+    },
+    {
+      "src": "/images/solutions/manufacturing/metal-coil-stock.jpg",
+      "alt": "Large rolls of metal sheet stored in the factory",
+      "caption": "Metal Coil Stock"
+    },
+    {
+      "src": "/images/solutions/manufacturing/drinkware-showroom.png",
+      "alt": "Shelves displaying bottles and drinkware in a wide range of colors",
+      "caption": "Drinkware Showroom"
+    },
+    {
+      "src": "/images/solutions/manufacturing/color-finished-cup-storage.png",
+      "alt": "Rows of colored cup bodies arranged on pallets beside cartons",
+      "caption": "Color-Finished Cup Storage"
+    },
+    {
+      "src": "/images/solutions/manufacturing/product-box-labeling.png",
+      "alt": "Worker applying labels to individual product boxes",
+      "caption": "Product Box Labeling"
+    },
+    {
+      "src": "/images/solutions/manufacturing/lid-production-workshop.webp",
+      "alt": "Rows of production machines and component bins in the lid workshop",
+      "caption": "Lid Production Workshop"
+    },
+    {
+      "src": "/images/solutions/manufacturing/production-machine-workshop.jpg",
+      "alt": "Factory aisle with enclosed production machines and storage crates",
+      "caption": "Production Machine Workshop"
+    },
+    {
+      "src": "/images/solutions/manufacturing/cup-body-machine-operation.png",
+      "alt": "Worker positioning a metal cup body at a production machine",
+      "caption": "Cup Body Machine Operation"
+    },
+    {
+      "src": "/images/solutions/manufacturing/bottle-body-tooling.png",
+      "alt": "Metal bottle body held upright inside production tooling",
+      "caption": "Bottle Body Tooling"
+    },
+    {
+      "src": "/images/solutions/manufacturing/cup-body-processing-equipment.png",
+      "alt": "Metal cup body positioned in processing equipment",
+      "caption": "Cup Body Processing Equipment"
+    },
+    {
+      "src": "/images/solutions/manufacturing/production-floor-overview.jpg",
+      "alt": "Overhead view of factory equipment and rows of component crates",
+      "caption": "Production Floor Overview"
+    },
+    {
+      "src": "/images/solutions/manufacturing/industrial-chamber-equipment.png",
+      "alt": "Large circular chamber doors and industrial equipment on the factory floor",
+      "caption": "Industrial Chamber Equipment"
+    },
+    {
+      "src": "/images/solutions/manufacturing/carton-storage-racks.jpg",
+      "alt": "Packed cartons stacked on tall warehouse shelving",
+      "caption": "Carton Storage Racks"
+    },
+    {
+      "src": "/images/solutions/manufacturing/component-storage-warehouse.jpg",
+      "alt": "Rows of crates and shelving used for storing production components",
+      "caption": "Component Storage Warehouse"
+    }
+  ],
+  "quality": [
+    {
+      "src": "/images/solutions/manufacturing/quality-01-spray-painting-inspection.png",
+      "alt": "Drinkware quality process: Spray Painting Inspection",
+      "caption": "Spray Painting Inspection"
+    },
+    {
+      "src": "/images/solutions/manufacturing/quality-02-metalworking-inspection.png",
+      "alt": "Drinkware quality process: Metalworking Inspection",
+      "caption": "Metalworking Inspection"
+    },
+    {
+      "src": "/images/solutions/manufacturing/quality-03-polishing-inspection.png",
+      "alt": "Drinkware quality process: Polishing Inspection",
+      "caption": "Polishing Inspection"
+    },
+    {
+      "src": "/images/solutions/manufacturing/quality-04-color-difference-check.png",
+      "alt": "Drinkware quality process: Color Difference Check",
+      "caption": "Color Difference Check"
+    },
+    {
+      "src": "/images/solutions/manufacturing/quality-05-vacuum-test.png",
+      "alt": "Drinkware quality process: Vacuum Test",
+      "caption": "Vacuum Test"
+    },
+    {
+      "src": "/images/solutions/manufacturing/quality-06-packaging-line-inspection.png",
+      "alt": "Drinkware quality process: Packaging Line Inspection",
+      "caption": "Packaging Line Inspection"
+    }
+  ]
+}

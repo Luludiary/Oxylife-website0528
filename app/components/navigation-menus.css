@@ -1,0 +1,63 @@
+
+.site-header .nav-controlled > .nav-dropdown-menu[hidden] { display: none; }
+.site-header .nav-controlled > .nav-dropdown-menu:not([hidden]) {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+.site-header .nav-controlled > .nav-dropdown-menu { top: calc(100% - 12px); }
+.site-header .nav-products { position: static; }
+.site-header .nav-products > .nav-dropdown-menu {
+  top: calc(100% - 1px);
+  width: min(1200px, calc(100% - 40px));
+  max-height: min(76vh, 590px);
+  padding: 26px 30px;
+  background: white;
+}
+.products-mega-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr minmax(220px, 1.08fr);
+  gap: clamp(16px, 4vw, 76px);
+}
+.products-mega-grid > div { min-width: 0; }
+.products-mega-grid p {
+  margin: 12px 0 8px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #626262;
+  font-size: clamp(14px, 1.4vw, 21px);
+}
+.products-mega-discover { border-top: 1px solid #ddd; }
+.products-mega-grid .products-mega-other { margin-top: 22px; }
+.site-header .products-mega-grid a {
+  padding: 6px 0;
+  font-size: clamp(15px, 1.6vw, 24px);
+  font-weight: 500;
+  line-height: 1.42;
+}
+.products-mega-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 4.4;
+  object-fit: cover;
+  border-radius: 22px;
+}
+.products-mega-feature span { display: block; margin-top: 10px; }
+@media (max-width: 980px) {
+  .site-header .main-nav { max-height: calc(100dvh - 66px); overflow-y: auto; }
+  .site-header .nav-controlled > .nav-dropdown-menu:not([hidden]) { transform: none; }
+  .site-header .nav-products > .nav-dropdown-menu {
+    width: 100%;
+    max-height: none;
+    padding: 0 0 8px 16px;
+    background: transparent;
+  }
+  .products-mega-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .products-mega-grid p { color: #b9cad8; font-size: 11px; }
+  .site-header .products-mega-grid a { font-size: 13px; }
+  .products-mega-discover { border: 0; }
+  .site-header .products-mega-feature { grid-column: 1 / -1; }
+  .products-mega-feature img { display: none; }
+}

@@ -1,12 +1,7 @@
+import { stories } from "../project-stories/stories";
 import Link from "next/link";
-import { CustomTabs } from "../components/CustomTabs";
-import { PageHero, ProcessSection, ShippingQuoteSection } from "../components/Sections";
-import {
-  ComparisonTable,
-  DirectAnswer,
-  EditorialMeta,
-  FaqSection,
-} from "../components/GeoContent";
+import { QuoteForm } from "../components/QuoteForm";
+import "./reference-layout.css";
 
 export const metadata = {
   title: "OEM/ODM Customization",
@@ -14,199 +9,376 @@ export const metadata = {
   alternates: { canonical: "/oem-odm" },
 };
 
-const engineeringGroups = [
-  {
-    title: "Metallurgy & Wall Control",
-    items: [
-      ["Forming", "Deep Drawing & Hydro-forming"],
-      ["Ultra-light", "0.20mm–0.30mm CNC"],
-      ["Heavy-Duty", "0.60mm–1.00mm Steel"],
-      ["Alloy Purity", "Virgin SUS316L / 18/8 SUS304"],
-    ],
-  },
-  {
-    title: "Vacuum Thermodynamics",
-    items: [
-      ["Vacuum", "10⁻⁴ Pa Isolation Depth"],
-      ["Sealing", "570°C Lead-Free Frit"],
-      ["Validation", "100% Infrared Imaging"],
-      ["Cycle", "Hot 12H / Cold 24H+"],
-    ],
-  },
-  {
-    title: "Precision & QA Standards",
-    items: [
-      ["Injection Tolerance", "±0.05mm"],
-      ["Coating Adhesion", "ASTM D3359 5B"],
-      ["Custom Branding", "3D UV / Precision Laser"],
-      ["Security", "FDA / LFGB / Prop 65 Safe"],
-    ],
-  },
-];
-
-const sourcingRows = [
-  ["Tooling CapEx", "$0 (100+ Ready-Stock Molds)", "$2,500–$7,000 (Body Mold) / $8k–$30k+ (Lid Injection)"],
-  ["Design Input Required", "Choose from open-stock catalog silhouettes", "AI Prompts, Hand Sketches, STP 3D CAD, or Reference Samples"],
-  ["Speed-to-Market", "15–35 Days (Rapid Launch)", "45–90 Days (Includes DFM & Tooling)"],
-  ["Minimum Order Volume", "Flexible Low MOQ: 100–1,000 Units", "Custom Production Line Run: 3,000+ Units"],
-  ["IP & Market Exclusivity", "Public Mold Base (Shared Geometry)", "100% Client-Owned Molds + NNN Legal Protection"],
-  ["CapEx Refund Policy", "N/A (No Upfront Tooling)", "100% Tooling Fee Refund @ 500,000 units"],
-];
-
-export default function OemOdmPage() {
-  const faqs = [
-    ["What is the difference between OEM and ODM here?", "OEM commonly starts from a defined buyer specification or artwork; ODM can start from an existing verified model that is adapted through approved options. Scope is confirmed per project."],
-    ["Can every component be customized?", "No. Available bodies, lids, seals, straws, colors, tooling, and packaging depend on the selected model and order configuration."],
-    ["What are the benchmark MOQ and lead-time ranges?", "The ODM benchmark is 100–1,000 units with a 15–35 day launch range. The OEM benchmark is 3,000+ units with a 45–90 day development and tooling range."],
-    ["What must be approved before production?", "The exact SKU, components, color, artwork, decoration, packaging, evidence plan, inspection criteria, and commercial order details."],
-  ];
-
+export default function Page() {
   return (
-    <main>
-      <PageHero
-        eyebrow="Custom manufacturing"
-        title="OEM/ODM Drinkware Built Around Your Brand"
-        text="From model selection to packaging, we help buyers create a coherent product line with controlled cost, quality, and production timelines."
-        image="/images/heroes/oem-odm-concept-to-production-v1.png"
-        imageAlt="Custom stainless steel drinkware prototypes progressing from material samples to finished bottles and tumblers"
-        className="oem-odm-page-hero"
-      />
-      <EditorialMeta />
-      <DirectAnswer label="Customization answer">
-        The lowest-risk path is to start from a verified model, define only the changes that create buyer value, and approve the final product, decoration, components, packaging, evidence plan, and inspection criteria as one controlled SKU.
-      </DirectAnswer>
-
-      <div id="production-process" className="oem-anchored-section">
-        <ProcessSection />
-      </div>
-
-      <section id="choose-oem-odm" className="section section-alt oem-strategy-section" aria-labelledby="oem-odm-benchmark">
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Step 1 · Choose your sourcing path</p>
-            <h2 id="oem-odm-benchmark">Strategic Matrix: OEM vs ODM Sourcing Benchmark</h2>
-            <p>Compare investment, design input, speed, MOQ, exclusivity, and refund policy before deciding how deeply to customize.</p>
+    <main className="design-oem-odm" id="top">
+      <section className="design-oem-odm-hero">
+        <div className="design-oem-odm-hero-copy">
+          <div className="design-oem-odm-crumb">
+            Home / OEM &amp; ODM
           </div>
-          <div className="oem-strategy-table-wrap">
-            <table className="oem-strategy-table">
-              <thead>
-                <tr>
-                  <th scope="col">Evaluation vector</th>
-                  <th scope="col">ODM / private-label path</th>
-                  <th scope="col">OEM / custom-development path</th>
-                </tr>
-              </thead>
-              <tbody>
-                {sourcingRows.map(([vector, odm, oem]) => (
-                  <tr key={vector}>
-                    <th scope="row">{vector}</th>
-                    <td>{odm}</td>
-                    <td>{oem}</td>
-                  </tr>
-                ))}
-              </tbody>
+          <div className="design-oem-odm-tag">
+            CUSTOM DRINKWARE DEVELOPMENT
+          </div>
+          <h1>Custom Drinkware, Built Around Your Brand.</h1><p>OEM, ODM and private-label services for stainless steel bottles, tumblers and coffee cups. From existing-model branding to new product development, we help you define, sample and manufacture a collection for your market.</p>
+          <div className="design-oem-odm-actions">
+            <a className="design-oem-odm-btn" href="#quote">Start Your Project </a><a className="design-oem-odm-btn design-oem-odm-secondary" href="#customize">Explore Customization </a>
+          </div>
+        </div>
+        <div className="design-oem-odm-photo design-oem-odm-loaded">
+          <img src="/images/heroes/oem-odm-concept-to-production-v1.png" alt="Drinkware prototypes and finished products in a development environment" fetchPriority="high" />
+        </div>
+      </section>
+      <div className="design-oem-odm-anchors">
+        <div className="design-oem-odm-wrap">
+          <a href="#paths">01 / Cooperation Models</a><a href="#customize">02 / Customization</a><a href="#process">03 / Development Process</a><a href="#engineering">04 / Engineering</a><a href="#ip">05 / IP Protection</a><a href="#faq">06 / FAQ</a>
+        </div>
+      </div>
+      <section className="design-oem-odm-section" id="paths">
+        <div className="design-oem-odm-wrap">
+          <div className="design-oem-odm-head">
+            <div>
+              <div className="design-oem-odm-tag">
+                CHOOSE YOUR PATH
+              </div>
+              <h2>Three ways to build your collection.</h2>
+            </div>
+            <p>Choose the development scope that fits your launch plan, budget and product differentiation goals.</p>
+          </div>
+          <div className="design-oem-odm-three">
+            <article className="design-oem-odm-route design-oem-odm-feature">
+              <span className="design-oem-odm-num">01 / COOPERATION MODEL</span><h3>Private Label</h3><p>Start with an existing model. Customize color, logo, compatible components and retail packaging.</p>
+              <div className="design-oem-odm-meta">
+                Best for: quicker launches and repeat orders
+              </div>
+            </article>
+            <article className="design-oem-odm-route">
+              <span className="design-oem-odm-num">02 / COOPERATION MODEL</span><h3>OEM Manufacturing</h3><p>Provide your approved drawings, specifications or reference design. We review manufacturability and produce to agreed requirements.</p>
+              <div className="design-oem-odm-meta">
+                Best for: buyers with defined specifications
+              </div>
+            </article>
+            <article className="design-oem-odm-route">
+              <span className="design-oem-odm-num">03 / COOPERATION MODEL</span><h3>ODM Development</h3><p>Start with a concept or product brief. Develop the structure, appearance, components and tooling as needed.</p>
+              <div className="design-oem-odm-meta">
+                Best for: differentiated product collections
+              </div>
+            </article>
+          </div>
+          <div className="design-oem-odm-matrix-wrap">
+            <table className="design-oem-odm-matrix">
+              <thead><tr><th>Decision factor</th><th>Existing model / private label</th><th>Custom specification or new development</th></tr></thead><tbody><tr><th>Starting point</th><td>Catalog model and branding brief</td><td>Drawings, sample, or concept brief</td></tr><tr><th>Tooling</th><td>Usually no new body mold; options vary</td><td>Quoted after design and DFM review</td></tr><tr><th>MOQ &amp; lead time</th><td>Confirmed by model, decoration and quantity</td><td>Confirmed after engineering and tooling review</td></tr><tr><th>Design rights</th><td>Existing geometry; brand artwork rights as agreed</td><td>Ownership, permitted use and exclusivity by written agreement</td></tr></tbody>
             </table>
           </div>
+          <p className="design-oem-odm-note">Commercial terms, tooling costs, refund arrangements and development timing are quoted for the specific project. No blanket commitments apply.</p>
         </div>
       </section>
-
-      <section id="define-customization" className="section">
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Step 2 · Define the product</p>
-            <h2>Choose the Right Level of Customization</h2>
-            <p>Start with a verified model, then confirm material, color, logo, components, packaging, MOQ, testing, and production timing for the order.</p>
+      <section className="design-oem-odm-section design-oem-odm-paper" id="customize">
+        <div className="design-oem-odm-wrap">
+          <div className="design-oem-odm-head">
+            <div>
+              <div className="design-oem-odm-tag">
+                CUSTOMIZATION CAPABILITIES
+              </div>
+              <h2>Make every detail yours.</h2>
+            </div>
+            <p>Build a coherent drinkware range through six connected customization decisions.</p>
           </div>
-          <CustomTabs />
-          <div className="page-grid oem-custom-summary">
-            <article className="info-card"><span className="line-icon" /><h3>Color & Finish</h3><p>Powder coating, gloss coating, gradient finishes, metallic effects, and matte texture matching.</p></article>
-            <article className="info-card"><span className="line-icon" /><h3>Logo & Graphics</h3><p>Laser engraving, screen printing, heat transfer, wraparound artwork, and premium gift presentation.</p></article>
-            <article className="info-card"><span className="line-icon" /><h3>Packaging Design</h3><p>Retail boxes, mailer packaging, kraft packaging, custom inserts, and promotional bundle planning.</p></article>
+          <div className="design-oem-odm-cap-grid">
+            <article className="design-oem-odm-cap">
+              <div className="design-oem-odm-photo design-oem-odm-loaded">
+                <img src="/images/solutions/manufacturing/bottle-body-tooling.png" alt="Bottle body tooling" loading="lazy" />
+              </div>
+              <h3>Body &amp; Mold Development</h3><p>Define shape, size, capacity and ergonomics; assess new tooling or adapt an existing platform.</p>
+              <div className="design-oem-odm-methods">
+                Existing mold · New tooling · DFM review
+              </div>
+            </article>
+            <article className="design-oem-odm-cap">
+              <div className="design-oem-odm-photo design-oem-odm-loaded">
+                <img src="/images/products/tb261101/tb261101-steel-interior.png" alt="Stainless steel tumbler interior" loading="lazy" />
+              </div>
+              <h3>Materials &amp; Construction</h3><p>Select body and component materials against intended use and market requirements.</p>
+              <div className="design-oem-odm-methods">
+                Stainless steel · Plastic · Glass · Seals
+              </div>
+            </article>
+            <article className="design-oem-odm-cap">
+              <div className="design-oem-odm-photo design-oem-odm-loaded">
+                <img src="/images/process/pick-a-model.png" alt="Existing bottle models with different lids" loading="lazy" />
+              </div>
+              <h3>Lids &amp; Accessories</h3><p>Choose compatible drinking systems, handles, straws and functional components.</p>
+              <div className="design-oem-odm-methods">
+                Flip lid · Straw lid · Carry handle
+              </div>
+            </article>
+            <article className="design-oem-odm-cap">
+              <div className="design-oem-odm-photo design-oem-odm-loaded">
+                <img src="/images/finish-powder-coating.png" alt="Powder coated drinkware finish" loading="lazy" />
+              </div>
+              <h3>Colors &amp; Surface Finishes</h3><p>Match brand colors and choose the texture, gloss and decorative treatment.</p>
+              <div className="design-oem-odm-methods">
+                Pantone matching · Powder coating · Gradient
+              </div>
+            </article>
+            <article className="design-oem-odm-cap">
+              <div className="design-oem-odm-photo design-oem-odm-loaded">
+                <img src="/images/coffee-programs/logo-methods-v2.png" alt="Drinkware logo decoration examples" loading="lazy" />
+              </div>
+              <h3>Logo &amp; Graphics</h3><p>Select a decoration process based on artwork, surface and desired appearance.</p>
+              <div className="design-oem-odm-methods">
+                Laser engraving · Screen printing · UV · Transfer
+              </div>
+            </article>
+            <article className="design-oem-odm-cap">
+              <div className="design-oem-odm-photo design-oem-odm-loaded">
+                <img src="/images/process/design-packaging-v2.png" alt="Existing custom bottle and retail packaging example" loading="lazy" />
+              </div>
+              <h3>Packaging &amp; Retail Presentation</h3><p>Develop the unit pack, insert, label and carton plan for your sales channel.</p>
+              <div className="design-oem-odm-methods">
+                Kraft box · Color box · Gift set · Insert
+              </div>
+            </article>
+          </div>
+          <div className="design-oem-odm-subhead">
+            <h3>Explore surface finishes</h3><Link className="design-oem-odm-textlink" href="/resources/stainless-steel-water-bottle-surface-finishes">View finish &amp; logo guide</Link>
+          </div>
+          <div className="design-oem-odm-finishes" id="finishes">
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-powder-coating.png" target="_blank" rel="noopener" aria-label="Enlarge Powder Coating sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-powder-coating.png" alt="Powder Coating sample on a bottle" loading="lazy" /></a>
+              <h3>Powder Coating</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-electroplating.png" target="_blank" rel="noopener" aria-label="Enlarge Electroplating sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-electroplating.png" alt="Electroplating sample on a bottle" loading="lazy" /></a>
+              <h3>Electroplating</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-hydro-dipping.png" target="_blank" rel="noopener" aria-label="Enlarge Hydro Dipping sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-hydro-dipping.png" alt="Hydro Dipping sample on a bottle" loading="lazy" /></a>
+              <h3>Hydro Dipping</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-soft-touch-coating.png" target="_blank" rel="noopener" aria-label="Enlarge Soft-Touch Coating sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-soft-touch-coating.png" alt="Soft-Touch Coating sample on a bottle" loading="lazy" /></a>
+              <h3>Soft-Touch Coating</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-rainbow-paint.png" target="_blank" rel="noopener" aria-label="Enlarge Gradient Finish sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-rainbow-paint.png" alt="Gradient Finish sample on a bottle" loading="lazy" /></a>
+              <h3>Gradient Finish</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-glitter-powder-coating.png" target="_blank" rel="noopener" aria-label="Enlarge Glitter Powder sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-glitter-powder-coating.png" alt="Glitter Powder sample on a bottle" loading="lazy" /></a>
+              <h3>Glitter Powder</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-rubber-coating.png" target="_blank" rel="noopener" aria-label="Enlarge Rubber Coating sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-rubber-coating.png" alt="Rubber Coating sample on a bottle" loading="lazy" /></a>
+              <h3>Rubber Coating</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-rhinestone-decoration.png" target="_blank" rel="noopener" aria-label="Enlarge Rhinestone sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-rhinestone-decoration.png" alt="Rhinestone sample on a bottle" loading="lazy" /></a>
+              <h3>Rhinestone</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-spray-painting.png" target="_blank" rel="noopener" aria-label="Enlarge Spray Painting sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-spray-painting.png" alt="Spray Painting sample on a bottle" loading="lazy" /></a>
+              <h3>Spray Painting</h3>
+            </article>
+            <article className="design-oem-odm-finish">
+              <a href="/images/finish-water-transfer-printing.png" target="_blank" rel="noopener" aria-label="Enlarge Water Transfer sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-water-transfer-printing.png" alt="Water Transfer sample on a bottle" loading="lazy" /></a>
+              <h3>Water Transfer</h3>
+            </article>
           </div>
         </div>
       </section>
-
-      <section className="section section-alt oem-engineering-section" aria-labelledby="engineering-specifications">
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Step 3 · Verify engineering capability</p>
-            <h2 id="engineering-specifications">Verified Technical Engineering Specifications</h2>
-            <p>Confirmed metallurgy, vacuum thermodynamics, precision, branding, and quality-assurance parameters for custom drinkware engineering.</p>
+      <section className="design-oem-odm-section design-oem-odm-dark" id="process">
+        <div className="design-oem-odm-wrap">
+          <div className="design-oem-odm-head">
+            <div>
+              <div className="design-oem-odm-tag">
+                DEVELOPMENT PROCESS
+              </div>
+              <h2>From brief to bulk production.</h2>
+            </div>
+            <p>A clear approval trail keeps your project aligned before production begins.</p>
           </div>
-          <div className="oem-engineering-grid">
-            {engineeringGroups.map((group) => (
-              <article className="oem-spec-card" key={group.title}>
-                <h3>{group.title}</h3>
-                <ul className="oem-spec-list">
-                  {group.items.map(([label, description]) => (
-                    <li key={label}>
-                      <strong>{label}:</strong> {description}
-                    </li>
-                  ))}
-                </ul>
-              </article>
+          <div className="design-oem-odm-process">
+            <article className="design-oem-odm-step">
+              <div className="design-oem-odm-n">
+                01
+              </div>
+              <h3>Project Brief</h3><p>Target market, intended use, quantity, budget and timing.</p>
+              <div className="design-oem-odm-output">
+                OUTPUT / Agreed project scope
+              </div>
+            </article>
+            <article className="design-oem-odm-step">
+              <div className="design-oem-odm-n">
+                02
+              </div>
+              <h3>Design &amp; DFM</h3><p>Model selection or design review; confirm components and tooling.</p>
+              <div className="design-oem-odm-output">
+                OUTPUT / Specification &amp; quote
+              </div>
+            </article>
+            <article className="design-oem-odm-step">
+              <div className="design-oem-odm-n">
+                03
+              </div>
+              <h3>Sample &amp; Test</h3><p>Review appearance, function, packaging and relevant testing needs.</p>
+              <div className="design-oem-odm-output">
+                OUTPUT / Approved sample
+              </div>
+            </article>
+            <article className="design-oem-odm-step">
+              <div className="design-oem-odm-n">
+                04
+              </div>
+              <h3>Bulk Production</h3><p>Produce against approved specification; inspect according to the agreed plan.</p>
+              <div className="design-oem-odm-output">
+                OUTPUT / Inspection record
+              </div>
+            </article>
+            <article className="design-oem-odm-step">
+              <div className="design-oem-odm-n">
+                05
+              </div>
+              <h3>Packing &amp; Delivery</h3><p>Confirm pack-out, carton marks and export arrangements.</p>
+              <div className="design-oem-odm-output">
+                OUTPUT / Shipping documents
+              </div>
+            </article>
+          </div>
+          <div className="design-oem-odm-process-photos">
+            <div className="design-oem-odm-photo design-oem-odm-loaded">
+              <img src="/images/process/design-packaging-v2.png" alt="Bottle and packaging sample" loading="lazy" />
+            </div>
+            <div className="design-oem-odm-photo design-oem-odm-loaded">
+              <img src="/images/process/sampling.png" alt="Laser decoration process" loading="lazy" />
+            </div>
+            <div className="design-oem-odm-photo design-oem-odm-loaded">
+              <img src="/images/process/mass-production.png" alt="Color-coated bottles in production" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="design-oem-odm-section" id="engineering">
+        <div className="design-oem-odm-wrap design-oem-odm-split">
+          <div className="design-oem-odm-photo design-oem-odm-loaded">
+            <img src="/images/solutions/manufacturing/bottle-body-tooling.png" alt="Tooling for drinkware development" loading="lazy" />
+          </div>
+          <div>
+            <div className="design-oem-odm-tag">
+              ENGINEERING &amp; QUALITY
+            </div>
+            <h2>Designed to be manufactured. Checked to be approved.</h2><p>Engineering and quality requirements are confirmed against the exact model, component set and destination market.</p>
+            <div className="design-oem-odm-checks">
+              <div className="design-oem-odm-check">
+                <strong>Material &amp; structure</strong><span>Grade, capacity, dimensions</span>
+              </div>
+              <div className="design-oem-odm-check">
+                <strong>Functional performance</strong><span>Leak or thermal test as applicable</span>
+              </div>
+              <div className="design-oem-odm-check">
+                <strong>Surface &amp; decoration</strong><span>Color, finish, artwork approval</span>
+              </div>
+              <div className="design-oem-odm-check">
+                <strong>Packaging &amp; compliance</strong><span>Test scope, sample and records</span>
+              </div>
+            </div>
+            <p><Link className="design-oem-odm-textlink" href="/quality">Explore quality &amp; compliance</Link> &nbsp; <Link className="design-oem-odm-textlink" href="/resources/custom-water-bottle-mold-tooling-moq-cost-guide">Tooling guide</Link></p>
+          </div>
+        </div>
+      </section>
+      <section className="design-oem-odm-section design-oem-odm-paper" id="ip">
+        <div className="design-oem-odm-wrap design-oem-odm-split">
+          <div>
+            <div className="design-oem-odm-tag">
+              CONFIDENTIAL DEVELOPMENT
+            </div>
+            <h2>Your design. A controlled development process.</h2><p>Agree confidentiality requirements before sharing sensitive designs. Define tooling ownership, permitted use and access in writing for each project.</p>
+            <div className="design-oem-odm-checks">
+              <div className="design-oem-odm-check">
+                <strong>Confidential intake</strong><span>Scope &amp; authorized contacts</span>
+              </div>
+              <div className="design-oem-odm-check">
+                <strong>Controlled revisions</strong><span>Design and approval records</span>
+              </div>
+              <div className="design-oem-odm-check">
+                <strong>Tooling agreement</strong><span>Ownership, storage, permitted use</span>
+              </div>
+            </div>
+          </div>
+          <div className="design-oem-odm-photo design-oem-odm-loaded">
+            <img src="/images/process/sampling.png" alt="Drinkware sample preparation" loading="lazy" />
+          </div>
+        </div>
+      </section>
+      <section className="design-oem-odm-section">
+        <div className="design-oem-odm-wrap">
+          <div className="design-oem-odm-head">
+            <div>
+              <div className="design-oem-odm-tag">
+                PROJECT STORIES
+              </div>
+              <h2>See customization in action.</h2>
+            </div>
+            <p>See how customers chose colors, artwork and packaging for their drinkware.</p>
+          </div>
+          <div className="design-oem-odm-three">
+            {stories.filter(story => ["space-beans", "ujigami", "nova-customer-gifts"].includes(story.slug)).map(story => (
+              <Link key={story.slug} className="design-oem-odm-story" href={"/project-stories/" + story.slug}>
+                <div className="design-oem-odm-photo design-oem-odm-loaded">
+                  <img src={story.hero.src} alt={story.hero.alt} loading="lazy" />
+                </div>
+                <small>{story.category}</small><h3>{story.name}</h3><p>{story.summary}</p>
+              </Link>
             ))}
           </div>
         </div>
       </section>
-
-      <section className="section oem-ip-section" aria-labelledby="confidential-innovation">
-        <div className="container">
-          <div className="oem-ip-heading">
-            <p className="eyebrow">Step 4 · Protect your project</p>
-            <h2 id="confidential-innovation">IP Protection & Confidential Innovation Workflow</h2>
-            <blockquote>“Good development control turns a buyer’s concept into a manufacturable product while limiting unnecessary disclosure at every stage.”</blockquote>
+      <section className="design-oem-odm-section design-oem-odm-paper" id="faq">
+        <div className="design-oem-odm-wrap design-oem-odm-faq">
+          <div>
+            <div className="design-oem-odm-tag">
+              BUYER FAQ
+            </div>
+            <h2>Before you start.</h2><p>Practical answers for product teams and procurement buyers.</p>
           </div>
-          <div className="oem-ip-panel">
-            <div className="oem-ip-copy">
-              <p className="oem-kicker">Confidential-by-project engineering</p>
-              <h3>Protect the idea while the product takes shape</h3>
-              <p>OXYDIARY can develop from buyer-provided sketches, reference samples, appearance requirements, structure ideas, or 3D files. Sensitive information is introduced through a defined project brief and shared only as needed for quoting, engineering, sampling, tooling, and production.</p>
-              <ul className="oem-ip-list">
-                <li><strong>Confidential intake:</strong> agree the project scope, authorized contacts, file list, and confidentiality terms before sensitive details are released.</li>
-                <li><strong>Design and DFM review:</strong> evaluate appearance, structure, materials, lid fit, function, decoration, and manufacturability through controlled revisions.</li>
-                <li><strong>Tooling controls:</strong> state ownership, permitted use, storage, maintenance, modification, and end-of-project handling in writing.</li>
-                <li><strong>Approval trail:</strong> identify the current drawing, sample, artwork, color, packaging, and test plan before production begins.</li>
-              </ul>
-              <p className="oem-legal-note">Manufacturing review is not a patent-clearance opinion. Buyers should confirm design rights and obtain qualified IP advice or a freedom-to-operate review when the project requires it.</p>
-              <Link className="oem-text-link" href="/resources/drinkware-design-ip-protection-nda-tooling">Read the practical IP, NDA & tooling guide <span aria-hidden="true">→</span></Link>
-            </div>
-            <div className="oem-ip-visual" aria-label="Editable illustration of a controlled confidential project file">
-              <div className="oem-file-tabs" aria-hidden="true"><span /><span /><span /></div>
-              <div className="oem-nda-sheet">
-                <p className="oem-doc-label">Controlled project file</p>
-                <strong>CONFIDENTIAL</strong>
-                <span>Development brief & NDA record</span>
-                <div className="oem-doc-line oem-doc-line-wide" />
-                <div className="oem-doc-line" />
-                <div className="oem-doc-line oem-doc-line-short" />
-                <div className="oem-doc-stamp">OXYDIARY<br />PROJECT CONTROL</div>
-              </div>
-              <div className="oem-file-caption">
-                <span>01</span><p><strong>Need-to-know access</strong>Files move through defined quoting, engineering, approval, and production stages.</p>
-              </div>
-            </div>
+          <div>
+            <details open>
+              <summary>What is the difference between private label, OEM and ODM?</summary><p>Private label uses an existing model with approved branding options. OEM generally manufactures to buyer-defined specifications; ODM involves supplier-led design or development. Actual scope is agreed per project.</p>
+            </details>
+            <details open>
+              <summary>What is the MOQ for custom drinkware?</summary><p>MOQ depends on the model, color, decoration, packaging and whether new tooling is required. Share your target quantity for a project-specific quotation.</p>
+            </details>
+            <details open>
+              <summary>How long do samples and production take?</summary><p>Timing is confirmed after model selection, artwork, material, tooling and test requirements are reviewed. Shipping time is quoted separately.</p>
+            </details>
+            <details open>
+              <summary>Can I customize the lid, shape or capacity?</summary><p>Compatible options can be selected on existing platforms. New structures or dimensions may require engineering review, tooling and validation.</p>
+            </details>
+            <details open>
+              <summary>Can you match my Pantone color and logo artwork?</summary><p>We review the color reference, finish and artwork, then confirm the appearance using a decorated sample before bulk production.</p>
+            </details>
+            <details open>
+              <summary>Who owns the custom mold and design?</summary><p>Ownership, use, exclusivity, storage and maintenance are defined in a written project agreement before tooling begins.</p>
+            </details>
+            <details open>
+              <summary>What testing and compliance documents are available?</summary><p>Reports and testing plans are matched to the actual product, materials and destination requirements. Not every report covers every model.</p>
+            </details>
           </div>
         </div>
       </section>
-
-      <div id="pre-production-approval" className="oem-anchored-section">
-        <ComparisonTable
-          title="Customization decisions to lock before production"
-          headers={["Area", "Examples", "Required approval"]}
-          rows={[
-            ["Product", "Body, capacity, lid, straw, handle, accessories", "Final specification and physical sample"],
-            ["Appearance", "Pantone color, finish, logo process, artwork", "Artwork proof and decorated sample"],
-            ["Packaging", "Box, insert, labels, barcode, carton marks", "Dieline, print proof, and pack-out"],
-            ["Evidence", "Material files, test scope, destination needs", "SKU-to-report match and test plan"],
-            ["Commercial", "Quantity, Incoterm, destination, timing", "Confirmed quotation and purchase order"],
-          ]}
-        />
-      </div>
-      <div id="oem-odm-faq" className="oem-anchored-section">
-        <FaqSection faqs={faqs} title="OEM/ODM questions" />
-      </div>
-      <ShippingQuoteSection />
+      <section className="design-oem-odm-section design-oem-odm-quote" id="quote">
+        <div className="design-oem-odm-wrap design-oem-odm-split">
+          <div>
+            <div className="design-oem-odm-tag">
+              START YOUR PROJECT
+            </div>
+            <h2>Let’s build your next drinkware collection.</h2><p>Tell us what you want to create. Share your target quantity, market and customization requirements so we can recommend a suitable development path.</p><p><strong>Existing model or a new concept?</strong><br />Both are welcome.</p><p><a href="mailto:shservice@oxylifediary.com">shservice@oxylifediary.com</a></p>
+          </div>
+          <div className="quote-panel">
+            <h2>Request a Quote</h2><QuoteForm />
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

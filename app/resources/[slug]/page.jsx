@@ -99,32 +99,45 @@ export default async function ResourceDetailPage({ params }) {
   };
 
   return (
-    <main>
+    <main className="reading-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      <PageHero eyebrow={item.category} title={item.title} text={item.description} />
+
       <div className="article-context-panel">
         <ArticleBreadcrumbs module={resourceModule} title={item.title} />
+      </div>
+      <div className="reading-grid">
+        <nav aria-label="On this page" className="reading-nav">
+          <strong>On this page</strong>
+          {item.sections.map((section, index) => <a key={index} href={"#part-" + index}>{section.title}</a>)}
+          <a href="#comparison">{item.comparison.title}</a>
+          <a href="#checklist">{item.checklist.title}</a>
+        </nav>
+        <div className="reading-copy">
+        <PageHero eyebrow={item.category} title={item.title} text={item.description} />
         <EditorialMeta
           author={item.author.name}
           authorRole={item.author.role}
           updated={item.dates.display}
         />
-      </div>
       <DirectAnswer label="Short answer">{item.answer}</DirectAnswer>
       <ArticleIntro paragraphs={item.intro} />
       <LongFormArticle sections={item.sections} />
-      <ComparisonTable
+      <div id="comparison"><ComparisonTable
         title={item.comparison.title}
         headers={item.comparison.headers}
         rows={item.comparison.rows}
       />
-      <Checklist
+      </div>
+      <div id="checklist"><Checklist
         title={item.checklist.title}
         description={item.checklist.description}
         items={item.checklist.items}
       />
+      </div>
       <FaqSection faqs={item.faqs} />
       <ArticleConclusion paragraphs={item.conclusion} />
+        </div>
+      </div>
       <RelatedLinks links={item.related} />
     </main>
   );

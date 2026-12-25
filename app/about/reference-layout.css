@@ -1,0 +1,404 @@
+
+.reference-about *{
+  box-sizing: border-box;
+}
+.reference-about{
+  --green: #253f36;
+  --ink: #202a26;
+  --muted: #626b65;
+  --paper: #f7f6f2;
+  --sage: #e5e9df;
+  --line: #daddd4;
+}
+.reference-about{
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: #fff;
+}
+.reference-about h1, .reference-about h2, .reference-about h3, .reference-about p{
+  margin: 0;
+}
+.reference-about h1{
+  font-size: 54px;
+  line-height: 1.07;
+  letter-spacing: -2px;
+  font-weight: 600;
+}
+.reference-about h2{
+  font-size: 40px;
+  line-height: 1.16;
+  letter-spacing: -1.2px;
+  font-weight: 600;
+}
+.reference-about h3{
+  font-size: 23px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+.reference-about p{
+  color: var(--muted);
+}
+.reference-about a{
+  color: inherit;
+  text-decoration: none;
+}
+.reference-about a:focus-visible, .reference-about summary:focus-visible{
+  outline: 2px solid #789482;
+  outline-offset: 4px;
+}
+.reference-about .reference-about-wrap{
+  width: min(1200px,calc(100% - 64px));
+  margin: auto;
+}
+.reference-about .reference-about-arrow:hover{
+  text-decoration: underline;
+}
+.reference-about .reference-about-btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 23px;
+  min-height: 48px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--green);
+  color: #fff;
+  border: 1px solid var(--green);
+  border-radius: 2px;
+  text-align: center;
+}
+.reference-about .reference-about-btn.reference-about-alt{
+  background: transparent;
+  color: var(--green);
+}
+.reference-about .reference-about-tag{
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #657d6b;
+  text-transform: uppercase;
+  margin-bottom: 13px;
+}
+.reference-about .reference-about-hero{
+  display: grid;
+  grid-template-columns: 46% 54%;
+  background: var(--paper);
+  min-height: 585px;
+}
+.reference-about .reference-about-hero-copy{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px 42px 55px max(32px,calc((100vw - 1200px)/2));
+}
+.reference-about .reference-about-hero-copy p{
+  font-size: 17px;
+  margin: 22px 0 28px;
+  max-width: 460px;
+}
+.reference-about .reference-about-actions{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.reference-about .reference-about-photo{
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  background: #e2e5dc;
+  aspect-ratio: 4/3;
+}
+.reference-about .reference-about-photo svg, .reference-about .reference-about-photo img{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.reference-about .reference-about-photo img{
+  z-index: 1;
+}
+.reference-about .reference-about-photo.reference-about-loaded .reference-about-visual-note{
+  font-size: 0;
+}
+.reference-about .reference-about-photo.reference-about-loaded .reference-about-visual-note:after{
+  font-size: 9px;
+  content: 'EXISTING WEBSITE IMAGE · VERIFY BEFORE PUBLICATION';
+}
+.reference-about .reference-about-hero .reference-about-photo{
+  aspect-ratio: auto;
+  min-height: 585px;
+}
+.reference-about .reference-about-hero .reference-about-photo img{
+  object-position: 83% center;
+}
+.reference-about .reference-about-anchors{
+  border-bottom: 1px solid var(--line);
+}
+.reference-about .reference-about-anchors .reference-about-wrap{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 19px 0;
+  font-size: 13px;
+  color: #53675e;
+}
+.reference-about .reference-about-section{
+  padding: 84px 0;
+}
+.reference-about .reference-about-intro{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.reference-about .reference-about-intro p+p{
+  margin-top: 16px;
+}
+.reference-about .reference-about-facts{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 28px;
+  margin-top: 50px;
+}
+.reference-about .reference-about-fact{
+  border-top: 1px solid #aab9aa;
+  padding-top: 18px;
+}
+.reference-about .reference-about-fact h3{
+  font-size: 27px;
+  color: var(--green);
+}
+.reference-about .reference-about-fact p{
+  margin-top: 8px;
+  font-size: 14px;
+}
+.reference-about .reference-about-paper{
+  background: var(--paper);
+}
+.reference-about .reference-about-head{
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 44px;
+  margin-bottom: 34px;
+}
+.reference-about .reference-about-head p{
+  max-width: 440px;
+}
+.reference-about .reference-about-two{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 24px;
+}
+.reference-about .reference-about-three{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+.reference-about .reference-about-tile h3{
+  margin-top: 20px;
+}
+.reference-about .reference-about-tile p{
+  margin-top: 10px;
+  font-size: 15px;
+}
+.reference-about .reference-about-arrow{
+  display: inline-block;
+  margin-top: 18px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--green);
+  border-bottom: 1px solid currentColor;
+}
+.reference-about .reference-about-wide{
+  aspect-ratio: 16/10;
+}
+.reference-about .reference-about-dark{
+  background: var(--green);
+  color: white;
+}
+.reference-about .reference-about-dark .reference-about-tag, .reference-about .reference-about-dark p{
+  color: #d1ded2;
+}
+.reference-about .reference-about-dark .reference-about-rule{
+  border-color: #728c7c;
+}
+.reference-about .reference-about-rule{
+  border-top: 1px solid #aab9aa;
+  padding-top: 20px;
+}
+.reference-about .reference-about-dark h3{
+  margin-bottom: 10px;
+}
+.reference-about .reference-about-dark p{
+  font-size: 15px;
+}
+.reference-about .reference-about-split{
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+.reference-about .reference-about-split p{
+  margin-top: 18px;
+}
+.reference-about .reference-about-path{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+.reference-about .reference-about-path a{
+  padding: 22px 0;
+  border-top: 1px solid #aebcaf;
+  display: block;
+}
+.reference-about .reference-about-path h3{
+  font-size: 21px;
+}
+.reference-about .reference-about-path p{
+  margin-top: 8px;
+  font-size: 14px;
+}
+.reference-about .reference-about-cta{
+  background: var(--sage);
+  padding: 64px 0;
+}
+.reference-about .reference-about-cta .reference-about-wrap{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 36px;
+}
+.reference-about .reference-about-cta p{
+  margin-top: 12px;
+  max-width: 570px;
+}
+.reference-about .reference-about-meta{
+  font-size: 12px;
+  color: #69776b;
+  margin-top: 22px;
+}
+.reference-about .reference-about-detail{
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.reference-about .reference-about-detail strong{
+  color: var(--green);
+}
+.reference-about .reference-about-detail span{
+  color: var(--muted);
+}
+@media(max-width:1200px){
+.reference-about .reference-about-hero-copy{
+  padding-left: 32px;
+}
+.reference-about h1{
+  font-size: 48px;
+}
+}
+@media(max-width:900px){
+.reference-about .reference-about-wrap{
+  width: calc(100% - 40px);
+}
+.reference-about .reference-about-hero{
+  grid-template-columns: 1fr;
+  min-height: 0;
+}
+.reference-about .reference-about-hero-copy{
+  padding: 42px 24px;
+}
+.reference-about .reference-about-hero .reference-about-photo{
+  min-height: 0;
+  aspect-ratio: 4/3;
+}
+.reference-about .reference-about-hero h1{
+  font-size: 42px;
+  letter-spacing: -1.3px;
+}
+.reference-about .reference-about-hero-copy p{
+  font-size: 15px;
+}
+.reference-about .reference-about-anchors .reference-about-wrap{
+  justify-content: flex-start;
+  gap: 12px 20px;
+  font-size: 12px;
+}
+.reference-about .reference-about-section{
+  padding: 50px 0;
+}
+.reference-about h2{
+  font-size: 32px;
+}
+.reference-about h3{
+  font-size: 21px;
+}
+.reference-about .reference-about-intro, .reference-about .reference-about-two, .reference-about .reference-about-three, .reference-about .reference-about-split, .reference-about .reference-about-path{
+  grid-template-columns: 1fr;
+  gap: 26px;
+}
+.reference-about .reference-about-head{
+  display: block;
+  margin-bottom: 24px;
+}
+.reference-about .reference-about-head p{
+  margin-top: 12px;
+}
+.reference-about .reference-about-facts{
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 30px;
+}
+.reference-about .reference-about-fact h3{
+  font-size: 24px;
+}
+.reference-about .reference-about-tile h3{
+  margin-top: 15px;
+}
+.reference-about .reference-about-cta .reference-about-wrap{
+  display: block;
+}
+.reference-about .reference-about-cta .reference-about-actions{
+  margin-top: 23px;
+}
+.reference-about .reference-about-btn{
+  font-size: 13px;
+  padding: 12px 14px;
+}
+.reference-about .reference-about-detail{
+  grid-template-columns: 100px 1fr;
+}
+.reference-about .reference-about-path{
+  gap: 10px;
+}
+}
+.reference-about {
+  font-family: inherit;
+}
+.reference-about [id] {
+  scroll-margin-top: 95px;
+}
+.reference-about .reference-about-wrap {
+  width: min(1200px, calc(100% - 48px));
+}
+.reference-about a:focus-visible, .reference-about summary:focus-visible {
+  outline: 2px solid #5a875d;
+  outline-offset: 4px;
+}
+@media (max-width: 480px) {
+.reference-about .reference-about-wrap {
+  width: calc(100% - 32px);
+}
+.reference-about .reference-about-hero-copy h1 {
+  font-size: clamp(32px, 8.4vw, 39px);
+}
+}

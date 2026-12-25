@@ -1,7 +1,9 @@
 import { bulkProductDetails } from "./bulkProducts";
 
+import { legacyProductSources } from "./legacyProductSources";
+
 const fromBulk = (slug, overrides) => ({
-  ...bulkProductDetails[slug],
+  ...(bulkProductDetails[slug] || legacyProductSources[slug]),
   ...overrides,
   indexable: true,
   verificationNote: "Product title, source URL, and gallery were cross-checked on 2026-07-30.",
@@ -164,17 +166,17 @@ export const verifiedProductDetails = {
       {
         title: "Borosilicate Glass Body",
         text: "Clear glass body suited to tea, coffee, and table-service presentation.",
-        image: bulkProductDetails["1l-frosted-coffee-cup-5062"].gallery[1],
+        image: legacyProductSources["1l-frosted-coffee-cup-5062"].gallery[1],
       },
       {
         title: "1L Serving Format",
         text: "A one-liter carafe format for hospitality and retail programs.",
-        image: bulkProductDetails["1l-frosted-coffee-cup-5062"].gallery[2],
+        image: legacyProductSources["1l-frosted-coffee-cup-5062"].gallery[2],
       },
       {
         title: "Model-Specific Components",
         text: "Lid, infuser, logo method, and packaging are confirmed for the selected configuration.",
-        image: bulkProductDetails["1l-frosted-coffee-cup-5062"].gallery[3],
+        image: legacyProductSources["1l-frosted-coffee-cup-5062"].gallery[3],
       },
     ],
     customOptions: [

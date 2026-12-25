@@ -93,8 +93,8 @@ export function LongFormArticle({ sections }) {
   return (
     <section className="section section-alt">
       <div className="container longform-copy longform-article">
-        {sections.map((section) => (
-          <article className="longform-section" key={section.title}>
+        {sections.map((section, index) => (
+          <article id={"part-" + index} className="longform-section" key={section.title}>
             <h2>{section.title}</h2>
             {section.blocks
               ? section.blocks.map((block, index) => <ArticleBlock block={block} key={`${section.title}-${index}`} />)

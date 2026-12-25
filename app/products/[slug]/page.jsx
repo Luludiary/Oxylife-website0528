@@ -1,3 +1,12 @@
+import { sportsProducts } from "./sportsProducts";
+import { waterProducts } from "./waterProducts";
+import { kidsProducts } from "./kidsProducts";
+import { CoffeeScenarios } from "./CoffeeScenarios";
+import { WhyChooseDiary } from "./WhyChooseDiary";
+import { QualityCarousel } from "./QualityCarousel";
+import { CoffeeHighlights } from "./CoffeeEditorial";
+import { generatedCoffeeProducts } from "./generatedCoffeeProducts";
+import { CoffeeProductContent } from "./CoffeeProductContent";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -6,6 +15,7 @@ import { products } from "../../components/Sections";
 import { CategoryProductGrid } from "./CategoryProductGrid";
 import { coffeeProductCoverImages } from "./coffeeProductCovers";
 import { ProductGallery } from "./ProductGallery";
+import { singleProductCovers } from "./singleProductCovers";
 import { bulkProductDetails } from "./bulkProducts";
 import { verifiedProductDetails } from "./verifiedProducts";
 import { categoryGuides } from "../../_data/categoryGuides";
@@ -42,9 +52,9 @@ const baseProductDetails = {
     title: "Custom Stainless Steel Tumblers",
     seoTitle: "Custom Stainless Steel Tumblers | 20oz, 30oz & 40oz Wholesale",
     metaDescription:
-      "Custom stainless steel tumblers in verified 20oz, 30oz, 40oz, straw-lid, handled, and compact formats for wholesale, logo, private-label, and retail programs.",
+      "Explore the current OxyDiary tumbler range, from a 20 oz denim-finish dual-drink cup to 40 oz press-lid and glossy ribbed designs. Custom colors, logos and packaging available.",
     collectionIntro:
-      "Compare custom and wholesale stainless steel tumblers by 20oz, 30oz, 40oz, lid, straw, handle, insulation, base diameter, decoration, and packaging. Specifications and performance claims remain model-specific.",
+      "Compare the 20 to 40 oz handled tumbler range by lid, straw, finish and grip. Choose from press-release, clear straw and dual-drink lids for retail, café and gifting programs.",
     image: "/images/products/tumbler-transparent.png",
     gallery: [
       "/images/products/category-tumblers.png",
@@ -76,7 +86,7 @@ const baseProductDetails = {
     metaDescription:
       "Custom stainless steel water bottles for wholesale, private-label, logo, promotional, and insulated bottle programs. Compare capacity, cap, straw, finish, packaging, and testing by model.",
     collectionIntro:
-      "Compare custom, wholesale, and private-label stainless steel water bottles by capacity, insulation, opening, cap, straw, carry method, finish, logo, packaging, and destination-market evidence. Every claim is confirmed for the exact model and sellable configuration.",
+      "Explore insulated stainless steel water bottles for everyday carry, retail and private-label programs. Choose compact screw-cap styles or bottles with integrated carry loops, with options for custom artwork, colors and packaging.",
     image: "/images/products/water-bottle-transparent.png",
     gallery: [
       "/images/products/category-water-bottles.png",
@@ -502,11 +512,21 @@ const rawProductDetails = {
   ...baseProductDetails,
   ...bulkProductDetails,
   ...verifiedProductDetails,
+  ...generatedCoffeeProducts,
+  ...sportsProducts,
+  ...waterProducts,
+  ...kidsProducts,
 };
 
 const productDetails = Object.fromEntries(
-  Object.entries(rawProductDetails).map(([slug, product]) => {
-    const coverImage = coffeeProductCoverImages[slug];
+  Object.entries(rawProductDetails).filter(([slug, product]) => {
+    if (product.categorySlug === "sports-bottles") return Object.hasOwn(sportsProducts, slug);
+    if (slug !== "water-bottles" && (product.categorySlug === "water-bottles" || product.category === "Water Bottle Series")) {
+      return Object.hasOwn(waterProducts, slug) && /^WB/.test(product.sku ?? "");
+    }
+    return true;
+  }).map(([slug, product]) => {
+    const coverImage = product.generatedContent ? null : coffeeProductCoverImages[slug];
     if (!coverImage) return [slug, product];
 
     return [
@@ -830,13 +850,27 @@ function AdvantageDetailIcon({ type }) {
   );
 }
 
+const categoryScenes = {
+  "coffee-cups": "cf261009/cf261009-cream-waisted-tumbler-lifestyle.png",
+  tumblers: "tb261101/tb261101-lifestyle.png",
+  "water-bottles": "wb261201/wb261201-city-greenway-bag-lifestyle.webp",
+  "sports-bottles": "sp261201/sp261201-gym-training-lifestyle-v2.png",
+  "kids-bottles": "kb261206/kb261206-kids-drinkware-picnic-lifestyle.webp",
+  "smart-bottles": "category-smart-bottles.png",
+  "plastic-drinkware": "alibaba-bulk/sports-bottle-7648-1.avif",
+  "glass-drinkware": "alibaba-bulk/16oz-frosted-tumbler-8009-1.avif",
+  "lunch-boxes": "lunch-boxes/pp-lunch-box-1.avif",
+};
+
 function CategoryCollectionPage({ category, categorySlug, currentPage }) {
   const guide = categoryGuides[categorySlug];
   const categoryProducts = Object.entries(productDetails)
     .filter(
       ([, product]) =>
         product.sourceUrl &&
-        product.categorySlug === categorySlug,
+        product.categorySlug === categorySlug &&
+        (categorySlug !== "tumblers" ||
+          (product.generatedContent && /^TB/.test(product.sku ?? "") && product.collectionVisible !== false)),
     )
     .map(([slug, product]) => ({ slug, ...product }));
   const totalPages = Math.max(
@@ -850,8 +884,9 @@ function CategoryCollectionPage({ category, categorySlug, currentPage }) {
     pageStartIndex,
     pageStartIndex + CATEGORY_PRODUCTS_PER_PAGE,
   );
-  const categoryGridProducts = paginatedProducts.map(
-    ({ slug, title, primaryKeyword, image, capacities }) => ({
+  const categoryGridProducts = categoryProducts.map(
+    ({ slug, title, primaryKeyword, image, capacities, sku }) => ({
+      sku: sku || "",
       slug,
       title,
       primaryKeyword,
@@ -929,6 +964,7 @@ function CategoryCollectionPage({ category, categorySlug, currentPage }) {
       />
       <section className="category-collection-hero">
         <div className="container">
+          {categoryScenes[categorySlug] && <img className="category-scene" src={"/images/products/" + categoryScenes[categorySlug]} alt={category.title} fetchPriority="high" />}
           <nav className="product-breadcrumb" aria-label="Breadcrumb">
             <Link href="/">Home</Link>
             <span>/</span>
@@ -950,7 +986,7 @@ function CategoryCollectionPage({ category, categorySlug, currentPage }) {
             <CategoryProductGrid
               categorySlug={categorySlug}
               currentPage={currentPage}
-              products={categoryGridProducts}
+              products={categoryGridProducts} pageSize={CATEGORY_PRODUCTS_PER_PAGE} key={categorySlug + currentPage}
               totalPages={totalPages}
             />
           ) : (
@@ -1052,13 +1088,23 @@ export default async function ProductDetailPage({ params, searchParams }) {
     );
   }
 
-  const rows = item.summaryRows || [summaryRows[0], ["Capacity", item.capacities], ...summaryRows.slice(1)];
+  const isCoffee = categorySlug === "coffee-cups" || item.detailTemplate === "editorial";
+  const originalRows = item.summaryRows || [summaryRows[0], ["Capacity", item.capacities], ...summaryRows.slice(1)];
   const specRows =
     item.specs ||
     specs.map(([label, value]) => [
       label,
       label === "Capacity" ? item.capacities : value,
     ]);
+  const rows = isCoffee ? [
+    ["Model", item.sku],
+    ["Cup material", originalRows.find(([label]) => label === "Material")?.[1] || "Stainless Steel"],
+    ["Lid material", item.lidMaterial || "Confirmed by model"],
+    ...originalRows.filter(([label]) => ["Capacity", "MOQ"].includes(label)),
+    ["Average lead time", "Sample 3–7 days; bulk order 5–15 days"],
+    ["Finish", specRows.find(([label]) => label === "Finish")?.[1] || "Confirmed by model"],
+    ["Custom Options", "Logo, Box, Color, Accessories"],
+  ] : originalRows;
   const appliedKeyFeatures = item.keyFeatures || keyFeatures;
   const appliedCustomOptions = item.customOptions || customOptions;
   const appliedQualitySteps = item.qualitySteps || qualitySteps;
@@ -1069,6 +1115,8 @@ export default async function ProductDetailPage({ params, searchParams }) {
       "Flexible branding supports ecommerce, promotional, and wholesale programs.",
     ];
   const galleryImages = item.gallery?.length ? item.gallery : [item.image];
+  const cover = singleProductCovers[slug];
+  const heroGallery = item.heroGallery || galleryImages;
   const detailItems = detailTexts.map((text, index) => ({
     text,
     image: galleryImages[index] || galleryImages[0],
@@ -1163,7 +1211,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
   };
 
   return (
-    <main className="product-detail-page">
+    <main className={isCoffee ? "product-detail-page coffee-product-page" : "product-detail-page"} data-product-sku={item.sku}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -1184,6 +1232,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
       />
       <section className="product-detail-hero">
         <div className="container">
+          {!isCoffee && (
           <nav className="product-breadcrumb" aria-label="Breadcrumb">
             <Link href="/">Home</Link>
             <span>/</span>
@@ -1191,18 +1240,28 @@ export default async function ProductDetailPage({ params, searchParams }) {
             <span>/</span>
             {categorySlug ? <Link href={`/products/${categorySlug}`}>{item.category}</Link> : <span>{item.category}</span>}
           </nav>
+          )}
 
           <div className="product-detail-grid">
-            <ProductGallery title={item.title} images={galleryImages} />
+            <ProductGallery title={item.title} images={heroGallery} cover={cover} imageMetadata={item.imageMetadata} overlayControls={isCoffee} />
 
             <div className="product-summary">
-              <span className="product-series">{item.category}</span>
+              {isCoffee ? (
+          <nav className="product-breadcrumb" aria-label="Breadcrumb">
+            <Link href="/">Home</Link>
+            <span>/</span>
+            <Link href="/products">Products</Link>
+            <span>/</span>
+            {categorySlug ? <Link href={`/products/${categorySlug}`}>{item.category}</Link> : <span>{item.category}</span>}
+          </nav>
+              ) : <span className="product-series">{item.category}</span>}
               <h1>{item.title}</h1>
+              {item.sku && <div className="model-code">Model · {item.sku}</div>}
               <p>
                 {item.heroSubtitle ||
                   "Premium quality. Fully customizable. Built for your brand."}
               </p>
-              <div className="product-summary-table">
+              {isCoffee ? <CoffeeHighlights item={item} /> : <div className="product-summary-table">
                 {rows.map(([label, value]) => (
                   <div key={label}>
                     <strong>{label}</strong>
@@ -1210,9 +1269,10 @@ export default async function ProductDetailPage({ params, searchParams }) {
                   </div>
                 ))}
               </div>
+              }
               <div className="product-actions">
-                <Link className="btn btn-primary" href="/contact">Request a Quote</Link>
-                <a className="btn btn-outline" href="#specifications">Download Specs</a>
+                <Link className="btn btn-primary" href={"/contact?model=" + encodeURIComponent(item.sku || item.title)}>{isCoffee && <svg className="inquiry-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>}Request a Quote</Link>
+                <a className="btn btn-outline" href={isCoffee ? "#product-inquiry" : "#specifications"}>{isCoffee && <svg className="inquiry-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-1 1V11.5a9 9 0 0 1 18 0Z"/><path d="M7 10h10M7 14h6"/></svg>}{isCoffee ? "Inquiry" : "View specifications"}</a>
               </div>
             </div>
           </div>
@@ -1221,6 +1281,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
 
       <section className="product-detail-section">
         <div className="container">
+          {isCoffee ? <CoffeeProductContent item={item} images={galleryImages} /> : <>
           <h2 className="detail-section-title">Key Features</h2>
           <div className="detail-card-grid four">
             {appliedKeyFeatures.map((feature) => (
@@ -1308,7 +1369,10 @@ export default async function ProductDetailPage({ params, searchParams }) {
             ))}
           </div>
 
-          <h2 className="detail-section-title">Quality Control</h2>
+          </>}
+
+          <h2 className={isCoffee ? "coffee-rule-title" : "detail-section-title"}>Quality Control</h2>
+          {isCoffee ? <QualityCarousel steps={appliedQualitySteps} /> : <>
           <div className="quality-flow">
             {appliedQualitySteps.map((step) => (
               <article key={step.title}>
@@ -1328,26 +1392,24 @@ export default async function ProductDetailPage({ params, searchParams }) {
             ))}
           </div>
 
-          <h2 className="detail-section-title">Why Choose OXYDIARY</h2>
-          <div className="detail-card-grid four">
-            {whyChoose.map((item) => (
-              <article className="detail-feature-card" key={item.title}>
-                <AdvantageDetailIcon type={item.icon} />
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
+          </>}
+          {isCoffee ? <CoffeeScenarios /> : <WhyChooseDiary />}
 
           <h2 className="detail-section-title">FAQ</h2>
-          <div className="product-faq-grid">
-            {faqs.map((faq) => (
-              <article className="product-faq-card" key={faq.question}>
-                <h3>{faq.question}</h3>
-                <p>{faq.answer}</p>
-              </article>
+          <ol className="product-faq-list">
+            {faqs.map((faq, index) => (
+              <li key={faq.question}>
+                <details className="product-faq-disclosure">
+                  <summary>
+                    <span className="faq-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}.</span>
+                    <span className="faq-question">{faq.question}</span>
+                    <span className="faq-toggle" aria-hidden="true" />
+                  </summary>
+                  <p className="faq-answer">{faq.answer}</p>
+                </details>
+              </li>
             ))}
-          </div>
+          </ol>
 
           <h2 className="detail-section-title">Related Products</h2>
           <div className="related-products-grid">
@@ -1368,13 +1430,13 @@ export default async function ProductDetailPage({ params, searchParams }) {
         </div>
       </section>
 
-      <section className="product-inquiry-band">
+      <section className="product-inquiry-band" id="product-inquiry">
         <div className="container product-inquiry-grid">
           <div>
             <h2>Start Your Custom Product Project</h2>
             <p>Share the model, quantity, market, logo, packaging, and testing requirements for a configuration-specific quotation.</p>
           </div>
-          <QuoteForm />
+          <QuoteForm model={item.sku || item.title} />
         </div>
       </section>
     </main>

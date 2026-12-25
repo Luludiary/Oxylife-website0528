@@ -10,12 +10,7 @@ export function ProductCatalogList({ products }) {
     <div className="products-list-shell">
       <div className="products-list-toolbar">
         <div>
-          <h2>Verified & Review-Pending Product Models</h2>
-          <p>
-            Category pages and verified models are ready for search. Review-pending
-            models remain browseable while their material, image, and specifications
-            are checked against the source product.
-          </p>
+          <p>Models marked “Specifications under review” need confirmation of materials, dimensions and images before ordering.</p>
         </div>
       </div>
 

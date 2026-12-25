@@ -3,7 +3,12 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-export function QuoteForm() {
+function Field({ home, label, wide, children }) {
+  if (!home) return children;
+  return <label className={wide ? "od-form-group od-wide" : "od-form-group"}>{label}{children}</label>;
+}
+
+export function QuoteForm({ home = true, model = "" }) {
   const router = useRouter();
   const [status, setStatus] = useState("idle");
   const [message, setMessage] = useState("");
@@ -16,6 +21,7 @@ export function QuoteForm() {
     const form = event.currentTarget;
     const formData = new FormData(form);
     const payload = Object.fromEntries(formData.entries());
+    if (model && !payload.Requirements.includes(model)) payload.Requirements = model + "\n" + payload.Requirements;
 
     try {
       const response = await fetch("/api/quote", {
@@ -43,26 +49,26 @@ export function QuoteForm() {
 
   return (
     <form className="quote-form" onSubmit={handleSubmit}>
-      <input className="field" name="Your Name" placeholder="Your Name" required />
-      <input className="field" type="email" name="Your Email" placeholder="Your Email" required />
-      <input className="field" name="Company Name" placeholder="Company Name" required />
-      <input className="field" name="Company Website / URL" placeholder="Company Website / URL" />
-      <select className="field" name="Product Category" defaultValue="" required>
+      <Field home={home} label="Your name"><input className="field" name="Your Name" placeholder="Your Name" required /></Field>
+      <Field home={home} label="Your email"><input className="field" type="email" name="Your Email" placeholder="Your Email" required /></Field>
+      <Field home={home} label="Company name"><input className="field" name="Company Name" placeholder="Company Name" required /></Field>
+      <Field home={home} label="Company website"><input className="field" name="Company Website / URL" placeholder="Company Website / URL" /></Field>
+      <Field home={home} label="Product category"><select className="field" name="Product Category" defaultValue="" required>
         <option value="" disabled>Product Category</option>
         <option>Stainless Steel Drinkware</option>
         <option>Plastic Drinkware</option>
         <option>Glass Drinkware</option>
         <option>Lunch Boxes / Food Containers</option>
         <option>Mixed Product Program</option>
-      </select>
-      <input className="field" name="Shipping Destination Country" placeholder="Shipping Destination Country" required />
-      <input className="field" name="Quantity (PCS)" placeholder="Quantity (PCS)" required />
-      <textarea className="field full" name="Requirements" placeholder="Model, material, capacity, logo, packaging, testing, and target delivery date..." />
+      </select></Field>
+      <Field home={home} label="Shipping destination"><input className="field" name="Shipping Destination Country" placeholder="Shipping Destination Country" required /></Field>
+      <Field home={home} label="Quantity (pcs)" wide><input className="field" name="Quantity (PCS)" placeholder="Quantity (PCS)" required /></Field>
+      <Field home={home} label="Tell us about your project" wide><textarea className="field full" name="Requirements" defaultValue={model ? "Model: " + model + "\n" : ""} placeholder="Model, material, capacity, logo, packaging, testing, and target delivery date..." /></Field>
       <button className="btn btn-primary" type="submit" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending..." : "Submit Now"}
+        {status === "submitting" ? "Sending..." : home ? "Submit inquiry" : "Submit Now"}
       </button>
       {message ? (
-        <p className={`form-status is-visible ${status === "error" ? "is-error" : ""}`}>
+        <p role="status" className={`form-status is-visible ${status === "error" ? "is-error" : ""}`}>
           {message}
         </p>
       ) : null}

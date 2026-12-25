@@ -1,4 +1,6 @@
 import "./globals.css";
+import "./home-redesign.css";
+import "./inner.css";
 import { Header } from "./components/Header";
 import { SiteFooter } from "./components/SiteFooter";
 import { FloatingContactButtons } from "./components/FloatingContactButtons";
@@ -118,7 +120,7 @@ export default function RootLayout({ children }) {
         />
         <Header />
         {children}
-        <FloatingContactButtons />
+        <details className="od-contact"><summary>Contact</summary><FloatingContactButtons /></details>
         <SiteFooter />
       </body>
     </html>
