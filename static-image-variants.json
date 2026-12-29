@@ -1,0 +1,5367 @@
+{
+  "/images/branding-3d-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/branding-5d-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/branding-heat-transfer.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/branding-laser-engraving.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/branding-silk-screen-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/buyers/dtc-brands.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/buyers/gifting-suppliers.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/buyers/large-corporations.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/corporate-gifts-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/corporate-gifts.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/custom-colors-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/custom-colors.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/custom-packaging-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/custom-packaging.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/ecommerce.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/logo-methods-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/logo-methods.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/retail-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/retail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/coffee-programs/wholesale.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/contact-team-photo.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-features/custom-branding.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-features/double-wall-insulation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-features/food-grade-steel.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-features/leak-resistant-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-options/3d-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-options/5d-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-options/laser-engraving.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-options/packaging-customization.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-options/pantone.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/detail-options/silk-screen-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-electroplating.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-glitter-powder-coating.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-hydro-dipping.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-powder-coating.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-rainbow-paint.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-rhinestone-decoration.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-rubber-coating.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-soft-touch-coating.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-spray-painting.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/finish-water-transfer-printing.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/heroes/about-manufacturer-story-v1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/heroes/oem-odm-concept-to-production-v1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/heroes/quality-testing-lab-v1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/heroes/resources-engineering-knowledge-v1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/home/gift-set.webp": [
+    192,
+    480,
+    650
+  ],
+  "/images/home/production-line.webp": [
+    192,
+    480,
+    1100
+  ],
+  "/images/home/quality-inspection.webp": [
+    192,
+    480,
+    1100
+  ],
+  "/images/inspection/01-spray-painting-inspection.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/inspection/02-metalworking-inspection.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/inspection/03-polishing-inspection.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/inspection/04-color-difference-check.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/inspection/05-thermal-insulation-performance-test.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/inspection/06-packaging-line-inspection.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/40oz-lid.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/40oz-lid3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/40oz-lid4.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/carry-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/flip-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/flip-lid2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/flip-lid3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/flip-lid4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/magnetic-lid2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/owala-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/owala-lid2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/owala-lid3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/owala-lid4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/owala-lid5.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/plastic-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/push-lid.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/lids/push-lid2.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/lids/straw-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/lids/straw-lid3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/logo.png": [
+    192,
+    480,
+    1050
+  ],
+  "/images/process/design-packaging-v2.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/process/mass-production.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/process/pick-a-model.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/process/sampling.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-coffee-cup-3668-1.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-coffee-cup-3668-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-coffee-cup-3668-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-coffee-cup-3668-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-coffee-cup-3668-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-coffee-cup-3668-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-tumbler-0418-1.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-tumbler-0418-2.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-tumbler-0418-3.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-tumbler-0418-5.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/12oz-stainless-steel-tumbler-0418-6.jpg": [
+    192,
+    480,
+    1031
+  ],
+  "/images/products/alibaba-bulk/12oz-wedding-gift-tumbler-4074-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/16oz-frosted-tumbler-8009-5.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8835-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8835-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8835-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8835-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8873-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8873-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8873-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8873-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8873-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/16oz-stainless-steel-tumbler-8873-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/17oz-thermos-kids-water-bottle-3749-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/17oz-thermos-kids-water-bottle-3749-6.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/1l-frosted-coffee-cup-5062-3.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/20oz-30oz-stainless-steel-tumbler-9915-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-30oz-stainless-steel-tumbler-9915-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-30oz-stainless-steel-tumbler-9915-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-30oz-stainless-steel-tumbler-9915-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-30oz-stainless-steel-tumbler-9915-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-30oz-stainless-steel-tumbler-9915-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-insulated-straw-lid-tumbler-6912-1.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/20oz-insulated-straw-lid-tumbler-6912-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/20oz-sports-bottle-4207-3.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/20oz-sports-bottle-4207-6.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-0534-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-0534-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-0534-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-0534-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-1122-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-1122-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-1122-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-1122-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2076-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2076-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2076-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2076-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2629-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2629-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2629-5.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-2629-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-3036-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-3036-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-3036-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-3036-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-3036-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-3036-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-5513-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-5513-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-5513-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-sports-bottle-5513-5.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5244-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5244-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5244-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5244-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5244-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5244-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5511-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5511-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5511-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5511-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5511-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-5511-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-8801-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-8801-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-8801-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-8801-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-8801-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/20oz-stainless-steel-tumbler-8801-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1180-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1180-5.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1180-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1670-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1670-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1670-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-1670-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-2051-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-2051-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-2051-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-2051-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-3640-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-3640-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-3640-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-3640-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-6438-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-6438-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-sports-bottle-6438-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-tumbler-6388-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-tumbler-6388-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/24oz-stainless-steel-tumbler-6388-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/300ml-kids-stainless-steel-water-bottle-2187-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/300ml-kids-stainless-steel-water-bottle-2187-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/300ml-kids-stainless-steel-water-bottle-2187-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/300ml-kids-stainless-steel-water-bottle-2187-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/300ml-kids-stainless-steel-water-bottle-2187-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/300ml-kids-stainless-steel-water-bottle-2187-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/30oz-stainless-steel-tumbler-1077-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/30oz-stainless-steel-tumbler-1077-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/30oz-stainless-steel-tumbler-1077-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/30oz-stainless-steel-tumbler-1077-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/30oz-stainless-steel-tumbler-1077-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/30oz-stainless-steel-tumbler-1077-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/32oz-stainless-steel-sports-bottle-9818-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/32oz-stainless-steel-sports-bottle-9818-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/32oz-stainless-steel-sports-bottle-9818-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/32oz-stainless-steel-sports-bottle-9818-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/32oz-stainless-steel-sports-bottle-9818-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/32oz-stainless-steel-sports-bottle-9818-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/40oz-leak-proof-tumbler-6394-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/40oz-stainless-steel-sports-bottle-2073-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/40oz-stainless-steel-sports-bottle-2073-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/40oz-stainless-steel-sports-bottle-2073-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/40oz-stainless-steel-sports-bottle-2073-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/40oz-stainless-steel-sports-bottle-2073-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/40oz-stainless-steel-sports-bottle-2073-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/40oz-straw-lid-frosted-water-bottle-9178-1.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/40oz-straw-lid-frosted-water-bottle-9178-5.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/40oz-vacuum-insulated-insulated-sports-bottle-5089-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/500ml-stainless-steel-sports-bottle-7048-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/500ml-stainless-steel-sports-bottle-7048-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/500ml-stainless-steel-sports-bottle-7048-5.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/500ml-stainless-steel-sports-bottle-7048-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/550ml-stainless-steel-tumbler-0796-4.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/550ml-stainless-steel-tumbler-0796-5.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-1731-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-1731-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-1731-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-1731-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-4953-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-4953-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-4953-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/710ml-stainless-steel-sports-bottle-4953-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/750ml-stainless-steel-sports-bottle-8189-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/750ml-stainless-steel-sports-bottle-8189-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/750ml-stainless-steel-sports-bottle-8189-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/750ml-stainless-steel-sports-bottle-8189-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/750ml-stainless-steel-sports-bottle-8189-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/750ml-stainless-steel-sports-bottle-8189-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/gift-set-thermos-water-bottle-6630-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/gift-set-thermos-water-bottle-6630-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/gift-set-tumbler-8680-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/gift-set-tumbler-8680-3.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/gift-set-tumbler-8680-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/gift-set-wedding-gift-tumbler-4453-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/gift-set-wedding-gift-tumbler-4453-5.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/insulated-straw-lid-tumbler-2827-3.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/insulated-straw-lid-tumbler-2827-6.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/insulated-wedding-gift-tumbler-7766-1.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-6840-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-6840-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-6840-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-6840-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-6840-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-9305-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-9305-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-9305-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-9305-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-9305-5.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/kids-stainless-steel-water-bottle-9305-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/leak-proof-straw-lid-tumbler-1938-5.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/leak-proof-tumbler-0666-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/leak-proof-tumbler-4521-1.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/leak-proof-tumbler-4521-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/leak-proof-tumbler-4521-5.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/smart-stainless-steel-water-bottle-1706-1.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/smart-stainless-steel-water-bottle-1706-2.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/smart-stainless-steel-water-bottle-1706-3.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/smart-stainless-steel-water-bottle-1706-4.jpg": [
+    192,
+    480,
+    1067
+  ],
+  "/images/products/alibaba-bulk/smart-stainless-steel-water-bottle-1706-5.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/smart-stainless-steel-water-bottle-1706-6.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-5984-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-5984-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-5984-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-5984-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-5984-5.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-6295-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-6295-2.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-6295-3.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-6295-4.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-sports-bottle-6295-6.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-2421-1.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-2421-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-2421-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-2421-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-2421-5.jpg": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-2421-6.jpg": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-3615-2.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-3615-3.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-3615-4.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/stainless-steel-tumbler-3615-6.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba-bulk/straw-lid-gift-set-coffee-cup-7083-1.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-gift-set-coffee-cup-7083-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-gift-set-coffee-cup-7083-4.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-gift-set-coffee-cup-7083-5.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-tumbler-5461-1.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-tumbler-5461-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-tumbler-5461-3.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-tumbler-7660-2.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba-bulk/straw-lid-tumbler-7660-3.avif": [
+    192,
+    480
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-1.actual-png.png": [
+    192,
+    480,
+    960
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-2.actual-jpg.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-4.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-5.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/coffee-tumbler-20oz-6.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-1.actual-png.png": [
+    192,
+    480,
+    960
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-4.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-5.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/kids-bottle-500ml-6.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/leak-proof-tumbler-1.actual-png.png": [
+    192,
+    480,
+    960
+  ],
+  "/images/products/alibaba/leak-proof-tumbler-1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/leak-proof-tumbler-2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/leak-proof-tumbler-3.actual-jpg.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba/leak-proof-tumbler-5.jpg": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/alibaba/outdoor-sports-bottle-1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/outdoor-sports-bottle-2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/outdoor-sports-bottle-3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/outdoor-sports-bottle-4.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/outdoor-sports-bottle-5.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/outdoor-sports-bottle-6.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/sports-tumbler-24-32-1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/sports-tumbler-24-32-2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/sports-tumbler-24-32-3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/sports-tumbler-24-32-4.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/sports-tumbler-24-32-5.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/alibaba/sports-tumbler-24-32-6.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/category-coffee-cups-quote-update.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/category-coffee-cups.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/category-kids-bottles.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/category-smart-bottles.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/category-sports-bottles.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/category-tumblers.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/category-water-bottles.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/cf261001/cf261001-450ml-oxydiary-silver-logo-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-450ml-sage-green-handled-coffee-mug-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-450ml-sage-green-handled-coffee-mug.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-flip-lid-opening-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-flip-top-direct-sip-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-flip-top-direct-sip-lid.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-home-reading-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-insulated-mug-outdoor-coffee-break.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-large-handle-office-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-powder-coated-mug-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-powder-coated-mug-base.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-sus304-stainless-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-sus304-stainless-steel-liner.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-wide-mouth-hand-cleaning.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-wide-mouth-stainless-steel-mug-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261001/cf261001-wide-mouth-stainless-steel-mug.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-304-201-stainless-steel-insulation.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-420ml-sage-green-dual-drink-tumbler-hero.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-420ml-tumbler-dimensions-size-chart.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-420ml-tumbler-office-commute-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-dual-drink-tumbler-feature-details.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-private-label-custom-branding-examples.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-straw-sip-spout-lid-mechanism.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-tumbler-available-color-options.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/cf261002-tumbler-cafe-travel-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/editorial-update-1.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/editorial-update-2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/editorial-update-3.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/product-photo-1-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/product-photo-2-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/product-photo-3-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/product-photo-4-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261002/product-photo-5-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/02-cf261003-360ml-cream-coffee-tumbler-cafe-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/03-cf261003-360ml-cream-coffee-tumbler-feature-details.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/04-cf261003-360ml-cream-coffee-tumbler-flip-top-drinking-lid.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/05-cf261003-360ml-cream-coffee-tumbler-materials-insulation.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/06-cf261003-360ml-cream-coffee-tumbler-color-collection.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/07-cf261003-360ml-cream-coffee-tumbler-office-commute-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/08-cf261003-360ml-cream-coffee-tumbler-dimensions-capacity.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261003/09-cf261003-360ml-cream-coffee-tumbler-custom-branding-examples.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-304-stainless-steel-inner-wall.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-4-6-8oz-coffee-serving-sizes.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-clear-ps-magnetic-slider-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-coffee-cup-color-range.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-compact-insulated-cup-desk-break.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-custom-color-coffee-cup-gift-collection.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-lavender-mini-coffee-cup-silver-logo-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-magnetic-slide-lid-operation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-powder-coated-cup-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-small-coffee-cup-cafe-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-stainless-steel-mouth-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261004/cf261004-three-capacity-lavender-cups.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-304-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-380ml-flip-lid-coffee-cup-silver-logo-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-coffee-cup-breakfast-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-coffee-cup-color-range-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-custom-color-branded-coffee-cups.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-flip-lid-detail-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-flip-open-direct-sip-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-non-slip-base-desk-use.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-non-slip-base-detail-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-stainless-steel-coffee-preparation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261005/cf261005-stainless-steel-mouth-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-304-steel-liner-cutout.png": [
+    192,
+    480,
+    750
+  ],
+  "/images/products/cf261006/cf261006-bottle-bottom-cutout.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/cf261006/cf261006-bottle-color-range-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-carry-handle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-screw-cap-threads-cutout.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/cf261006/cf261006-screw-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-silver-logo-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-slanted-handle-lid-cutout.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/cf261006/cf261006-slim-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-smooth-rim-drinking.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261006/cf261006-threaded-steel-mouth-cutout.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/cf261007/cf261007-cork-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-cork-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-cork-mug-color-range-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-handle-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-natural-hand-slider.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-silver-logo-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-stainless-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-transparent-sliding-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261007/cf261007-wide-steel-mouth-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-clear-sliding-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-color-selection-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-pearl-finish.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-slider.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-smooth-steel-rim-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-steel-refill.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261008/cf261008-tapered-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-base-contact.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-closed-flip-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-flip-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-hero-cutout.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-mouth-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-open-flip-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-steel-refill.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261009/cf261009-cream-waisted-tumbler-waist-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-base-pad.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-clear-lid-detail-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-flip-lid-detail-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-padded-base-cutout.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/cf261010/cf261010-sculpted-finish.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-smooth-steel-rim-cutout.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/cf261010/cf261010-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-steel-refill.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261010/cf261010-waist-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-bent-straw-sip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-clear-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-color-range-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-generous-serving.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-lid-and-straw-parts-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-narrow-base-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261011/cf261011-stepped-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-color-range-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-compact-serving.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-lifestyle-natural-grip-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-measured-fill.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-measuring-marks-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-sliding-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-transparent-slider-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261012/cf261012-warm-coffee.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-comfortable-handle-scene.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-cup-base-v2-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-handled-tumbler-color-range.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-insulated-coffee-scene.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-rounded-mouth-v2-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-slider-lid-v2-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-sliding-lid-scene.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-steel-liner-v2-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261013/cf261013-wide-mouth-cleaning-scene.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-clear-espresso-mug-lid-white-slider.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-double-espresso-poured-into-120ml-mug.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/cf261014/cf261014-espresso-mug-color-options.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-ivory-ceramic-coated-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-lifting-sage-espresso-mug-by-square-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/cf261014/cf261014-opening-white-slider-on-clear-lid.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/cf261014/cf261014-quiet-cafe-espresso-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-rinsing-ivory-ceramic-lined-mug.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/cf261014/cf261014-rounded-sage-espresso-mug-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-sage-ceramic-lined-espresso-mug.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-sage-square-loop-handle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/cf261014/cf261014-steel-rim-and-ceramic-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/coffee-covers-v2/12oz-stainless-steel-coffee-cup-3668.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/coffee-covers-v2/custom-20oz-stainless-steel-coffee-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/coffee-covers/12oz-stainless-steel-coffee-cup-3668.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/coffee-covers/custom-20oz-stainless-steel-coffee-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/coffee-cup-transparent.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/coffee-cup.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261201/kb261201-opening-yellow-silicone-duck-cap.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261201/kb261201-refilling-yellow-bottle-through-steel-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261201/kb261201-round-steel-base-with-gray-insert.png": [
+    192,
+    480,
+    700
+  ],
+  "/images/products/kb261201/kb261201-setting-down-duck-bottle-steel-base.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261201/kb261201-silicone-duck-cap-and-cap-underside.png": [
+    192,
+    480,
+    776
+  ],
+  "/images/products/kb261201/kb261201-sipping-cool-water-through-soft-straw.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261201/kb261201-stainless-steel-liner-316l-marking.png": [
+    192,
+    480,
+    1044
+  ],
+  "/images/products/kb261201/kb261201-steel-mouth-and-soft-straw.png": [
+    192,
+    480,
+    976
+  ],
+  "/images/products/kb261201/kb261201-yellow-duck-bottle-at-a-picnic.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261201/kb261201-yellow-duck-cap-kids-water-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261202/kb261202-lifting-white-rabbit-silicone-cap.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261202/kb261202-pink-rabbit-bottle-at-outdoor-lunch.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261202/kb261202-pink-rabbit-cap-kids-water-bottle.png": [
+    192,
+    480,
+    1095
+  ],
+  "/images/products/kb261202/kb261202-refilling-pink-bottle-through-steel-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261202/kb261202-series-316l-steel-liner-detail.png": [
+    192,
+    480,
+    1044
+  ],
+  "/images/products/kb261202/kb261202-series-steel-base-ring-and-center-insert.png": [
+    192,
+    480,
+    700
+  ],
+  "/images/products/kb261202/kb261202-series-steel-mouth-and-soft-straw.png": [
+    192,
+    480,
+    976
+  ],
+  "/images/products/kb261202/kb261202-setting-down-pink-bottle-steel-base.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261202/kb261202-sipping-cool-water-through-soft-straw.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261203/kb261203-blue-animal-cap-kids-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261203/kb261203-blue-kids-water-bottle-at-picnic-lunch.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261203/kb261203-carrying-blue-bottle-by-side-loop.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261203/kb261203-cream-wrist-loop-side-attachment.png": [
+    192,
+    480,
+    810
+  ],
+  "/images/products/kb261203/kb261203-open-stainless-steel-neck.png": [
+    192,
+    480,
+    810
+  ],
+  "/images/products/kb261203/kb261203-opening-blue-silicone-animal-cap.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261203/kb261203-refilling-blue-bottle-through-steel-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261203/kb261203-removable-blue-animal-cap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261203/kb261203-round-base-and-center-pad.png": [
+    192,
+    480,
+    810
+  ],
+  "/images/products/kb261203/kb261203-setting-blue-bottle-on-table.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261203/kb261203-six-animal-cap-bottle-designs.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-clear-straw-spout-raised.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-cream-red-flip-lid-kids-straw-bottle.png": [
+    192,
+    480,
+    1033
+  ],
+  "/images/products/kb261204/kb261204-drinking-cool-water-through-clear-spout.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261204/kb261204-four-illustrated-kids-straw-bottle-designs.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-illustrated-kids-straw-bottle-at-picnic-lunch.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-lifting-red-hinged-cover.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261204/kb261204-open-red-cover-and-folded-clear-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-red-beaded-carry-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-refilling-through-open-steel-mouth.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261204/kb261204-removed-lid-and-long-internal-straw.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-series-round-base-with-gray-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-stainless-steel-interior-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261204/kb261204-walking-with-red-lid-loop.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261204/kb261204-wide-steel-mouth-with-lid-removed.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-direct-sip-port-on-yellow-lid.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261205/kb261205-holding-kids-tumbler-by-yellow-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261205/kb261205-open-steel-mouth-and-rim.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-pink-kids-tumbler-at-picnic-lunch.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-pink-yellow-handled-kids-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-series-lid-with-straw-inserted.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-series-oval-direct-sip-opening.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-sipping-cool-water-through-pink-straw.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261205/kb261205-stainless-steel-liner-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261205/kb261205-yellow-silicone-base-on-wood-table.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261206/kb261206-cool-water-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261206/kb261206-exposed-threaded-steel-neck.png": [
+    192,
+    480,
+    1031
+  ],
+  "/images/products/kb261206/kb261206-kids-drinkware-picnic-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261206/kb261206-lavender-rabbit-ear-kids-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261206/kb261206-rabbit-ear-screw-cap.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261206/kb261206-round-silicone-base.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261206/kb261206-series-threaded-cap-underside.png": [
+    192,
+    480,
+    1008
+  ],
+  "/images/products/kb261206/kb261206-silicone-base-on-table.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261206/kb261206-stainless-steel-liner.png": [
+    192,
+    480,
+    940
+  ],
+  "/images/products/kb261206/kb261206-top-loop-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261207/kb261207-domed-navy-lid-with-yellow-plug.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-four-mushroom-tumbler-designs.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-kids-drinkware-picnic-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-navy-and-cream-striped-finish.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261207/kb261207-navy-base-with-metal-center.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-navy-striped-mushroom-lid-kids-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-open-steel-rim.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-pale-straw-and-tethered-yellow-plug.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-refilling-open-steel-tumbler.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261207/kb261207-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261207/kb261207-uncovering-tethered-straw.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261207/kb261207-upright-soft-straw-use.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261208/kb261208-front-push-button.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261208/kb261208-kids-drinkware-picnic-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261208/kb261208-raised-handle-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261208/kb261208-refill-through-open-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261208/kb261208-series-flip-cover-and-lid-deck.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261208/kb261208-series-gray-base-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261208/kb261208-series-open-cover-and-soft-straw.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261208/kb261208-series-steel-liner-and-316-base-mark.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261208/kb261208-series-threaded-steel-neck.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/kb261208/kb261208-silicone-straw-with-cover-open.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/kb261208/kb261208-yellow-handle-illustrated-kids-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/smart-bottle-transparent.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/smart-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-750ml-stainless-steel-shaker-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-closed-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-flip-spout-drinking.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-gym-bottle-cleaning-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-gym-measured-hydration-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-gym-mixing-ball-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-gym-training-lifestyle-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-measured-drink-preparation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-mixing-ball-preparation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-open-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-post-workout-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-sage-base-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-sage-mouth-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-sage-shaker-hero-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-shaker-bottle-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-shaker-bottle-colors.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-shaker-cap-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-shaker-lid-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-stainless-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-steel-interior-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-wide-mouth-cleaning.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261201/sp261201-wide-mouth-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-blue-bottle-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-blue-insulated-shaker.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-graduated-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-gym-carry-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-gym-mixing-ball-preparation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-locking-flip-cap-use.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-locking-lid-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-measured-drink-preparation.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-open-flip-cap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-shaker-color-options.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-stainless-steel-mixing-ball.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-trackside-hydration.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261202/sp261202-wide-mouth-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-bottle-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-color-options.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-gym-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-lavender-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-lid-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-open-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-post-run-hydration-v2.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-push-button-opening.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-silicone-carry-strap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-slim-bottle-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261203/sp261203-trackside-carry.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-bottle-lid-and-removable-straw.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-ceramic-coated-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-ceramic-lined-bottle-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261204/sp261204-closed-straw-lid-lock.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-flexible-silicone-carry-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-flip-up-straw-sipping.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261204/sp261204-gym-training-hydration.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-lid-with-metal-straw.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-one-liter-trackside-hydration.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261204/sp261204-open-flip-up-straw-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-pink-1000ml-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261204/sp261204-silicone-loop-trackside-carry-v2.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261204/sp261204-white-threaded-bottle-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-46oz-endurance-training-hydration.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261205/sp261205-black-screw-cap-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-brushed-steel-bottle-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-fixed-side-handle-trail-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261205/sp261205-forest-green-46oz-insulated-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-green-black-white-red-color-options.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-outdoor-track-training-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-sus304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-turning-black-screw-cap-outdoors.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261205/sp261205-wide-mouth-internal-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261205/sp261205-wide-mouth-outdoor-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261206/sp261206-black-pp-screw-cap-grip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261206/sp261206-black-screw-cap-closing.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261206/sp261206-brushed-stainless-steel-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261206/sp261206-handleless-flask-packing.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261206/sp261206-insulated-flask-trail-pour.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261206/sp261206-matte-black-36oz-insulated-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261206/sp261206-sus304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261206/sp261206-trailhead-training-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261206/sp261206-wide-mouth-inner-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261206/sp261206-wide-mouth-outdoor-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261207/sp261207-brown-bottle-base-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-chocolate-brown-dual-drink-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-folding-brown-carry-handle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-four-sports-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-gym-flip-top-direct-sip-mode.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261207/sp261207-open-flip-lid-direct-sip-rim.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-outdoor-court-folding-carry-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261207/sp261207-raised-brown-straw-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-running-track-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-straw-spout-folded-flat.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261207/sp261207-trackside-training-water-break.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261207/sp261207-upright-sipping-straw-mode.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261207/sp261207-wide-threaded-stainless-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-46oz-trail-training-water-break.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261208/sp261208-brushed-steel-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-clear-drink-spout-gym-break.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261208/sp261208-clear-narrow-drink-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-clear-threaded-lid-underside.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-fixed-handle-black-yellow-cap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-green-46oz-insulated-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-green-bottle-profile-comparison.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-insulated-sports-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-outdoor-track-training-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-rigid-handle-track-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261208/sp261208-sus304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-two-piece-lid-disassembled.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-wide-mouth-recessed-steel-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261208/sp261208-wide-mouth-water-station-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261209/sp261209-angled-handle-flip-up-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-boathouse-training-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-both-carry-lids-on-navy-bottles.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-brushed-steel-base-navy-coating.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-flip-spout-trackside.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261209/sp261209-interchangeable-handle-lids-gym.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261209/sp261209-navy-36oz-two-lid-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-navy-bottle-trail-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261209/sp261209-sus304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-two-interchangeable-black-carry-lids.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261209/sp261209-wide-mouth-ice-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261209/sp261209-wide-mouth-recessed-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-clear-dust-cover-open.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-flip-back-dust-cover.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261210/sp261210-main-lid-flipped-open.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-navy-top-carry-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-removable-cyan-silicone-boot.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-seven-centimeter-wide-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-side-lock-slider-and-front-button.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-side-slider-lock-in-use.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261210/sp261210-silicone-sleeve-light-blue-base.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261210/sp261210-slate-blue-three-size-sports-bottles.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-sports-bottle-color-lineup.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261210/sp261210-top-loop-track-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261210/sp261210-trackside-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-clear-cover-and-drinking-spout.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261211/sp261211-flip-open-clear-spout-cover.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-four-sports-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-front-push-button-operation.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261211/sp261211-gray-bottle-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-gray-yellow-push-button-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-raised-yellow-carry-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-ribbed-silicone-waist-grip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261211/sp261211-six-centimeter-threaded-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-threaded-lid-underside.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-trackside-training-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261211/sp261211-yellow-top-loop-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261212/sp261212-304-stainless-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-closed-dust-cover-and-side-lock.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-five-sports-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-flip-back-cover-and-short-spout.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261212/sp261212-folding-top-loop-in-use.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261212/sp261212-hinged-pink-lid-assembly.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-open-clear-cover-blue-drinking-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-pink-carry-loop-and-front-button.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-side-lock-and-front-release.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261212/sp261212-sky-blue-base-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-sky-blue-pink-push-button-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-tennis-court-training-break.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261212/sp261212-wide-mouth-refill-station.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261212/sp261212-wide-mouth-with-recessed-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-304-stainless-steel-bottle-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-53mm-steel-neck-with-external-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-badminton-training-bench-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-carrying-by-the-fixed-angled-side-loop.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261213/sp261213-closed-bottle-packed-in-sports-duffel.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261213/sp261213-closed-navy-spout-cover-and-pink-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-five-color-combinations-with-angled-carry-loops.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-gray-sports-bottle-with-pink-angled-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-hinged-navy-cover-open-for-sipping.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261213/sp261213-open-hinged-cover-and-white-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261213/sp261213-refilling-at-the-53mm-steel-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261213/sp261213-round-gray-85mm-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-closed-lid-and-purple-release-button.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-closed-lid-stowed-in-training-bag.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261214/sp261214-five-color-block-sports-bottle-combinations.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-front-view-folding-ring-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261214/sp261214-lilac-base-and-silver-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-lilac-pink-push-button-sports-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-open-pink-lid-and-drinking-spout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-polished-steel-neck-with-external-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-push-button-flip-lid-in-use.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261214/sp261214-raised-purple-folding-carry-ring.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-refilling-the-open-steel-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/sp261214/sp261214-sus-304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sp261214/sp261214-trackside-training-bench.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/sports-bottles-transparent.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/sports-bottles.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/tb261101/tb261101-base-detail-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-capacity.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-color-range-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-hero-cutout.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261101/tb261101-lifestyle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-open-mouth-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-removable-parts.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-removable-straw-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-steel-liner-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-straw-sip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261101/tb261101-threaded-lid-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261201/tb261201-angular-side-handle-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261201/tb261201-center-press-lid-release.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261201/tb261201-four-tumbler-colorways-en.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261201/tb261201-ice-refill-wide-opening.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261201/tb261201-lid-underside-white-straw.png": [
+    192,
+    480,
+    728
+  ],
+  "/images/products/tb261201/tb261201-pink-press-lid-tumbler-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261201/tb261201-pink-tapered-base-care-markings.png": [
+    192,
+    480,
+    632
+  ],
+  "/images/products/tb261201/tb261201-pink-tumbler-design-studio.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261201/tb261201-press-to-open-lid-guide-en.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261201/tb261201-removable-straw-lid-cleaning.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261201/tb261201-sus304-stainless-steel-liner.png": [
+    192,
+    480,
+    1128
+  ],
+  "/images/products/tb261201/tb261201-tumbler-lid-straw-components.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261201/tb261201-wide-refill-opening.png": [
+    192,
+    480,
+    724
+  ],
+  "/images/products/tb261202/tb261202-clear-lid-and-straw-assembly.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261202/tb261202-clear-radial-ribbed-straw-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261202/tb261202-dusty-pink-tumbler-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261202/tb261202-large-tumbler-workday-hydration.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261202/tb261202-narrow-pink-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261202/tb261202-slim-side-handle-carry-natural-grip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261202/tb261202-stainless-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261202/tb261202-studio-desk-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261202/tb261202-upright-pink-straw-sip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261202/tb261202-wide-mouth-ice-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261202/tb261202-wide-smooth-steel-rim.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261203/tb261203-bookshop-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261203/tb261203-clear-straw-cover-and-tether.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-exposed-straw-tip.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-hinged-panel-direct-sip-opening.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-hinged-panel-open-for-direct-sipping.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261203/tb261203-ivory-coral-dual-drink-tumbler-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261203/tb261203-open-ended-coral-side-handle.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-open-hook-handle-carry-natural-grip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261203/tb261203-stainless-steel-liner.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-straw-cover-removed.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-tapered-base-care-markings.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261203/tb261203-tethered-cover-lift.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261203/tb261203-wide-mouth-ice-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261203/tb261203-wide-steel-mouth-with-lid-removed.png": [
+    192,
+    480,
+    1000
+  ],
+  "/images/products/tb261204/tb261204-304-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-clear-dual-drink-lid-closed.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-closed-loop-handle-carry-natural-grip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261204/tb261204-denim-blue-handled-tumbler-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-design-studio-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-direct-sip-port-open.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-flip-cover-direct-sip-port.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261204/tb261204-navy-base-denim-finish.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-navy-straw-spout-raised.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261204/tb261204-raised-straw-spout-cafe.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261204/tb261204-wide-mouth-ice-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261204/tb261204-wide-stainless-steel-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-99mm-steel-opening.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-bent-straw-cafe-sip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261205/tb261205-clear-lid-navy-tab.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-desk-hydration-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-high-gloss-ribbed-finish.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261205/tb261205-metal-straw-and-bent-tip.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-navy-ribbed-tumbler-cutout.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-oval-handle-top-grip.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261205/tb261205-ribbed-tumbler-color-lineup.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-stepped-base-and-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261205/tb261205-wide-mouth-ice-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261206/tb261206-304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-fixed-angular-side-handle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-hinged-tab-open-for-direct-sipping.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-mist-blue-tapered-dual-sip-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-morning-commute-hydration.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-narrow-base-in-car-cup-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261206/tb261206-open-hinged-direct-sip-lid.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261206/tb261206-overhand-grip-on-fixed-side-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261206/tb261206-seven-matching-handle-and-straw-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-straight-straw-installed-in-dual-sip-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-tapered-76mm-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261206/tb261206-wide-mouth-ice-refill.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261206/tb261206-wide-stainless-steel-opening.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-101mm-stainless-steel-mouth.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-black-78mm-stepped-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-black-crystalline-finish-straw-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-crystalline-black-finish-in-daylight.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261207/tb261207-fixed-dark-two-tone-side-handle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-overhand-grip-on-rectangular-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261207/tb261207-stainless-steel-liner-overhead.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-stepped-base-in-car-cup-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261207/tb261207-underside-of-black-straw-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261207/tb261207-wide-steel-opening-for-ice.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261207/tb261207-window-side-workday-hydration.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-101mm-wide-stainless-steel-rim.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-five-pearlescent-ombre-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-lavender-lid-with-metal-straw.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-lavender-mint-ombre-in-window-light.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261208/tb261208-lavender-mint-ombre-travel-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-mint-stepped-base-and-care-marking.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-overhand-grip-on-two-tone-side-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261208/tb261208-pearlescent-tumbler-creative-studio-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-removable-metal-straw-and-lavender-mouthpiece.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-sipping-from-lavender-tipped-metal-straw.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261208/tb261208-stainless-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261208/tb261208-stepped-mint-base-in-car-cup-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261208/tb261208-underside-of-lavender-straw-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-304-stainless-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-92mm-steel-rim-and-windowed-band.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-bent-straw-installed-in-purple-lid.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-cafe-lifestyle-bent-straw-sip.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-flip-open-direct-sip-lid.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261209/tb261209-lifted-flap-and-direct-sip-opening.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-overhand-grip-on-open-side-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261209/tb261209-pink-lilac-iridescent-dual-sip-tumbler.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-pink-lilac-iridescent-finish-in-daylight.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261209/tb261209-pink-tapered-base-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-purple-threaded-lid-and-straw-port-plug.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-separated-lid-and-bent-metal-straw.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-six-iridescent-tumbler-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261209/tb261209-tapered-base-in-console-cup-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261210/tb261210-304-stainless-steel-flask-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-43mm-steel-neck-with-recessed-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-eight-cup-cap-travel-flask-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-front-view-walking-with-side-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261210/tb261210-lifting-the-spoon-from-its-side-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261210/tb261210-navy-insulated-travel-flask-with-cup-and-spoon.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-pouring-tea-into-the-rounded-cap-cup.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261210/tb261210-refilling-the-open-steel-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tb261210/tb261210-removable-perforated-metal-spoon.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-round-98mm-flask-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-rounded-serving-cup-with-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-side-handle-and-spoon-holder.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-sports-field-break-with-navy-travel-flask.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tb261210/tb261210-threaded-inner-stopper-pink-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/tumbler-transparent.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/tumbler.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/water-bottle-transparent.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/water-bottle.png": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261201/wb261201-304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-48mm-steel-mouth-and-internal-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-city-greenway-bag-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-cream-paint-splatter-water-bottle-orange-cap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-direct-drinking-from-steel-rim.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261201/wb261201-four-paint-splatter-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-paint-splatter-artwork-in-daylight.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261201/wb261201-pale-green-screw-cap-underside.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-round-72mm-base-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261201/wb261201-round-base-in-compatible-car-cup-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261201/wb261201-turning-the-orange-screw-cap.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261202/wb261202-40mm-polished-steel-drinking-rim.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261202/wb261202-direct-sip-from-polished-steel-rim.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261202/wb261202-glossy-pink-to-coral-finish-in-daylight.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261202/wb261202-pink-screw-cap-threaded-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261202/wb261202-pink-to-coral-glossy-ombre-water-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261202/wb261202-rounded-coral-pink-base-view.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261202/wb261202-six-glossy-water-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261202/wb261202-slim-pink-bottle-in-compatible-bicycle-cage.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261202/wb261202-sus-316-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261202/wb261202-turning-the-pale-pink-screw-cap.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261202/wb261202-window-side-commute-with-pink-ombre-bottle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-304-stainless-steel-liner-overhead.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-49mm-steel-mouth-with-internal-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-black-carry-cap-threaded-insert-and-seal.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-carrying-bottle-from-black-top-loop.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261203/wb261203-petrol-teal-72mm-base-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-raspberry-petrol-ombre-carry-loop-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-raspberry-to-petrol-satin-gradient-in-daylight.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261203/wb261203-refilling-through-the-49mm-steel-mouth.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261203/wb261203-reserve-walk-break-water-bottle-right-hand.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261203/wb261203-threaded-cap-with-light-seal-ring.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261203/wb261203-three-powder-coated-gradient-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-304-stainless-steel-liner-overhead.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-73mm-steel-mouth-with-recessed-threads.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/wb261204/wb261204-adding-ice-through-wide-steel-mouth.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261204/wb261204-carrying-from-the-red-top-handle.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261204/wb261204-day-hike-preparation-with-1100ml-water-bottle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-detached-red-cap-and-clear-threads.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261204/wb261204-four-bright-carry-handle-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-integrated-red-rectangular-carry-handle.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/wb261204/wb261204-orange-88mm-round-base-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-red-orange-ombre-wide-mouth-water-bottle.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-red-screw-cap-with-clear-threaded-underside.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261204/wb261204-red-to-orange-powder-coat-in-daylight.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261204/wb261204-transparent-threaded-lid-component.png": [
+    192,
+    480,
+    800
+  ],
+  "/images/products/wb261205/wb261205-304-stainless-steel-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-49mm-steel-mouth-and-recessed-threads.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-assembled-threaded-lid-and-short-carry-cord.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-direct-drinking-from-the-navy-insert.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261205/wb261205-front-view-carry-by-short-cord.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261205/wb261205-gray-72mm-round-base-detail.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-gray-blue-cream-and-black-bottle-colorways.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-gray-navy-carry-cord-water-bottles-two-sizes.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-navy-drinking-insert.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-navy-screw-cap-underside-and-cord.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261205/wb261205-refilling-through-the-open-steel-mouth.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261205/wb261205-slim-base-in-a-compatible-console-holder.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261205/wb261205-station-bench-commute-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261206/wb261206-500ml-pistachio-green-water-bottle-aqua-cap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261206/wb261206-aqua-screw-cap-stainless-steel-thread.png": [
+    192,
+    480,
+    594
+  ],
+  "/images/products/wb261206/wb261206-bicycle-commute-stone-ledge-lifestyle.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261206/wb261206-color-block-bottle-and-cap-options.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261206/wb261206-direct-sip-from-steel-rim.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261206/wb261206-green-bottle-in-compatible-bicycle-cage.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261206/wb261206-narrow-steel-mouth-recessed-threads.png": [
+    192,
+    480,
+    1036
+  ],
+  "/images/products/wb261206/wb261206-pistachio-and-aqua-color-sample-review.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261206/wb261206-pistachio-bottle-round-base.png": [
+    192,
+    480,
+    921
+  ],
+  "/images/products/wb261206/wb261206-refill-station-narrow-bottle-mouth.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261206/wb261206-stainless-steel-liner-interior.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-detachable-tapered-lid-and-wide-steel-opening.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-drink-from-narrow-blue-screw-neck.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261207/wb261207-front-view-wrist-loop-carry.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261207/wb261207-insulated-water-bottle-color-options.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-mint-blue-insulated-water-bottle-wrist-loop.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-mint-bottle-68mm-round-base.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-mint-water-bottle-everyday-commute.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-narrow-drinking-neck-and-screw-cap.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-rinsing-open-304-steel-liner.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/products/wb261207/wb261207-sus304-stainless-steel-liner.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/products/wb261207/wb261207-wide-steel-mouth-adding-ice.webp": [
+    192,
+    480,
+    1024
+  ],
+  "/images/project-stories/character-gift-collection/character-gift-collection-character-drinkware-gift-set.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/character-gift-collection/character-gift-collection-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/christmas-bear-straw-cups-custom-holiday-gift-boxes.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/character-themed-drinkware-gift-set.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/fitness-wellness-studio-class.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/freightliner-cascadia-trucks.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/latino-tax-express-reception.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/monkey-mouths-community-event.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/nova-business-service-fleet.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/outdoor-motorsport-off-road.webp": [
+    192,
+    480
+  ],
+  "/images/project-stories/clients/space-beans-coffee-shop.jpg": [
+    192,
+    480
+  ],
+  "/images/project-stories/clients/sugar-palette-bakery-cafe.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/tennis-event-stadium.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/ujigami-exhibition-brand-display.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/clients/venetian-nail-spa-storefront.webp": [
+    192,
+    480,
+    755
+  ],
+  "/images/project-stories/freightliner/freightliner-cascadia-trucks.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/freightliner/freightliner-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/freightliner/freightliner-highway-truck.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/freightliner/freightliner-navy-handled-tumbler.webp": [
+    192,
+    480,
+    1020
+  ],
+  "/images/project-stories/freightliner/freightliner-truck-cab.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/la-patrulla-del-monte/la-patrulla-del-monte-custom-off-road-bottles.webp": [
+    192,
+    480,
+    797
+  ],
+  "/images/project-stories/la-patrulla-del-monte/la-patrulla-del-monte-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/la-patrulla-del-monte/la-patrulla-del-monte-off-road-riding.webp": [
+    192,
+    480,
+    1086
+  ],
+  "/images/project-stories/la-patrulla-del-monte/la-patrulla-del-monte-trail-community.webp": [
+    192,
+    480,
+    720
+  ],
+  "/images/project-stories/latino-tax-express/latino-tax-express-branded-tumbler-holiday-packaging.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/latino-tax-express/latino-tax-express-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/latino-tax-express/latino-tax-express-office-reception.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/monkey-mouths/monkey-mouths-community-event.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/monkey-mouths/monkey-mouths-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/nova-customer-gifts/nova-customer-gifts-blue-tumbler-gift-set.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/nova-customer-gifts/nova-customer-gifts-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/nova-customer-gifts/nova-customer-gifts-red-tumbler-packaging.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/nova-customer-gifts/nova-customer-gifts-service-team-fleet.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/space-beans/space-beans-cafe-counter.webp": [
+    192,
+    480,
+    1020
+  ],
+  "/images/project-stories/space-beans/space-beans-coffee-shop-interior.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/space-beans/space-beans-coffee-tumbler-display.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/space-beans/space-beans-custom-coffee-tumblers.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/space-beans/space-beans-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/sportivea/sportivea-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/sportivea/sportivea-sports-content-production.webp": [
+    192,
+    480,
+    1086
+  ],
+  "/images/project-stories/sportivea/sportivea-tennis-event.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/studio-liz/studio-liz-branded-handled-tumbler.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/studio-liz/studio-liz-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/studio-liz/studio-liz-movement-session.webp": [
+    192,
+    480,
+    1086
+  ],
+  "/images/project-stories/studio-liz/studio-liz-reformer-studio.webp": [
+    192,
+    480,
+    1086
+  ],
+  "/images/project-stories/studio-liz/studio-liz-studio-class.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/the-sugar-palette/the-sugar-palette-bakery-cafe-drinkware.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/the-sugar-palette/the-sugar-palette-bakery-display.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/the-sugar-palette/the-sugar-palette-buffalo-drink-cup.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/the-sugar-palette/the-sugar-palette-character-cups.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/the-sugar-palette/the-sugar-palette-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/ujigami/ujigami-custom-blue-bottles.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/ujigami/ujigami-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/ujigami/ujigami-exhibition-branding.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/ujigami/ujigami-exhibition-materials.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/ujigami/ujigami-trade-show-booth.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/project-stories/venetian-nail-spa/venetian-nail-spa-editorial-product-scene-v2.webp": [
+    192,
+    480,
+    1152
+  ],
+  "/images/shipping/air-shipping.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/shipping/land-shipping.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/shipping/sea-freight.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/corporate-drinkware-gifts.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/drinkware-business-solutions-hero.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/manufacturing/bottle-body-tooling.png": [
+    192,
+    480,
+    770
+  ],
+  "/images/solutions/manufacturing/carton-storage-racks.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/manufacturing/component-storage-warehouse.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/manufacturing/cup-body-machine-operation.png": [
+    192,
+    480,
+    768
+  ],
+  "/images/solutions/manufacturing/cup-body-processing-equipment.png": [
+    192,
+    480,
+    912
+  ],
+  "/images/solutions/manufacturing/factory-campus.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/manufacturing/industrial-chamber-equipment.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/manufacturing/product-box-labeling.png": [
+    192,
+    480,
+    901
+  ],
+  "/images/solutions/manufacturing/production-floor-overview.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/manufacturing/production-machine-workshop.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/private-label-design.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/projects/nova-custom-blue-tumbler-gift-box-cards.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/projects/nova-team-and-branded-service-fleet.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/projects/space-beans-coffee-shop-interior.jpg": [
+    192,
+    480
+  ],
+  "/images/solutions/projects/space-beans-custom-coffee-tumblers.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/projects/ujigami-custom-blue-logo-bottles.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/projects/ujigami-trade-show-brand-display.jpg": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/retail-drinkware-collection.png": [
+    192,
+    480,
+    1152
+  ],
+  "/images/solutions/wholesale-sage-yellow-drinkware.png": [
+    192,
+    480,
+    1152
+  ]
+}

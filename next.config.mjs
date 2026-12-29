@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    qualities: [75, 84, 86, 88, 90],
+    loader: "custom",
+    loaderFile: "./static-image-loader.js",
   },
   async redirects() {
     return [
