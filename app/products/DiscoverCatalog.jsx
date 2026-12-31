@@ -1,3 +1,4 @@
+import { glassProducts } from "./[slug]/glassProducts";
 import { sportsProducts } from "./[slug]/sportsProducts";
 import { waterProducts } from "./[slug]/waterProducts";
 import { generatedCoffeeProducts } from "./[slug]/generatedCoffeeProducts";
@@ -46,6 +47,7 @@ const manualProducts = featuredProducts.map((product, index) => ({
 const bulkProducts = Object.entries(bulkProductDetails)
   .filter(([slug, product]) =>
     !redirectedProductSlugs.includes(slug) &&
+    product.categorySlug !== "glass-drinkware" &&
     product.categorySlug !== "sports-bottles" &&
     product.categorySlug !== "water-bottles" &&
     product.category !== "Water Bottle Series",
@@ -61,7 +63,9 @@ const bulkProducts = Object.entries(bulkProductDetails)
     indexable: false,
   }));
 
-const verifiedProducts = Object.entries({ ...verifiedProductDetails, ...sportsProducts, ...waterProducts }).map(
+const verifiedProducts = Object.entries({ ...verifiedProductDetails, ...sportsProducts, ...waterProducts, ...glassProducts })
+  .filter(([, product]) => product.collectionVisible !== false)
+  .map(
   ([slug, product], index) => ({
     slug,
     title: product.title,

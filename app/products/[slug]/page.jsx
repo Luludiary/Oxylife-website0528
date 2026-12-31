@@ -1,6 +1,7 @@
 import { sportsProducts } from "./sportsProducts";
 import { waterProducts } from "./waterProducts";
 import { kidsProducts } from "./kidsProducts";
+import { glassBearCover, glassBearScene, glassProducts } from "./glassProducts";
 import { CoffeeScenarios } from "./CoffeeScenarios";
 import { WhyChooseDiary } from "./WhyChooseDiary";
 import { QualityCarousel } from "./QualityCarousel";
@@ -10,7 +11,7 @@ import { CoffeeProductContent } from "./CoffeeProductContent";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { QuoteForm } from "../../components/QuoteForm";
+import { InquirySection } from "../../components/InquirySection";
 import { products } from "../../components/Sections";
 import { CategoryProductGrid } from "./CategoryProductGrid";
 import { coffeeProductCoverImages } from "./coffeeProductCovers";
@@ -146,16 +147,13 @@ const baseProductDetails = {
     category: "Glass Drinkware Series",
     title: "Custom Glass Tumblers & Drinkware",
     seoTitle: "Custom Glass Tumblers & Drinkware | Wholesale",
-    image: "/images/products/alibaba-bulk/16oz-frosted-tumbler-8009-1.avif",
-    gallery: [
-      "/images/products/alibaba-bulk/16oz-frosted-tumbler-8009-1.avif",
-      "/images/products/alibaba-bulk/1l-frosted-coffee-cup-5062-1.avif",
-    ],
-    capacities: "16oz / 20oz / 1L verified models",
+    image: glassBearCover,
+    gallery: [glassBearCover],
+    capacities: "20 oz",
     metaDescription:
-      "Custom borosilicate glass tumblers and carafes for wholesale, hospitality, retail, and private-label programs. Confirm components, packaging, and testing by model.",
+      "Shop customizable borosilicate glass drinkware for wholesale and private-label gifting. Explore GC261201, a 20 oz bear-shaped glass cup with a silicone lid.",
     collectionIntro:
-      "This collection covers verified borosilicate glass tumblers and carafes. Buyers can compare capacity, lid or infuser configuration, decoration method, protective packaging, and test requirements for the exact model.",
+      "Explore character-shaped borosilicate glass drinkware for retail and gifting. GC261201 pairs a clear bear-shaped glass body with a pink silicone lid.",
   },
   "lunch-boxes": {
     category: "Lunch Box Series",
@@ -516,6 +514,7 @@ const rawProductDetails = {
   ...sportsProducts,
   ...waterProducts,
   ...kidsProducts,
+  ...glassProducts,
 };
 
 const productDetails = Object.fromEntries(
@@ -858,7 +857,7 @@ const categoryScenes = {
   "kids-bottles": "kb261206/kb261206-kids-drinkware-picnic-lifestyle.webp",
   "smart-bottles": "category-smart-bottles.png",
   "plastic-drinkware": "alibaba-bulk/sports-bottle-7648-1.avif",
-  "glass-drinkware": "alibaba-bulk/16oz-frosted-tumbler-8009-1.avif",
+  "glass-drinkware": glassBearScene.slice("/images/products/".length),
   "lunch-boxes": "lunch-boxes/pp-lunch-box-1.avif",
 };
 
@@ -867,7 +866,8 @@ function CategoryCollectionPage({ category, categorySlug, currentPage }) {
   const categoryProducts = Object.entries(productDetails)
     .filter(
       ([, product]) =>
-        product.sourceUrl &&
+        (product.sourceUrl || product.generatedContent) &&
+        product.collectionVisible !== false &&
         product.categorySlug === categorySlug &&
         (categorySlug !== "tumblers" ||
           (product.generatedContent && /^TB/.test(product.sku ?? "") && product.collectionVisible !== false)),
@@ -1034,7 +1034,7 @@ export async function generateMetadata({ params, searchParams }) {
   const item = productDetails[slug];
   if (!item) notFound();
   const categorySlug = item.categorySlug || categoryRoutes[item.category];
-  const isCategoryPage = !item.sourceUrl && categorySlug;
+  const isCategoryPage = !item.sourceUrl && !item.generatedContent && categorySlug;
   const currentPage = isCategoryPage
     ? parsePageNumber(await searchParams)
     : 1;
@@ -1056,7 +1056,7 @@ export async function generateMetadata({ params, searchParams }) {
     alternates: {
       canonical: canonicalUrl,
     },
-    robots: isUnverifiedBulk
+    robots: isUnverifiedBulk || (categorySlug === "glass-drinkware" && item.collectionVisible === false)
       ? { index: false, follow: true }
       : { index: true, follow: true },
     openGraph: {
@@ -1074,7 +1074,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
   const item = productDetails[slug];
   if (!item) notFound();
   const categorySlug = item.categorySlug || categoryRoutes[item.category];
-  const isCategoryPage = !item.sourceUrl && categorySlug;
+  const isCategoryPage = !item.sourceUrl && !item.generatedContent && categorySlug;
 
   if (isCategoryPage) {
     const currentPage = parsePageNumber(await searchParams);
@@ -1128,7 +1128,8 @@ export default async function ProductDetailPage({ params, searchParams }) {
     alt: `${item.primaryKeyword || item.title} application scenario ${index + 1}`,
   }));
   const importedProducts = Object.entries(productDetails)
-    .filter(([, product]) => product.sourceUrl)
+    .filter(([, product]) => (product.sourceUrl || product.generatedContent) &&
+      (product.categorySlug !== "glass-drinkware" || product.collectionVisible !== false))
     .map(([key, product]) => ({ id: key, ...product }));
   const relatedSeed = [...slug].reduce((sum, character) => sum + character.charCodeAt(0), 0);
   const sameCategoryRelated = importedProducts.filter(
@@ -1316,7 +1317,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
           <div className="custom-option-grid">
             {appliedCustomOptions.map((option) => (
               <article className="custom-option-card" key={option.title}>
-                <div className={`custom-option-image ${option.logoCrop ? "is-logo-crop" : ""}`}>
+                {option.image && <div className={`custom-option-image ${option.logoCrop ? "is-logo-crop" : ""}`}>
                   <Image
                     src={option.image}
                     alt={option.title}
@@ -1325,12 +1326,13 @@ export default async function ProductDetailPage({ params, searchParams }) {
                     sizes="(max-width: 640px) 44vw, (max-width: 980px) 30vw, 16vw"
                     quality={88}
                   />
-                </div>
+                </div>}
                 <h3>{option.title}</h3>
               </article>
             ))}
           </div>
 
+          {detailItems.length > 0 && <>
           <h2 className="detail-section-title">Product Details</h2>
           <div className="detail-placeholder-grid">
             {detailItems.map((detail) => (
@@ -1350,6 +1352,8 @@ export default async function ProductDetailPage({ params, searchParams }) {
             ))}
           </div>
 
+          </>}
+          {scenarioItems.length > 0 && <>
           <h2 className="detail-section-title">Application Scenarios</h2>
           <div className="scenario-grid">
             {scenarioItems.map((scenario) => (
@@ -1369,6 +1373,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
             ))}
           </div>
 
+          </>}
           </>}
 
           <h2 className={isCoffee ? "coffee-rule-title" : "detail-section-title"}>Quality Control</h2>
@@ -1393,7 +1398,7 @@ export default async function ProductDetailPage({ params, searchParams }) {
           </div>
 
           </>}
-          {isCoffee ? <CoffeeScenarios /> : <WhyChooseDiary />}
+          {isCoffee ? (categorySlug === "glass-drinkware" ? null : <CoffeeScenarios />) : <WhyChooseDiary />}
 
           <h2 className="detail-section-title">FAQ</h2>
           <ol className="product-faq-list">
@@ -1430,15 +1435,9 @@ export default async function ProductDetailPage({ params, searchParams }) {
         </div>
       </section>
 
-      <section className="product-inquiry-band" id="product-inquiry">
-        <div className="container product-inquiry-grid">
-          <div>
-            <h2>Start Your Custom Product Project</h2>
-            <p>Share the model, quantity, market, logo, packaging, and testing requirements for a configuration-specific quotation.</p>
-          </div>
-          <QuoteForm model={item.sku || item.title} />
-        </div>
-      </section>
+      <InquirySection id="product-inquiry" title="Start Your Custom Product Project" model={item.sku || item.title}>
+        <p>Share the model, quantity, market, logo, packaging, and testing requirements for a configuration-specific quotation.</p>
+      </InquirySection>
     </main>
   );
 }

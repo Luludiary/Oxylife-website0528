@@ -142,6 +142,7 @@ export const verifiedProductDetails = {
   "1l-borosilicate-glass-carafe": fromBulk("1l-frosted-coffee-cup-5062", {
     category: "Glass Drinkware Series",
     categorySlug: "glass-drinkware",
+    collectionVisible: false,
     primaryKeyword: "custom 1L borosilicate glass carafe",
     title: "Custom 1L Borosilicate Glass Carafe",
     seoTitle: "Custom 1L Borosilicate Glass Carafe | Wholesale OEM Supplier",
@@ -237,6 +238,7 @@ export const verifiedProductDetails = {
   "16-20oz-frosted-glass-tumbler": fromBulk("16oz-frosted-tumbler-8009", {
     category: "Glass Drinkware Series",
     categorySlug: "glass-drinkware",
+    collectionVisible: false,
     primaryKeyword: "custom 16oz 20oz frosted glass tumbler",
     title: "Custom 16oz / 20oz Frosted Glass Tumbler",
     seoTitle: "Custom 16oz / 20oz Frosted Glass Tumbler | Wholesale",
@@ -424,4 +426,4 @@ export const verifiedProductDetails = {
   },
 };
 
-export const indexableVerifiedProductSlugs = Object.keys(verifiedProductDetails);
+export const indexableVerifiedProductSlugs = Object.keys(verifiedProductDetails).filter(slug => verifiedProductDetails[slug].collectionVisible !== false);

@@ -1,0 +1,234 @@
+{
+  "hero_eyebrow": "OXYDIARY / BUSINESS SOLUTIONS",
+  "hero_title": "Drinkware solutions, built around your business.",
+  "hero_copy": "We work with brands, importers, retailers and gifting teams to turn a clear brief into a considered drinkware program. From a first market-ready assortment to a recurring supply partnership, we help connect design, production and delivery.",
+  "role_title": "Four ways to work with us.",
+  "role_intro": "Each business buys for a different reason. Find the cooperation route that fits your company, and see how we support your next order.",
+  "role_photo_caption": "From reference colors to an approved product sample.",
+  "markets_title": "Find the market you serve.",
+  "markets_intro": "We build around the people who will use your drinkware. Explore product ideas, applications and procurement solutions for your industry.",
+  "routes_title": "Start where your project is today.",
+  "routes_intro": "Not every project needs a new mold. We help you choose the development route that makes sense for your requirements and launch plan.",
+  "routes": [
+    {
+      "label": "01 / Existing models",
+      "title": "Source from our range.",
+      "text": "Select an available catalog model, confirm capacity, materials, components and order quantity, and request a project-specific quotation.",
+      "link": "/products",
+      "cta": "Explore our products"
+    },
+    {
+      "label": "02 / Private label",
+      "title": "Put your identity on it.",
+      "text": "Start with an existing model and build a distinct product around approved brand colors, compatible finishes, decoration and retail packaging.",
+      "link": "/solutions/brands-private-label",
+      "cta": "Explore private label"
+    },
+    {
+      "label": "03 / OEM & ODM",
+      "title": "Develop a new direction.",
+      "text": "Bring your concept, technical drawings or reference brief. We review structure, tooling, materials, sample requirements and manufacturability before finalizing the development plan.",
+      "link": "/oem-odm",
+      "cta": "Explore OEM & ODM"
+    }
+  ],
+  "process_title": "A clear path from brief to bulk.",
+  "process_intro": "The product is only one part of the order. We plan the decisions and approvals that connect your concept to production.",
+  "steps": [
+    {
+      "title": "Define",
+      "text": "Model, market, quantity, destination, target price and timing."
+    },
+    {
+      "title": "Refine",
+      "text": "Confirm colors, materials, components, artwork and packaging."
+    },
+    {
+      "title": "Approve",
+      "text": "Review the sample, dimensions, function and agreed inspection scope."
+    },
+    {
+      "title": "Deliver",
+      "text": "Produce to the approved specification; plan packing and export with the order."
+    }
+  ],
+  "process_link": "/oem-odm",
+  "quality_link": "/quality",
+  "proof_title": "From a brief to a brand story.",
+  "proof_intro": "Explore how product, branding and presentation have come together in our published project stories.",
+  "faqs": [
+    {
+      "q": "Which drinkware solution is right for my business?",
+      "a": "Start with how you buy and sell: a brand building its own range, a distributor planning bulk orders, a retailer selecting merchandise, or a team creating gifts. Then explore your industry and share your intended use, quantities and target market so we can recommend a suitable route."
+    },
+    {
+      "q": "Can we start with existing models and customize them later?",
+      "a": "Yes. Existing models offer a useful starting point when the shape and function already fit. We can review available colors, suitable decoration, compatible components and packaging options. We confirm minimum order quantities and timing for each configuration before quoting."
+    },
+    {
+      "q": "What information should I provide for a useful quotation?",
+      "a": "Share the model or references, destination market, intended use, expected order quantity, target delivery date, and any logo or packaging requirements. If your buyer or retailer requires specific testing, mention that too so we can confirm the applicable scope."
+    }
+  ],
+  "cta_title": "Tell us what you want to build.",
+  "cta_copy": "Share your market, product direction, quantity and destination with us. We’ll help you find the right starting point, then confirm the work needed to move your project forward.",
+  "cta_link": "/contact",
+  "seo": {
+    "title": "Custom Drinkware Solutions for Brands & Businesses | OxyDiary",
+    "description": "Explore OxyDiary's custom drinkware solutions for brands, wholesalers, retail and gifting programs. Find the right industry, product and development route.",
+    "canonical": "/solutions",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://oxylifediary.com/solutions#webpage",
+          "url": "https://oxylifediary.com/solutions",
+          "name": "Custom Drinkware Solutions for Brands & Businesses | OxyDiary",
+          "description": "Explore OxyDiary's custom drinkware solutions for brands, wholesalers, retail and gifting programs. Find the right industry, product and development route.",
+          "isPartOf": {
+            "@type": "WebSite",
+            "url": "https://oxylifediary.com/",
+            "name": "OxyDiary"
+          },
+          "breadcrumb": {
+            "@id": "https://oxylifediary.com/solutions#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://oxylifediary.com/solutions#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://oxylifediary.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Solutions Overview",
+              "item": "https://oxylifediary.com/solutions"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hero": {
+    "src": "/images/solutions/overview/hero.webp",
+    "alt": "Three different OxyDiary sample drinkware shapes and color swatches on a softly sunlit design workbench.",
+    "width": 1600,
+    "height": 900
+  },
+  "rolePhoto": {
+    "src": "/images/solutions/overview/process.webp",
+    "alt": "A designer compares two physical dark finish swatches beside a charcoal textured straw tumbler at a naturally lit worktable.",
+    "width": 1536,
+    "height": 1024
+  },
+  "markets": [
+    {
+      "key": "coffee",
+      "name": "Coffee & Dessert",
+      "sub": "Signature merchandise",
+      "href": "/solutions/coffee-dessert",
+      "image": {
+        "src": "/images/home/markets/coffee.webp",
+        "alt": "Wide sunlit coffee and dessert café with staff serving customers and guests seated near the windows.",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "key": "fitness",
+      "name": "Fitness & Wellness",
+      "sub": "Branded hydration",
+      "href": "/solutions/fitness-wellness",
+      "image": {
+        "src": "/images/home/markets/fitness.webp",
+        "alt": "A bright Pilates studio with reformer equipment, clients and a trainer during a relaxed session.",
+        "width": 1448,
+        "height": 1086
+      }
+    },
+    {
+      "key": "brands",
+      "name": "Drinkware & Lifestyle",
+      "sub": "Private-label collections",
+      "href": "/solutions/drinkware-lifestyle",
+      "image": {
+        "src": "/images/home/markets/brands.webp",
+        "alt": "A light-filled lifestyle boutique with clothing, carefully arranged home goods and shoppers.",
+        "width": 1448,
+        "height": 1086
+      }
+    },
+    {
+      "key": "gift",
+      "name": "Corporate Gifting",
+      "sub": "Branded gift programs",
+      "href": "/solutions/corporate-gifts",
+      "image": {
+        "src": "/images/home/markets/gift.webp",
+        "alt": "Colleagues arranging simple gift boxes in a contemporary daylit meeting room.",
+        "width": 1448,
+        "height": 1086
+      }
+    },
+    {
+      "key": "travel",
+      "name": "Travel & Attractions",
+      "sub": "Destination-inspired goods",
+      "href": "/solutions/travel-attractions",
+      "image": {
+        "src": "/images/home/markets/travel.webp",
+        "alt": "Visitors browse a timber visitor-centre shop with large windows framing a mountain landscape.",
+        "width": 1448,
+        "height": 1086
+      }
+    }
+  ],
+  "cases": [
+    {
+      "key": "space-beans",
+      "label": "CAFÉ MERCHANDISE",
+      "name": "SPACE BEANS",
+      "text": "One space-inspired café identity across three coordinated tumbler colors.",
+      "href": "/project-stories/space-beans",
+      "image": {
+        "src": "/images/project-stories/space-beans/space-beans-editorial-product-scene-v2.webp",
+        "alt": "Red, black and white SPACE BEANS coffee tumblers on a café counter.",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "key": "nova",
+      "label": "CUSTOMER GIFTING",
+      "name": "NOVA",
+      "text": "A branded tumbler, presentation box and referral card make a coordinated thank-you.",
+      "href": "/project-stories/nova-customer-gifts",
+      "image": {
+        "src": "/images/project-stories/nova-customer-gifts/nova-customer-gifts-editorial-product-scene-v2.webp",
+        "alt": "Three blue NOVA customer gift tumblers and matching branded box on a home entry console.",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "key": "ujigami",
+      "label": "EVENT MERCHANDISE",
+      "name": "UJIGAMI",
+      "text": "Signature blue drinkware echoes the visual identity of a trade-show program.",
+      "href": "/project-stories/ujigami",
+      "image": {
+        "src": "/images/project-stories/ujigami/ujigami-editorial-product-scene-v2.webp",
+        "alt": "Three blue UJIGAMI branded bottles with white logo and lower wave artwork in a trade show setting.",
+        "width": 1536,
+        "height": 1024
+      }
+    }
+  ]
+}

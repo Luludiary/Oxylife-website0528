@@ -1,0 +1,52 @@
+[
+  {
+    "key": "coffee",
+    "industry": "coffee",
+    "title": "Coffee & Dessert",
+    "desc": "Branded café drinkware, signature cold cups and seasonal collectibles made for every new menu.",
+    "alt": "Wide sunlit coffee and dessert café with staff serving customers and guests seated near the windows.",
+    "w": 1536,
+    "h": 1024,
+    "type": "CAFÉS · DESSERT CHAINS"
+  },
+  {
+    "key": "fitness",
+    "industry": "fitness",
+    "title": "Fitness & Wellness",
+    "desc": "Hydration essentials for activewear brands, fitness studios and everyday wellbeing.",
+    "alt": "A bright Pilates studio with reformer equipment, clients and a trainer during a relaxed session.",
+    "w": 1448,
+    "h": 1086,
+    "type": "ACTIVE LIFESTYLES"
+  },
+  {
+    "key": "brands",
+    "industry": "lifestyle",
+    "title": "Drinkware & Lifestyle",
+    "desc": "Distinctive, coordinated collections for brands and design-led retailers.",
+    "alt": "A light-filled lifestyle boutique with clothing, carefully arranged home goods and shoppers.",
+    "w": 1448,
+    "h": 1086,
+    "type": "BRANDS · RETAIL"
+  },
+  {
+    "key": "gift",
+    "industry": "gifting",
+    "title": "Corporate Gifting",
+    "desc": "Considered branded gifts for employee programs, events and client appreciation.",
+    "alt": "Colleagues arranging simple gift boxes in a contemporary daylit meeting room.",
+    "w": 1448,
+    "h": 1086,
+    "type": "GIFTS · PROMOTIONS"
+  },
+  {
+    "key": "travel",
+    "industry": "travel",
+    "title": "Travel & Attractions",
+    "desc": "Location-inspired keepsakes and collectible drinkware for visitor destinations.",
+    "alt": "Visitors browse a timber visitor-centre shop with large windows framing a mountain landscape.",
+    "w": 1448,
+    "h": 1086,
+    "type": "DESTINATIONS · SOUVENIRS"
+  }
+]

@@ -21,14 +21,14 @@ export function CoffeeProductContent({item, images}) {
     {title: "What Buyers Should Know", text: "Confirm lid compatibility, capacity, logo placement, packaging and project quantity before ordering.", image: images[5] || images[2] || images[0]},
     {title: "Custom Logo & Design Examples", text: "Explore available decoration positions, custom colors and logo treatments. Request a free design and mockup for your brand.", image: images[3] || images[0]},
   ];
-  const options = [
+  const options = item.editorialCustomization?.options || [
     ["Custom Colors", "/images/coffee-programs/custom-colors-v2.png"],
     ["Custom Packaging", "/images/coffee-programs/custom-packaging-v2.png"],
     ["Logo Methods", "/images/coffee-programs/logo-methods-v2.png"],
   ];
   return <div className="coffee-content">
     <CoffeeEditorial item={item} images={images} />
-    <section className="coffee-custom-details"><h2 className="coffee-rule-title">Customization Options</h2><p className="coffee-custom-intro">From custom body and lid mold development to 10 surface finish options, logo and artwork design, personalized packaging, and accessories, we offer complete OEM &amp; ODM solutions tailored to your brand.</p>
+    <section className="coffee-custom-details"><h2 className="coffee-rule-title">Customization Options</h2><p className="coffee-custom-intro">{item.editorialCustomization?.intro || "From custom body and lid mold development to 10 surface finish options, logo and artwork design, personalized packaging, and accessories, we offer complete OEM & ODM solutions tailored to your brand."}</p>
       <div className="coffee-options">{options.map(([title, image]) => <figure key={title}><Image src={image} alt={title} width={420} height={420} sizes="(max-width: 700px) 90vw, 28vw" quality={86}/><figcaption>{title}</figcaption></figure>)}</div>
     </section>
     <WhyChooseDiary />

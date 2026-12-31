@@ -251,3 +251,15 @@ body main:not(.od-main) {
   }
   body:not(:has(.od-main)) .od-contact summary {font-size:12px;padding:9px 12px}
 }
+
+/* GC261201 front photo includes the full glass cup and lid. */
+body .product-detail-page[data-product-sku="GC261201"] .product-main-image img.is-hero-cover {
+  width: 62%;
+  height: 72%;
+  object-fit: contain;
+}
+@media (max-width: 700px) {
+  body .product-detail-page[data-product-sku="GC261201"] .product-main-image img.is-hero-cover {
+    width: 72%;
+  }
+}

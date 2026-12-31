@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { QuoteForm } from "./QuoteForm";
+import { InquirySection } from "./InquirySection";
 import { QualityInspection } from "./QualityInspection";
 
 export const products = [
@@ -49,8 +49,8 @@ export const products = [
   {
     id: "glass-drinkware",
     title: "Glass Drinkware",
-    image: "/images/products/alibaba-bulk/16oz-frosted-tumbler-8009-1.avif",
-    alt: "Frosted borosilicate glass tumblers",
+    image: "/images/products/gc261201/gc261201-bear-glass-cup-front.png",
+    alt: "Bear-shaped borosilicate glass cup with a pink silicone lid",
   },
   {
     id: "lunch-boxes",
@@ -502,36 +502,15 @@ export function ShippingQuoteSection() {
   ];
 
   return (
-    <section className="section section-alt">
-      <div className="container shipping-quote">
-        <div className="shipping-panel">
-          <p className="eyebrow">Global fast shipping</p>
-          <h2>Reliable Export Delivery</h2>
-          <p>
-            We support ocean freight, land transport, air freight, and global
-            delivery coordination for wholesale and promotional orders.
-          </p>
-          <div className="ship-grid">
-            {shippingModes.map((mode) => (
-              <article className="ship-tile" key={mode.title}>
-                <Image
-                  src={mode.image}
-                  alt={mode.alt}
-                  width={520}
-                  height={520}
-                  quality={90}
-                />
-              </article>
-            ))}
-          </div>
-        </div>
-        <div className="quote-panel">
-          <h2>Request a Quote</h2>
-          <p>Tell us your requirements, and we will reply within 24 hours.</p>
-          <QuoteForm />
-        </div>
+    <InquirySection id="quote" eyebrow="Global fast shipping" title="Reliable Export Delivery"
+      formIntro={<p>Tell us your requirements, and we will reply within 24 hours.</p>}>
+      <p>We support ocean freight, land transport, air freight, and global delivery coordination for wholesale and promotional orders.</p>
+      <div className="inquiry-shipping-images">
+        {shippingModes.map(({ title, image, alt }) => (
+          <Image key={title} src={image} alt={alt} width={520} height={520} sizes="(max-width: 760px) 28vw, 140px" />
+        ))}
       </div>
-    </section>
+    </InquirySection>
   );
 }
 

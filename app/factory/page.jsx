@@ -334,9 +334,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <div id="quote">
-        <ShippingQuoteSection />
-      </div>
+      <ShippingQuoteSection />
     </main>
   );
 }

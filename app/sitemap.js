@@ -1,3 +1,5 @@
+import { industryLinks } from "./solutions/industry-links";
+import { glassProducts } from "./products/[slug]/glassProducts";
 import { stories } from './project-stories/stories';
 import { indexableVerifiedProductSlugs } from "./products/[slug]/verifiedProducts";
 import { resourceList } from "./_data/editorialContent";
@@ -44,9 +46,12 @@ const staticRoutes = [
   "/products/1000ml-ceramic-lined-straw-sports-bottle-sp261204",
   "/products/600ml-slim-flip-top-sports-bottle-sp261203",
   "/project-stories",
-  "/solutions", "/solutions/brands-private-label", "/solutions/wholesale", "/solutions/corporate-gifts", "/solutions/retail",
+  "/solutions", "/solutions/brands-private-label", "/solutions/wholesale", "/solutions/retail",
+  ...industryLinks.map(({ href }) => href),
   "",
   "/products",
+  "/products/new-arrivals",
+  "/products/best-sellers",
   "/oem-odm",
   "/factory",
   "/quality",
@@ -84,6 +89,7 @@ const curatedProductSlugs = [
 
   "custom-kids-insulated-stainless-steel-bottle",
   ...indexableVerifiedProductSlugs,
+  ...Object.keys(glassProducts),
 ];
 
 export default function sitemap() {

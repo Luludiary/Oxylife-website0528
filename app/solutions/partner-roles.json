@@ -1,0 +1,93 @@
+{
+  "home": {
+    "eyebrow": "WHO WE HELP",
+    "title": "Made for your business.",
+    "intro": "Whether you create, source, sell or gift, we help you build drinkware around the way your business works."
+  },
+  "roles": [
+    {
+      "key": "brands",
+      "name": "Brands & Private Label",
+      "headline": "Make the collection yours.",
+      "home_copy": "We bring your design direction to life through coordinated colors, finishes, logos and packaging.",
+      "overview_copy": "We help you turn a brand concept into a coherent drinkware range. Start with an existing silhouette or discuss new product development, then refine the finish, components and presentation before approved samples.",
+      "buyer_need": "A distinctive product identity, without losing sight of feasibility, quantities or launch timing.",
+      "focus": [
+        "Brand-led design",
+        "Color & finish matching",
+        "Sample approval"
+      ],
+      "link": "/solutions/brands-private-label",
+      "link_text": "Explore private label",
+      "image": {
+        "src": "/images/home/how-we-work/brands.webp",
+        "alt": "Designer compares raspberry and petrol-blue finish samples beside an ombré insulated water bottle.",
+        "width": 800,
+        "height": 639
+      }
+    },
+    {
+      "key": "wholesale",
+      "name": "Wholesalers & Importers",
+      "headline": "Build a supply program you can grow with.",
+      "home_copy": "We plan model assortments, order quantities, quality requirements and replenishment with you.",
+      "overview_copy": "We help you build a well-defined assortment with quantities by SKU, approved specifications, carton requirements and order milestones. For repeat orders, we confirm availability and production timing against your approved product record.",
+      "buyer_need": "Clear product specifications, workable purchase quantities and a repeatable supply plan.",
+      "focus": [
+        "Focused assortments",
+        "Inspections by order",
+        "Repeat-order planning"
+      ],
+      "link": "/solutions/wholesale",
+      "link_text": "Explore wholesale",
+      "image": {
+        "src": "/images/home/how-we-work/wholesale.webp",
+        "alt": "Distributor checks two sizes of gray-lilac carry-cord bottles beside orderly shipping cartons.",
+        "width": 800,
+        "height": 639
+      }
+    },
+    {
+      "key": "retail",
+      "name": "Retail & E-commerce",
+      "headline": "Make every product earn its place.",
+      "home_copy": "We curate coordinated drinkware ranges with thoughtful retail packaging and labeling.",
+      "overview_copy": "We help you select complementary products, capacities and colorways suited to your retail or online channel. Build the assortment with packaging, labels and inserts in mind, then review the presentation and SKU plan before ordering.",
+      "buyer_need": "A cohesive range that fits your price positioning, shelf space and customer preferences.",
+      "focus": [
+        "Merchandise selection",
+        "Retail packaging",
+        "Seasonal refreshes"
+      ],
+      "link": "/solutions/retail",
+      "link_text": "Explore retail programs",
+      "image": {
+        "src": "/images/home/how-we-work/retail.webp",
+        "alt": "Retail buyer reviews a lavender flip-lid coffee cup, rabbit-ear kids bottle and plain packaging sample.",
+        "width": 800,
+        "height": 639
+      }
+    },
+    {
+      "key": "gifting",
+      "name": "Gifting & Promotional Agencies",
+      "headline": "Bring every branded project together.",
+      "home_copy": "We coordinate drinkware, logo artwork and presentation around your client brief.",
+      "overview_copy": "We support gift agencies, promotional merchandise teams and businesses planning a branded program. We work from the recipient, budget and arrival date to select the drinkware, decoration and packaging, then confirm the project specification.",
+      "buyer_need": "A clear approval process, brand consistency and packaging planned around the delivery deadline.",
+      "focus": [
+        "Client artwork review",
+        "Gift presentation",
+        "Event scheduling"
+      ],
+      "link": "/solutions/corporate-gifts",
+      "link_text": "Explore gifting solutions",
+      "image": {
+        "src": "/images/home/how-we-work/gifting.webp",
+        "alt": "Gifting project designer reviews logo-placement diagrams and fitted packaging beside an ivory handled tumbler.",
+        "width": 800,
+        "height": 639
+      }
+    }
+  ]
+}

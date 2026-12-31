@@ -3,8 +3,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import "./navigation-menus.css";
+import { industryLinks } from "../solutions/industry-links";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+
+const solutionDiscovery = [
+  { href: "/solutions", label: "Solutions Overview" },
+  { href: "/project-stories", label: "Project Stories" },
+];
 
 const productLinks = [
   { href: "/products/coffee-cups", label: "Coffee Cups" },
@@ -20,6 +26,8 @@ const productLinks = [
 
 export function Header() {
   const pathname = usePathname();
+  const isHome = pathname === "/";
+  const [atTop, setAtTop] = useState(true);
   const [open, setOpen] = useState(false);
   const [activeMenu, setActiveMenu] = useState(null);
   const [hidden, setHidden] = useState(false);
@@ -30,16 +38,18 @@ export function Header() {
     let previousY = window.scrollY;
     const onScroll = () => {
       const y = window.scrollY;
+      setAtTop(y < 20);
       if (y < 20 || open || pointerInside.current || keyboardInside.current) setHidden(false);
       else if (y > previousY + 3) setHidden(true);
       else if (y < previousY - 3) setHidden(false);
       previousY = y;
     };
     const onPointer = event => { if (event.clientY <= 28) setHidden(false); };
+    onScroll();
     window.addEventListener("scroll", onScroll, {passive:true});
     window.addEventListener("pointermove", onPointer, {passive:true});
     return () => { window.removeEventListener("scroll",onScroll); window.removeEventListener("pointermove",onPointer); };
-  }, [open]);
+  }, [open, pathname]);
   useEffect(() => { setHidden(false); setActiveMenu(null); setOpen(false); }, [pathname]);
   useEffect(() => {
     const closeOutside = event => {
@@ -86,10 +96,10 @@ export function Header() {
   const categoryLink = item => (
     <Link key={item.href} href={item.href} onClick={closeNavigation}>{item.label}</Link>
   );
-  const stainless = [0, 1, 3, 4, 2, 5].map(index => productLinks[index]);
+  const stainless = [0, 1, 3, 4, 5, 2].map(index => productLinks[index]);
 
   return (
-    <header ref={headerRef} className={"site-header" + (hidden && !open ? " is-scroll-hidden" : "")}
+    <header ref={headerRef} className={"site-header home-header" + (isHome ? " is-home-overlay" : "") + (isHome && atTop && !activeMenu && !open ? " home-header-transparent" : "") + (hidden && !open ? " is-scroll-hidden" : "")}
       onPointerEnter={() => { pointerInside.current=true; setHidden(false); }}
       onPointerLeave={() => { pointerInside.current=false; }}
       onFocusCapture={() => { keyboardInside.current=true; setHidden(false); }}
@@ -97,10 +107,11 @@ export function Header() {
       <div className="nav-wrap">
         <Link className="brand" href="/" aria-label="OXYDIARY home">
           <Image
-            src="/images/logo.png"
+            src="/images/oxydiary-wordmark.png"
             alt="OxyDiary"
-            width={580}
-            height={175}
+            width={740}
+            height={166}
+            unoptimized
             priority
           />
           <span>CUSTOM DRINKWARE MANUFACTURER</span>
@@ -116,43 +127,51 @@ export function Header() {
           <span />
         </button>
         <nav className={`main-nav ${open ? "is-open" : ""}`}>
-          <Link
-            href="/"
-            className={pathname === "/" ? "is-active" : ""}
-            onClick={() => setOpen(false)}
-          >
-            Home
-          </Link>
           {menu("products", "Products", pathname.startsWith("/products"), (
             <div className="products-mega-grid">
               <div className="products-mega-discover">
                 <p>Discover</p>
-                <Link href="/products#new" onClick={closeNavigation}>New Arrivals</Link>
-                <Link href="/products#popular" onClick={closeNavigation}>Best Sellers</Link>
-                <Link href="/products#design" onClick={closeNavigation}>New Design Series</Link>
-                <p className="products-mega-other">Other Products</p>
-                {productLinks.slice(6).map(categoryLink)}
+                <Link href="/products/new-arrivals" onClick={closeNavigation}>New arrivals</Link>
+                <Link href="/products/best-sellers" onClick={closeNavigation}>Best sellers</Link>
+                <Link href="/products#design" onClick={closeNavigation}>New design series</Link>
               </div>
               <div>
-                <p>Stainless Steel</p>
+                <p>Drinkware</p>
                 {stainless.map(categoryLink)}
+              </div>
+              <div>
+                <p>More collections</p>
+                {[7, 6, 8].map(index => categoryLink(productLinks[index]))}
               </div>
               <Link href="/products" className="products-mega-feature" onClick={closeNavigation}>
                 <Image src="/images/solutions/retail-drinkware-collection.png" width={395} height={405}
                   alt="Coordinated drinkware collection with bottles, tumblers and mugs" sizes="(max-width: 980px) 0px, 350px" />
-                <span>Discover Our Collections →</span>
+                <span>Explore the range</span>
               </Link>
             </div>
           ))}
           {menu("solutions", "Solutions", pathname.startsWith("/solutions") || pathname.startsWith("/project-stories"), (
-            <>
-              <Link href="/solutions" onClick={closeNavigation}>Solutions Overview</Link>
-              <Link href="/project-stories" onClick={closeNavigation}>Project Stories</Link>
-            </>
+            <div className="solutions-mega-grid">
+              <div className="solutions-mega-row solutions-mega-head">
+                <p>By Market</p>
+                <p>Discover More</p>
+              </div>
+              {industryLinks.map(({ key, label, href }, index) => (
+                <div className="solutions-mega-row" key={key}>
+                  <Link href={href} onClick={closeNavigation}>{label}</Link>
+                  {solutionDiscovery[index] && (
+                    <Link href={solutionDiscovery[index].href} onClick={closeNavigation}>
+                      {solutionDiscovery[index].label}
+                    </Link>
+                  )}
+                </div>
+              ))}
+            </div>
           ))}
-          <Link href="/oem-odm" className={pathname === "/oem-odm" ? "is-active" : ""} onClick={closeNavigation}>OEM/ODM</Link>
-          {menu("manufacturing", "Manufacturing", pathname === "/factory" || pathname === "/quality", (
+          <Link href="/oem-odm" className={pathname === "/oem-odm" ? "is-active" : ""} onClick={closeNavigation}>Customization</Link>
+          {menu("manufacturing", "Company", pathname === "/factory" || pathname === "/quality" || pathname === "/about", (
             <>
+              <Link href="/about" onClick={closeNavigation}>About Us</Link>
               <Link href="/factory" onClick={closeNavigation}>Factory &amp; Capabilities</Link>
               <Link href="/quality" onClick={closeNavigation}>Quality &amp; Compliance</Link>
             </>
@@ -163,7 +182,6 @@ export function Header() {
               <Link href="/faq" onClick={closeNavigation}>FAQ</Link>
             </>
           ))}
-          <Link href="/about" className={pathname === "/about" ? "is-active" : ""} onClick={closeNavigation}>About Us</Link>
           <Link className="quote-link" href="/contact" onClick={() => setOpen(false)}>
             Get a Quote
           </Link>

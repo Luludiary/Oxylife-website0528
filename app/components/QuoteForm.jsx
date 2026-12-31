@@ -8,8 +8,10 @@ function Field({ home, label, wide, children }) {
   return <label className={wide ? "od-form-group od-wide" : "od-form-group"}>{label}{children}</label>;
 }
 
-export function QuoteForm({ home = true, model = "" }) {
+export function QuoteForm({ home = true, model = "", industry = "" }) {
   const router = useRouter();
+  const industryLine = industry ? "Industry: " + industry : "";
+  const initialRequirements = [model ? "Model: " + model : "", industryLine].filter(Boolean).map((line) => line + "\n").join("");
   const [status, setStatus] = useState("idle");
   const [message, setMessage] = useState("");
 
@@ -22,6 +24,10 @@ export function QuoteForm({ home = true, model = "" }) {
     const formData = new FormData(form);
     const payload = Object.fromEntries(formData.entries());
     if (model && !payload.Requirements.includes(model)) payload.Requirements = model + "\n" + payload.Requirements;
+
+    if (industryLine && !payload.Requirements.split("\n").includes(industryLine)) {
+      payload.Requirements = industryLine + "\n" + payload.Requirements;
+    }
 
     try {
       const response = await fetch("/api/quote", {
@@ -63,7 +69,7 @@ export function QuoteForm({ home = true, model = "" }) {
       </select></Field>
       <Field home={home} label="Shipping destination"><input className="field" name="Shipping Destination Country" placeholder="Shipping Destination Country" required /></Field>
       <Field home={home} label="Quantity (pcs)" wide><input className="field" name="Quantity (PCS)" placeholder="Quantity (PCS)" required /></Field>
-      <Field home={home} label="Tell us about your project" wide><textarea className="field full" name="Requirements" defaultValue={model ? "Model: " + model + "\n" : ""} placeholder="Model, material, capacity, logo, packaging, testing, and target delivery date..." /></Field>
+      <Field home={home} label="Tell us about your project" wide><textarea className="field full" name="Requirements" defaultValue={initialRequirements} placeholder="Model, material, capacity, logo, packaging, testing, and target delivery date..." /></Field>
       <button className="btn btn-primary" type="submit" disabled={status === "submitting"}>
         {status === "submitting" ? "Sending..." : home ? "Submit inquiry" : "Submit Now"}
       </button>

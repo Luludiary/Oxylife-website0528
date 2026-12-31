@@ -1,6 +1,6 @@
 import { stories } from "../project-stories/stories";
 import Link from "next/link";
-import { QuoteForm } from "../components/QuoteForm";
+import { InquirySection } from "../components/InquirySection";
 import "./reference-layout.css";
 
 export const metadata = {
@@ -157,7 +157,7 @@ export default function Page() {
               <h3>Hydro Dipping</h3>
             </article>
             <article className="design-oem-odm-finish">
-              <a href="/images/finish-soft-touch-coating.png" target="_blank" rel="noopener" aria-label="Enlarge Soft-Touch Coating sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-soft-touch-coating.png" alt="Soft-Touch Coating sample on a bottle" loading="lazy" /></a>
+              <a href="/images/finish-rhinestone-decoration.png" target="_blank" rel="noopener" aria-label="Enlarge Soft-Touch Coating sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-rhinestone-decoration.png" alt="Soft-Touch Coating sample on a bottle" loading="lazy" /></a>
               <h3>Soft-Touch Coating</h3>
             </article>
             <article className="design-oem-odm-finish">
@@ -173,7 +173,7 @@ export default function Page() {
               <h3>Rubber Coating</h3>
             </article>
             <article className="design-oem-odm-finish">
-              <a href="/images/finish-rhinestone-decoration.png" target="_blank" rel="noopener" aria-label="Enlarge Rhinestone sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-rhinestone-decoration.png" alt="Rhinestone sample on a bottle" loading="lazy" /></a>
+              <a href="/images/finish-soft-touch-coating.png" target="_blank" rel="noopener" aria-label="Enlarge Rhinestone sample on a bottle" className="design-oem-odm-photo design-oem-odm-loaded"><img src="/images/finish-soft-touch-coating.png" alt="Rhinestone sample on a bottle" loading="lazy" /></a>
               <h3>Rhinestone</h3>
             </article>
             <article className="design-oem-odm-finish">
@@ -366,19 +366,11 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section className="design-oem-odm-section design-oem-odm-quote" id="quote">
-        <div className="design-oem-odm-wrap design-oem-odm-split">
-          <div>
-            <div className="design-oem-odm-tag">
-              START YOUR PROJECT
-            </div>
-            <h2>Let’s build your next drinkware collection.</h2><p>Tell us what you want to create. Share your target quantity, market and customization requirements so we can recommend a suitable development path.</p><p><strong>Existing model or a new concept?</strong><br />Both are welcome.</p><p><a href="mailto:shservice@oxylifediary.com">shservice@oxylifediary.com</a></p>
-          </div>
-          <div className="quote-panel">
-            <h2>Request a Quote</h2><QuoteForm />
-          </div>
-        </div>
-      </section>
+      <InquirySection id="quote" eyebrow="Start your project" title="Let’s build your next drinkware collection.">
+        <p>Tell us what you want to create. Share your target quantity, market and customization requirements so we can recommend a suitable development path.</p>
+        <p><strong>Existing model or a new concept?</strong><br />Both are welcome.</p>
+        <a className="od-quote-link" href="mailto:shservice@oxylifediary.com">shservice@oxylifediary.com</a>
+      </InquirySection>
     </main>
   );
 }

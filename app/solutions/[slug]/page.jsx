@@ -1,10 +1,45 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { solutions } from '../data';
+import { IndustrySolution } from '../IndustrySolution';
+import industryPages from '../industry-pages.json';
 import '../solutions.css';
-export function generateStaticParams(){return solutions.map(s=>({slug:s.slug}))}
-export async function generateMetadata({params}){const {slug}=await params;const s=solutions.find(s=>s.slug===slug);return s?{title:s.label+' Drinkware Solutions',description:s.intro,alternates:{canonical:'/solutions/'+s.slug}}:{title:'Solution not found'}}
-export default async function SolutionDetail({params}){const {slug}=await params;const s=solutions.find(s=>s.slug===slug);if(!s)notFound();return <main className="solutions-page sol-detail"><nav className="sol-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/solutions">Solutions</Link><span>/</span><span>{s.label}</span></nav>
+function findIndustry(slug) {
+  return Object.hasOwn(industryPages, slug) ? industryPages[slug] : undefined;
+}
+
+export function generateStaticParams() {
+  const slugs = new Set([...solutions.map(({ slug }) => slug), ...Object.keys(industryPages)]);
+  return [...slugs].map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const industry = findIndustry(slug);
+  if (industry) {
+    const { title, description, canonical } = industry.seo;
+    const { src, width, height, alt } = industry.hero;
+    return {
+      title: { absolute: title },
+      description,
+      alternates: { canonical },
+      openGraph: { title, description, url: canonical, type: "website", siteName: "OxyDiary", images: [{ url: src, width, height, alt }] },
+      twitter: { card: "summary_large_image", title, description, images: [src] },
+    };
+  }
+  const solution = solutions.find((item) => item.slug === slug);
+  return solution
+    ? { title: solution.label + " Drinkware Solutions", description: solution.intro, alternates: { canonical: "/solutions/" + slug } }
+    : { title: "Solution not found" };
+}
+
+export default async function SolutionDetail({ params }) {
+  const { slug } = await params;
+  const industry = findIndustry(slug);
+  if (industry) return <IndustrySolution page={industry} />;
+  const s = solutions.find((item) => item.slug === slug);
+  if (!s) notFound();
+  return <main className="solutions-page sol-detail"><nav className="sol-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/solutions">Solutions</Link><span>/</span><span>{s.label}</span></nav>
 <section className="sol-hero"><div><p className="sol-eyebrow">{s.label}</p><h1>{s.title}</h1><p>{s.intro}</p><Link className="sol-button" href="/contact">Discuss your project</Link> <a href="#solution-process" className="sol-text-link">Explore the approach</a></div><img src={s.image} alt={s.alt} fetchPriority="high"/></section><div id="solution-process" className="sol-detail-body">
 <h2>Plan your {s.label.toLowerCase()} project.</h2>
 <div className="solution-steps">{s.sections.map(([title,body],i)=>

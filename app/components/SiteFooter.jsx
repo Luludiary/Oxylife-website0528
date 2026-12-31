@@ -9,10 +9,11 @@ export function SiteFooter() {
         <div>
           <div className="brand">
             <Image
-              src="/images/logo.png"
+              src="/images/oxydiary-wordmark.png"
               alt="OxyDiary"
-              width={580}
-              height={175}
+              width={740}
+              height={166}
+              unoptimized
             />
             <span>CUSTOM DRINKWARE MANUFACTURER</span>
           </div>

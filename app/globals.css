@@ -5906,3 +5906,16 @@ textarea.field {
   width: 82%;
   height: 85%;
 }
+
+/* Keep the supplied transparent cover at its approved visual size. */
+.coffee-product-page[data-product-sku="CF261001"] .product-main-image img.is-hero-cover {
+  width: 65%;
+  height: 82%;
+  mix-blend-mode: normal;
+}
+@media (max-width: 700px) {
+  .coffee-product-page[data-product-sku="CF261001"] .product-main-image img.is-hero-cover {
+    width: 85%;
+    height: 86%;
+  }
+}

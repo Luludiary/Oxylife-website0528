@@ -7,7 +7,7 @@ export function CoffeeHighlights({item}) {
       {item.capacities && <div><dt>Capacity</dt><dd>{item.capacities}</dd></div>}
       {item.summaryRows.filter(([label]) => ["Material","Temperature retention","Insulation","MOQ"].includes(label)).map(([key,value]) => <div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}
     </dl>
-    <p>Custom Options: Logo, Box, Color, Accessories</p><h2>Highlights</h2><div>{labels.map((label,index)=><span key={label}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true"><circle cx="12" cy="12" r="10"/>{index === 1 ? <path d="m7 12 3 3 7-7"/> : index === 3 ? <path d="M12 5v14M5 12h14m-12-5 14 14M5 19 19 5"/> : <path d="M7 7h10v11H7zM6 5h12M17 9h3v6h-3"/>}</svg>{label}</span>)}</div></div>;
+    <p>Custom Options: {item.customOptionsSummary || "Logo, Box, Color, Accessories"}</p><h2>Highlights</h2><div>{labels.map((label,index)=><span key={label}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true"><circle cx="12" cy="12" r="10"/>{index === 1 ? <path d="m7 12 3 3 7-7"/> : index === 3 ? <path d="M12 5v14M5 12h14m-12-5 14 14M5 19 19 5"/> : <path d="M7 7h10v11H7zM6 5h12M17 9h3v6h-3"/>}</svg>{label}</span>)}</div></div>;
 }
 export function CoffeeEditorial({item,images}) {
  const flip=item.sku === "CF261003";

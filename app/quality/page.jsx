@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { QuoteForm } from "../components/QuoteForm";
+import { InquirySection } from "../components/InquirySection";
 import "./reference-layout.css";
 
 export const metadata = {
@@ -344,33 +344,21 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="request" className="design-quality-section design-quality-quote design-quality-request">
-        <div className="design-quality-wrap">
-          <div className="design-quality-split">
-            <div>
-              <div className="design-quality-tag">
-                REQUEST DOCUMENTS
-              </div>
-              <h2>Let’s confirm the quality requirements for your product.</h2><p>Share your model, quantity, destination and required test scope. We can discuss relevant documentation and the inspection plan before approval.</p>
-              <div className="design-quality-checks">
-                <div className="design-quality-check">
-                  <strong>Product evidence</strong><span>SKU-specific reports</span>
-                </div>
-                <div className="design-quality-check">
-                  <strong>Inspection planning</strong><span>Methods &amp; acceptance criteria</span>
-                </div>
-                <div className="design-quality-check">
-                  <strong>Independent testing</strong><span>Scope, timing &amp; cost</span>
-                </div>
-              </div>
-              <a className="design-quality-textlink" href="#request">Contact our team</a>
-            </div>
-            <div className="quote-panel">
-              <h2>Request a Quote</h2><QuoteForm />
-            </div>
-          </div>
+      <InquirySection id="request" eyebrow="Request documents" title="Let’s confirm the quality requirements for your product.">
+        <p>Share your model, quantity, destination and required test scope. We can discuss relevant documentation and the inspection plan before approval.</p>
+      <div className="design-quality-checks">
+        <div className="design-quality-check">
+          <strong>Product evidence</strong><span>SKU-specific reports</span>
         </div>
-      </section>
+        <div className="design-quality-check">
+          <strong>Inspection planning</strong><span>Methods &amp; acceptance criteria</span>
+        </div>
+        <div className="design-quality-check">
+          <strong>Independent testing</strong><span>Scope, timing &amp; cost</span>
+        </div>
+      </div>
+        <a className="od-quote-link" href="#request">Contact our team</a>
+      </InquirySection>
     </main>
   );
 }

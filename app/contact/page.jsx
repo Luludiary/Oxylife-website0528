@@ -1,4 +1,5 @@
-import { QuoteForm } from "../components/QuoteForm";
+import { InquirySection } from "../components/InquirySection";
+import { industryLinks } from "../solutions/industry-links";
 
 export const metadata = {
   title: "Contact",
@@ -7,31 +8,29 @@ export const metadata = {
 };
 
 export default async function ContactPage({ searchParams }) {
-  const { model } = await searchParams;
+  const { model, industry } = await searchParams;
+  const selectedIndustry = industryLinks.find(({ key }) => key === industry)?.label ?? "";
   const selected = typeof model === "string" ? model.slice(0, 140) : "";
   return (
     <main className="contact-page">
-      <div className="contact-layout">
-        <section>
-          <p className="eyebrow">Request a quote</p>
-          <h1>Tell Us What You Want to Manufacture</h1>
-          <p>
-            Share your product category, target quantity, customization
-            requirements, and destination market. Our export team will reply
-            within 24 hours.
-          </p>
-          <img src="/images/contact-team-photo.png" alt="OxyDiary export sales team" />
-          <h3>Export Sales Team</h3>
-            <p style={{ marginTop: 12 }}><a href="https://wa.me/8615102106279">WhatsApp +86 15102106279</a></p>
-            <p><a href="mailto:shservice@oxylifediary.com">shservice@oxylifediary.com</a></p>
-            <p>Address: 181 Yingbin Ave, Xiangzhu Town, Yongkang, Zhejiang 321313, P.R.China</p>
-            <p>Response time: within 24 hours on business days.</p>
-        </section>
-        <section className="contact-form">
-          <h2>Request a quote</h2>
-          <QuoteForm model={selected} key={selected} />
-        </section>
-      </div>
+      <InquirySection id="contact-quote" eyebrow="Request a quote" title="Tell Us What You Want to Manufacture" headingLevel="h1"
+        model={selected} industry={selectedIndustry}>
+        <p>Share your product category, target quantity, customization requirements, and destination market. Our export team will reply within 24 hours.</p>
+        <div className="od-quote-links">
+          <a className="od-quote-link" href="https://wa.me/8615102106279">WhatsApp</a>
+          <a className="od-quote-link" href="mailto:shservice@oxylifediary.com">Email our team</a>
+        </div>
+      </InquirySection>
+      <section className="inquiry-contact-details" aria-labelledby="export-sales-title">
+        <img src="/images/contact-team-photo.png" alt="OxyDiary export sales team" loading="lazy" />
+        <div>
+          <h2 id="export-sales-title">Export Sales Team</h2>
+          <p><a href="https://wa.me/8615102106279">WhatsApp +86 15102106279</a></p>
+          <p><a href="mailto:shservice@oxylifediary.com">shservice@oxylifediary.com</a></p>
+          <p>Address: 181 Yingbin Ave, Xiangzhu Town, Yongkang, Zhejiang 321313, P.R.China</p>
+          <p>Response time: within 24 hours on business days.</p>
+        </div>
+      </section>
       <details className="office-map">
         <summary>View location on Google Maps</summary>
         <div className="contact-map">

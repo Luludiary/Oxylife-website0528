@@ -1,0 +1,193 @@
+.section {
+  --work-ink: #10334e;
+  --work-accent: #46685e;
+  --work-muted: #526b73;
+  --work-rule: #9caea9;
+  padding-block: 64px;
+  scroll-margin-top: 96px;
+  background: #f8f6f1;
+  color: var(--work-ink);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 586fr) minmax(0, 630fr);
+  grid-template-areas: "roles heading" "roles process";
+  align-items: start;
+  width: min(1280px, 89%);
+  margin-inline: auto;
+  gap: 26px 64px;
+}
+
+.heading { grid-area: heading; }
+.section .eyebrow {
+  margin-bottom: 10px;
+  color: var(--work-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.section .heading h2 {
+  font-size: clamp(30px, 3.1vw, 44px);
+  line-height: 1.16;
+  scroll-margin-top: 96px;
+}
+.roles {
+  grid-area: roles;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.role {
+  display: block;
+  min-width: 0;
+}
+.section .role img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.caption {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.role:is(:hover, :focus-visible) .caption { text-decoration: underline; }
+
+.process { grid-area: process; }
+.section .stage h3 {
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+.timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.timeline::before {
+  position: absolute;
+  top: 4px;
+  right: calc(25% - 5px);
+  left: 5px;
+  height: 1px;
+  background: var(--work-rule);
+  content: "";
+}
+.timeline li {
+  position: relative;
+  padding: 17px 8px 0 0;
+  font-size: 14px;
+}
+.timeline li::before {
+  position: absolute;
+  top: 0;
+  left: 1px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--work-accent);
+  content: "";
+}
+.timeline strong {
+  display: block;
+  margin-top: 5px;
+  color: var(--work-accent);
+  font-size: 16px;
+}
+.shipping {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 16px 0 0;
+  color: var(--work-muted);
+  font-size: 14px;
+}
+.shipping div {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.shipping div + div::before { margin-right: 4px; content: "·"; }
+.shipping dd { margin: 0; }
+.section .approval {
+  margin: 22px 0 24px;
+  padding: 9px 0;
+  border-block: 1px solid #cbd5d0;
+  color: var(--work-accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+.section .cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 24px;
+  padding: 8px 16px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--work-ink);
+  font-size: 15px;
+  font-weight: 700;
+}
+.section .cta:hover { background: #e8eeeb; }
+.section .note {
+  margin-top: 12px;
+  color: var(--work-muted);
+  font-size: 12px;
+}
+.section a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (max-width: 1070px) {
+  .grid { column-gap: 32px; }
+  .caption, .timeline li { font-size: 12px; }
+  .timeline strong { font-size: 14px; }
+}
+@media (max-width: 680px) {
+  .section { padding-block: 32px 38px; }
+  .grid {
+    width: calc(100% - 40px);
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "roles" "process";
+    gap: 24px;
+  }
+  .section .heading h2 { font-size: clamp(32px, 9.7vw, 38px); }
+  .roles { gap: 18px 12px; }
+  .caption { margin-top: 8px; }
+  .section .stage h3 { margin-bottom: 16px; }
+  .timeline { display: block; }
+  .timeline::before {
+    top: 8px;
+    right: auto;
+    bottom: 24px;
+    left: 4px;
+    width: 1px;
+    height: auto;
+  }
+  .timeline li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 0 12px 18px;
+    font-size: 14px;
+  }
+  .timeline li::before { top: 8px; }
+  .timeline strong { margin: 0; }
+  .shipping {
+    display: grid;
+    margin-top: 6px;
+  }
+  .shipping div { justify-content: space-between; }
+  .shipping div + div::before { content: none; }
+  .shipping dd { color: var(--work-accent); font-weight: 700; }
+}

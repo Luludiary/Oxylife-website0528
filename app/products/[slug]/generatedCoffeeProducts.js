@@ -383,9 +383,9 @@ export const generatedCoffeeProducts = {
     "seoTitle": "450ml Handled Coffee Mug | Custom Wholesale | Oxylife Diary",
     "metaDescription": "450 ml powder-coated coffee mug with large handle, flip-top PS lid and 304 stainless steel inner wall. Custom branding and wholesale orders from 200 pcs.",
     "heroSubtitle": "A 450 ml stainless steel mug with a roomy handle and flip-top drinking lid, designed for everyday coffee, private-label collections and corporate gifts.",
-    "image": "/images/products/cf261001/cf261001-450ml-oxydiary-silver-logo-cutout.png",
+    "image": "/images/products/cf261001/cf261001-450ml-sage-coffee-mug-cover.png",
     "gallery": [
-      "/images/products/cf261001/cf261001-450ml-oxydiary-silver-logo-cutout.png",
+      "/images/products/cf261001/cf261001-450ml-sage-coffee-mug-cover.png",
       "/images/products/cf261001/cf261001-flip-top-direct-sip-lid-cutout.png",
       "/images/products/cf261001/cf261001-powder-coated-mug-base-cutout.png",
       "/images/products/cf261001/cf261001-wide-mouth-stainless-steel-mug-cutout.png",
@@ -538,7 +538,7 @@ export const generatedCoffeeProducts = {
     ],
     "customizationText": "Create a cohesive 420 ml tumbler program with custom logos, artwork, powder-coat color selection and gift-box packaging. The supplied factory sheet lists laser engraving, screen printing, 3D printing and 5D printing as supported decoration methods. Final technique selection depends on artwork coverage, ink requirements, minimum quantity and sample approval.",
     "heroGallery": [
-      "/images/products/cf261001/cf261001-450ml-oxydiary-silver-logo-cutout.png",
+      "/images/products/cf261001/cf261001-450ml-sage-coffee-mug-cover.png",
       "/images/products/cf261001/cf261001-flip-top-direct-sip-lid-cutout.png",
       "/images/products/cf261001/cf261001-powder-coated-mug-base-cutout.png",
       "/images/products/cf261001/cf261001-wide-mouth-stainless-steel-mug-cutout.png",
@@ -635,9 +635,9 @@ export const generatedCoffeeProducts = {
         "alt": "SUS 304 marking inside the stainless steel liner",
         "caption": "304 stainless steel inner wall, as specified in the product sheet."
       },
-      "/images/products/cf261001/cf261001-450ml-oxydiary-silver-logo-cutout.png": {
-        "filename": "cf261001-450ml-oxydiary-silver-logo-cutout.png",
-        "src": "/images/products/cf261001/cf261001-450ml-oxydiary-silver-logo-cutout.png",
+      "/images/products/cf261001/cf261001-450ml-sage-coffee-mug-cover.png": {
+        "filename": "cf261001-450ml-sage-coffee-mug-cover.png",
+        "src": "/images/products/cf261001/cf261001-450ml-sage-coffee-mug-cover.png",
         "alt": "Sage green 450 ml handled coffee mug with silver OxyDiary logo and flip-top lid",
         "caption": "450 ml capacity with a powder-coated finish and large handle."
       }

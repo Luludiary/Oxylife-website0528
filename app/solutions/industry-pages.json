@@ -1,0 +1,1026 @@
+{
+  "coffee-dessert": {
+    "key": "coffee",
+    "label": "Coffee & Dessert",
+    "eyebrow": "CUSTOM DRINKWARE FOR COFFEE, TEA & DESSERT BRANDS",
+    "title": "Make your café part of every day.",
+    "intro": "We design and manufacture custom reusable coffee cups, insulated tumblers and glass drinkware for independent cafés, coffee chains, tea bars and dessert shops. Together, we can turn your signature colors, menu and store identity into merchandise your customers will want to take home.",
+    "hero": {
+      "src": "/images/solutions/coffee/hero.webp",
+      "alt": "A sage dual-drink tumbler and pink flower-cap glass bear cup on a softly lit café counter, an illustrative merchandise concept.",
+      "width": 1536,
+      "height": 1024
+    },
+    "opportunityTitle": "Your signature coffee, beyond the counter.",
+    "opportunityIntro": "A beautifully designed cup can be more than a takeaway container. It gives your customers a little piece of your café to keep, and gives you a new product range to sell alongside your drinks, coffee beans and desserts.",
+    "benefits": [
+      {
+        "title": "A cup worth keeping",
+        "text": "Bring your visual identity into the everyday coffee ritual with a distinctive shape, a thoughtful finish and colors that feel unmistakably yours."
+      },
+      {
+        "title": "Something new each season",
+        "text": "Develop a mother's day edit, a summer iced coffee collection or a festive gift set that complements your menu and gives regulars something new to discover."
+      },
+      {
+        "title": "More reasons to return",
+        "text": "Pair reusable cups with a loyalty program, coffee subscription or signature drink launch. A thoughtful collection gives customers a reason to browse your merchandise again."
+      }
+    ],
+    "stories": [
+      {
+        "title": "The everyday coffee ritual",
+        "text": "Build a core collection around useful coffee sizes and familiar lid styles. We can coordinate a soft neutral palette with a subtle engraved or printed brand mark and individual boxes for your coffee bar.",
+        "image": {
+          "src": "/images/solutions/coffee/story-1.webp",
+          "alt": "Cream flip-top coffee tumbler and lavender mini coffee cup beside café customers in soft window light.",
+          "width": 1448,
+          "height": 1086
+        }
+      },
+      {
+        "title": "A limited edition worth collecting",
+        "text": "Give a spring menu, shop anniversary or festive dessert launch its own collectible. We can explore character-shaped glass, frosted glass artwork and packaging concepts using your own visual identity. Availability and production requirements depend on the design.",
+        "image": {
+          "src": "/images/solutions/coffee/story-2.webp",
+          "alt": "Pink flower-cap glass bear and frosted glass tumbler with bamboo lid displayed in a bakery window, a seasonal concept.",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    ],
+    "productsTitle": "Start with a shape that suits your menu.",
+    "productsIntro": "Explore four of our existing product ranges, from compact hot coffee cups to reusable cold drinkware for café retail and gift collections.",
+    "products": [
+      {
+        "name": "420ml Dual-Drink Insulated Tumbler",
+        "sku": "CF261002",
+        "href": "/products/custom-20oz-stainless-steel-coffee-tumbler",
+        "image": {
+          "src": "/images/solutions/coffee/product-1.webp",
+          "alt": "Sage green 420ml insulated tumbler with matching straw and separate direct-sip opening.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A compact steel tumbler for branded iced drinks and everyday café merchandise, with both straw and direct-sip options."
+      },
+      {
+        "name": "360ml Flip-Top Coffee Tumbler",
+        "sku": "CF261003",
+        "href": "/products/12oz-stainless-steel-coffee-cup-3668",
+        "image": {
+          "src": "/images/solutions/coffee/product-2.webp",
+          "alt": "Cream 360ml insulated coffee tumbler with flip-top lid and textured chevron silicone grip sleeve.",
+          "width": 1500,
+          "height": 1500
+        },
+        "why": "A classic coffee-on-the-go format with a textured silicone sleeve, suitable for roasters, cafés and coffee subscription gift bundles."
+      },
+      {
+        "name": "Mini Insulated Coffee Cups",
+        "sku": "CF261004",
+        "href": "/products/mini-insulated-coffee-cups-magnetic-lid",
+        "image": {
+          "src": "/images/solutions/coffee/product-3.webp",
+          "alt": "Lavender mini insulated coffee cup with exposed steel rim and magnetic sliding lid.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "Available in 4, 6 and 8 oz formats, giving specialty cafés a coordinated collection for smaller coffee servings and gifts."
+      },
+      {
+        "name": "16oz / 20oz Frosted Glass Tumbler",
+        "href": "/products/16-20oz-frosted-glass-tumbler",
+        "image": {
+          "src": "/images/solutions/coffee/product-4.webp",
+          "alt": "16oz frosted can-shaped glass tumbler with natural bamboo lid, from the product specification image.",
+          "width": 550,
+          "height": 550
+        },
+        "why": "A matte-look high-borosilicate glass format for branded tea, iced coffee and seasonal dessert-shop collections; components confirmed by model."
+      }
+    ],
+    "procurementTitle": "A beautiful idea is only the beginning.",
+    "procurement": [
+      {
+        "concern": "Generic merchandise that feels forgettable",
+        "solution": "We start with your café's identity and menu, then recommend cup shapes, finishes and logo treatments that make sense for your customers. We can help you develop a coherent collection rather than simply adding a logo to unrelated products."
+      },
+      {
+        "concern": "Too much inventory in the wrong sizes",
+        "solution": "We help you choose a focused assortment based on your intended servings, display space and retail price point. Selected steel coffee models have minimum orders from 100 pieces; quantities, color splits and availability are confirmed for your project."
+      },
+      {
+        "concern": "Inconsistent finishing, lids or fragile glass",
+        "solution": "We agree the material, lid components, artwork and packaging against an approved sample. Our quality checks cover workmanship, assembly, visible finish and packaging. For glass projects, we review protective packing and the shipping plan before production."
+      }
+    ],
+    "customTitle": "Create a café collection, from sample to shelf.",
+    "customIntro": "We develop everyday café essentials and seasonal collectibles with your menu, colors and retail assortment in mind. Choose formats first, then refine decoration and packaging before sample approval.",
+    "customOptions": [
+      {
+        "title": "Your colors and artwork",
+        "text": "Choose a coordinated color palette, discreet logo placement or original seasonal artwork. We confirm feasible decoration methods against your selected model and artwork."
+      },
+      {
+        "title": "The right serving format",
+        "text": "Select your capacities, lid style and material first, so your collection fits how your customers actually drink and how your team presents merchandise."
+      },
+      {
+        "title": "Packaging and order planning",
+        "text": "Choose individual retail or gift packaging, discuss initial quantities and review the approved sample with us. Lead time and pricing depend on the specifications."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you manufacture reusable coffee cups with our café logo?",
+        "a": "Yes. We offer custom logos, colors, finishes and individual packaging on selected insulated stainless steel coffee cups and glass drinkware. Send your brand artwork, preferred products and estimated quantities, and we will recommend suitable decoration methods and confirm a sample."
+      },
+      {
+        "q": "What is the minimum order quantity for custom café merchandise?",
+        "a": "The MOQ depends on the model, decoration, color and packaging. For example, our 360ml flip-top coffee tumbler and mini insulated coffee cups list a 100-piece MOQ, while our 420ml dual-drink model lists 200 pieces. Contact us to confirm quantities for your assortment."
+      },
+      {
+        "q": "Which drinkware should a café or dessert chain choose for retail?",
+        "a": "Compact insulated cups work well for hot coffee merchandise, and dual-drink steel tumblers or frosted glass can complement iced coffee, tea and dessert menus. We recommend starting with a few serving sizes and a recognizable color palette, then extending the range with seasonal designs."
+      },
+      {
+        "q": "Can we develop seasonal or character-shaped glass cups for our dessert shop?",
+        "a": "We can discuss custom glass drinkware concepts, brand artwork and packaging for seasonal collections or an original shop character. For a new shape or component, we first review the design, feasibility, sample requirements, MOQ and protective packaging. Final specifications depend on the approved project."
+      }
+    ],
+    "quoteTitle": "Let’s create your signature cup.",
+    "quoteCopy": "Tell us about your café, your best-loved drinks, desired cup sizes, artwork, estimated quantity and launch date. We’ll help you choose the right starting point.",
+    "proof": {
+      "title": "See our SPACE BEANS project",
+      "url": "/project-stories/space-beans",
+      "summary": "One café identity, three coordinated tumbler colors."
+    },
+    "seo": {
+      "title": "Custom Coffee Shop Cups & Café Merchandise | OxyDiary",
+      "description": "Source custom reusable coffee cups, insulated tumblers and glass drinkware for cafés, roasters, tea and dessert shops. Develop a branded collection with OxyDiary.",
+      "canonical": "/solutions/coffee-dessert",
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://oxylifediary.com/solutions/coffee-dessert#webpage",
+            "url": "https://oxylifediary.com/solutions/coffee-dessert",
+            "name": "Custom Coffee Shop Cups & Café Merchandise | OxyDiary",
+            "description": "Source custom reusable coffee cups, insulated tumblers and glass drinkware for cafés, roasters, tea and dessert shops. Develop a branded collection with OxyDiary.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "url": "https://oxylifediary.com/",
+              "name": "OxyDiary"
+            },
+            "breadcrumb": {
+              "@id": "https://oxylifediary.com/solutions/coffee-dessert#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://oxylifediary.com/solutions/coffee-dessert#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://oxylifediary.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://oxylifediary.com/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Coffee & Dessert",
+                "item": "https://oxylifediary.com/solutions/coffee-dessert"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "fitness-wellness": {
+    "key": "fitness",
+    "label": "Fitness & Wellness",
+    "eyebrow": "CUSTOM DRINKWARE FOR FITNESS & WELLNESS",
+    "title": "Make everyday hydration part of your brand.",
+    "intro": "We develop custom insulated sports bottles and shakers for gyms, fitness studios, activewear labels and wellness brands. Build a hydration collection your customers reach for before, during and after training, with a coordinated color palette, logo and packaging.",
+    "hero": {
+      "src": "/images/solutions/fitness/hero.webp",
+      "alt": "Two insulated sports bottles on a light oak bench in a sunlit fitness studio",
+      "width": 1448,
+      "height": 1086
+    },
+    "opportunityTitle": "From the studio to everyday life",
+    "opportunityIntro": "We help you turn practical hydration into merchandise that fits your identity. Whether you're opening a new studio, introducing a seasonal activewear collection or building a nutrition range, a considered bottle adds something useful to the experience.",
+    "benefits": [
+      {
+        "title": "Create a sense of belonging",
+        "text": "Offer members a bottle with your studio identity, a recognizable colorway and a practical format that travels with them beyond each class."
+      },
+      {
+        "title": "Extend your activewear collection",
+        "text": "Match powder-coated bottle colors to your seasonal apparel palette, helping create a cohesive accessory assortment for retail displays and online launches."
+      },
+      {
+        "title": "Make milestones worth carrying",
+        "text": "Build a member welcome kit, team challenge gift or race-day merchandise program around a useful item customers can bring to their next workout."
+      }
+    ],
+    "stories": [
+      {
+        "title": "A recognizable essential between every set",
+        "text": "A compact push-button sports bottle can sit naturally alongside everyday training gear. Pair a signature studio color with a textured grip and practical lid for a member-retail product that feels at home in the studio.",
+        "image": {
+          "src": "/images/solutions/fitness/story-1.webp",
+          "alt": "Gray sports bottle with yellow silicone grip on a wood bench beside a resting athlete in a light-filled studio",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "A thoughtful welcome to better routines",
+        "text": "For a nutrition launch or member welcome kit, a measured-mixing steel shaker can complement a sample sachet and towel. We can discuss coordinated finishes, artwork and retail packaging for this illustrative concept.",
+        "image": {
+          "src": "/images/solutions/fitness/story-2.webp",
+          "alt": "Blue insulated shaker with yellow flip cap next to a plain starter-kit box, sachet and folded towel on a wooden counter",
+          "width": 1536,
+          "height": 1024
+        }
+      }
+    ],
+    "productsTitle": "Find a format for every training day",
+    "productsIntro": "Choose from four complementary stainless steel formats, from everyday studio hydration to extended training sessions and measured nutrition mixing.",
+    "products": [
+      {
+        "name": "46 oz Carry-Handle Sports Bottle",
+        "sku": "SP261208",
+        "href": "/products/46oz-insulated-carry-handle-sports-bottle-sp261208",
+        "image": {
+          "src": "/images/solutions/fitness/product-1.webp",
+          "alt": "Forest green 46 oz sports bottle with black rectangular handle, yellow lid ring and stainless steel bands",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "Large 1.36 L capacity, fixed handle and two-piece screw lid suit endurance teams and strength-training merchandise."
+      },
+      {
+        "name": "20 oz Two-Part Lid Water Bottle",
+        "sku": "WB261207",
+        "href": "/products/20oz-two-part-lid-insulated-water-bottle-wb261207",
+        "image": {
+          "src": "/images/solutions/fitness/product-2.webp",
+          "alt": "Slim mint green 600 ml bottle with blue tapered lid and aqua wrist loop",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A slim 600 ml everyday bottle with a narrow drinking neck, wider refill opening and soft wrist loop for wellness collections."
+      },
+      {
+        "name": "24 oz Insulated Shaker Bottle",
+        "sku": "SP261202",
+        "href": "/products/24oz-insulated-stainless-steel-shaker-bottle-sp261202",
+        "image": {
+          "src": "/images/solutions/fitness/product-3.webp",
+          "alt": "Blue insulated stainless steel shaker with yellow flip cap and integrated blue carry loop",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "An insulated shaker with internal ounce and milliliter markings, a mixing ball and locking cap for sports nutrition ranges."
+      },
+      {
+        "name": "580 ml Silicone-Grip Sports Bottle",
+        "sku": "SP261211",
+        "href": "/products/580ml-silicone-grip-sports-bottle-sp261211",
+        "image": {
+          "src": "/images/solutions/fitness/product-4.webp",
+          "alt": "Slim gray sports bottle with ribbed yellow silicone grip, charcoal lid and folded yellow handle",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A compact format with a contoured grip, covered push-button spout and folding carry loop for group training and studio classes."
+      }
+    ],
+    "procurementTitle": "Remove the guesswork from purchasing hydration",
+    "procurement": [
+      {
+        "concern": "The wrong lid for the workout",
+        "solution": "We help you compare carry loops, ribbed grips, covered push-button spouts and locking shaker closures by activity. Choose a compact model for short studio sessions or a high-capacity bottle for training days, then check the fit and operation with a sample."
+      },
+      {
+        "concern": "An ordinary-looking bottle range",
+        "solution": "We work with your brand palette and logo to coordinate body colors, finish, graphics and packaging. Choose artwork that complements each silhouette, and approve the sample appearance before placing your bulk order rather than relying on a flat artwork mockup alone."
+      },
+      {
+        "concern": "Too many variants, uneven stock",
+        "solution": "We help you start with the formats your members actually need, compare the minimum order requirements and plan a focused launch assortment. Keep your approved specifications for repeat orders, and confirm availability, timing and any component changes when reordering."
+      }
+    ],
+    "customTitle": "Build your own fitness hydration collection",
+    "customIntro": "We coordinate the drinking system, body color, logo and packaging around where and how your customers train. Start with the models that fit your program, then approve the details.",
+    "customOptions": [
+      {
+        "title": "Coordinated body colors",
+        "text": "Select your brand's preferred colors and surface finish. We confirm available component combinations and color matching for your chosen models."
+      },
+      {
+        "title": "Artwork with purpose",
+        "text": "Choose logo placement and suitable decoration methods for each bottle. We review artwork against the surface, shape and intended branding area."
+      },
+      {
+        "title": "Packaging and replenishment",
+        "text": "Plan retail boxes, program packs and replenishment from approved specifications. We confirm carton quantities, availability and production timing for your order."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you manufacture custom water bottles with our gym logo and brand colors?",
+        "a": "Yes. We offer custom logo placement, body colors, surface finishes and packaging on selected models. Send your artwork, desired palette, target quantity and intended use. We review model compatibility and suitable decoration methods, then confirm the sample and quotation requirements."
+      },
+      {
+        "q": "Which sports bottle is best suited to a fitness studio or a long training session?",
+        "a": "For studio classes, consider the 580 ml SP261211 with a contoured grip and covered push-button spout. For longer training sessions, SP261208 holds approximately 1.36 L and has a wide refill opening. The right choice depends on the activity, carrying preference and refill access."
+      },
+      {
+        "q": "What is the minimum order quantity for a custom gym bottle or shaker?",
+        "a": "Our current listed MOQ is 100 pieces for the SP261202 insulated shaker, and 200 pieces for the SP261208, SP261211 and WB261207. Artwork, color, finish and packaging may affect the applicable minimum. We confirm the actual order requirements before quoting."
+      },
+      {
+        "q": "Can we order samples and replenish the same bottle for ongoing member retail?",
+        "a": "We can discuss a sample to review the lid, finish and logo before production. For repeat orders, keep the approved model, color and artwork specifications. We check component availability and production scheduling for each replenishment order so your next quotation reflects current conditions."
+      }
+    ],
+    "quoteTitle": "Create the bottle your members will carry.",
+    "quoteCopy": "Tell us about your activity, your brand colors, preferred bottle size, order quantity and launch date. We'll help you choose a fitting format.",
+    "seo": {
+      "title": "Custom Sports Bottles & Shakers for Fitness Brands | OxyDiary",
+      "description": "Create custom insulated sports water bottles and shakers for gyms, fitness studios and wellness brands. Explore private-label options, MOQ and packaging.",
+      "canonical": "/solutions/fitness-wellness",
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://oxylifediary.com/solutions/fitness-wellness#webpage",
+            "url": "https://oxylifediary.com/solutions/fitness-wellness",
+            "name": "Custom Sports Bottles & Shakers for Fitness Brands | OxyDiary",
+            "description": "Create custom insulated sports water bottles and shakers for gyms, fitness studios and wellness brands. Explore private-label options, MOQ and packaging.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "url": "https://oxylifediary.com/",
+              "name": "OxyDiary"
+            },
+            "breadcrumb": {
+              "@id": "https://oxylifediary.com/solutions/fitness-wellness#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://oxylifediary.com/solutions/fitness-wellness#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://oxylifediary.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://oxylifediary.com/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Fitness & Wellness",
+                "item": "https://oxylifediary.com/solutions/fitness-wellness"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "drinkware-lifestyle": {
+    "key": "lifestyle",
+    "label": "Drinkware & Lifestyle",
+    "eyebrow": "CUSTOM DRINKWARE FOR LIFESTYLE BRANDS",
+    "title": "A collection worth coming back for",
+    "intro": "We help independent lifestyle retailers, apparel brands and drinkware labels turn everyday hydration into a distinctive retail collection. Start with one recognizable tumbler, build a coordinated palette and add thoughtful details your customers will want to carry, display and discover again each season.",
+    "hero": {
+      "src": "/images/solutions/lifestyle/hero.webp",
+      "alt": "A dusty pink slim-handle tumbler, ivory and coral dual-drink tumbler, and sage espresso mug on a quiet lifestyle boutique shelf.",
+      "width": 1448,
+      "height": 1086
+    },
+    "opportunityTitle": "Make drinkware part of your brand language",
+    "opportunityIntro": "A cup can be more than an add-on at checkout. It can echo a seasonal clothing collection, introduce an accessible gift at a new price point, or become the signature item that ties a whole range together.",
+    "benefits": [
+      {
+        "title": "A recognizable collection",
+        "text": "We bring your color direction into everyday pieces with a coherent silhouette, palette and finish, so your drinkware looks like it belongs in your store."
+      },
+      {
+        "title": "Seasonal reasons to return",
+        "text": "Build a core range, then introduce a limited colorway or surface treatment for new seasons, campaign imagery and fresh merchandising stories."
+      },
+      {
+        "title": "A more considered basket",
+        "text": "Coordinate drinkware with apparel, bags, stationery or home accessories to create complementary products customers can discover together, rather than a generic add-on."
+      }
+    ],
+    "stories": [
+      {
+        "title": "Extend fashion beyond the wardrobe",
+        "text": "A denim-look tumbler can bring the texture of a workwear collection into a daily accessory. Pair it with coordinating bags or clothing and a discreet brand mark for a capsule that feels intentional.",
+        "image": {
+          "src": "/images/solutions/lifestyle/story-1.webp",
+          "alt": "A designer examining denim fabric at a daylight-filled studio table beside a blue denim-finish tumbler.",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Create a color-led seasonal edit",
+        "text": "Balance a soft pink core item with a pearlescent statement piece. A coordinated color palette and simple retail packaging can give a limited collection its own identity without needing a completely new silhouette.",
+        "image": {
+          "src": "/images/solutions/lifestyle/story-2.webp",
+          "alt": "Pearlescent lavender-to-mint tumbler and dusty pink slim-handle tumbler beside a plain ivory gift-box concept and color samples.",
+          "width": 1536,
+          "height": 1024
+        }
+      }
+    ],
+    "productsTitle": "Four silhouettes to build a range around",
+    "productsIntro": "From quiet everyday color to a premium textured finish, these models offer different visual stories while retaining a practical retail purpose.",
+    "products": [
+      {
+        "name": "32 oz Slim-Handle Straw Tumbler",
+        "sku": "TB261202",
+        "href": "/products/32oz-slim-handle-straw-tumbler-tb261202",
+        "image": {
+          "src": "/images/solutions/lifestyle/product-1.webp",
+          "alt": "Dusty pink insulated 32 oz tumbler with slim rectangular handle, clear ribbed lid and pink straight straw.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A clean front and slim handle leave room for a subtle brand mark, with a generous format for desk hydration."
+      },
+      {
+        "name": "900 ml Dual-Drink Tumbler",
+        "sku": "TB261203",
+        "href": "/products/900ml-dual-drink-open-handle-tumbler-tb261203",
+        "image": {
+          "src": "/images/solutions/lifestyle/product-2.webp",
+          "alt": "Ivory 900 ml insulated tumbler with coral collar and open-ended side handle, cream lid and clear straw cover.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A two-tone profile and distinctive coral open-ended handle offer a strong anchor for a coordinated lifestyle assortment."
+      },
+      {
+        "name": "20 oz Denim-Finish Dual-Drink Tumbler",
+        "sku": "TB261204",
+        "href": "/products/20oz-denim-finish-dual-drink-tumbler-tb261204",
+        "image": {
+          "src": "/images/solutions/lifestyle/product-3.webp",
+          "alt": "Denim-blue 20 oz insulated tumbler with woven-look powder coating, navy loop handle and clear dual-drink lid.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "The denim-look powder coating connects naturally to apparel and workwear capsules, with a more compact 20 oz format."
+      },
+      {
+        "name": "40 oz Pearlescent Ombré Travel Tumbler",
+        "sku": "TB261208",
+        "href": "/products/40oz-pearlescent-ombre-travel-tumbler-tb261208",
+        "image": {
+          "src": "/images/solutions/lifestyle/product-4.webp",
+          "alt": "Lavender-to-mint pearlescent 40 oz tumbler with a soft-tipped metal straw and matching two-tone handle.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "The pearlescent color transition offers a statement piece for seasonal merchandising, paired with a soft-tipped removable metal straw."
+      }
+    ],
+    "procurementTitle": "Beautiful samples are only the beginning",
+    "procurement": [
+      {
+        "concern": "How do we stand out without starting from scratch?",
+        "solution": "We begin with an existing silhouette that suits your audience, then discuss body color, artwork, finish and packaging. This allows you to explore a differentiated collection without assuming a custom mold is necessary for every new idea."
+      },
+      {
+        "concern": "What if the first launch is too large?",
+        "solution": "We compare minimum quantities by model before you commit. Depending on the design, you can test an appropriate starting quantity, review your sales and customer feedback, and decide which colorways deserve a larger reorder."
+      },
+      {
+        "concern": "Will the next batch look like the first?",
+        "solution": "We establish the approved sample, artwork position, finish and packaging details before production. Our quality process checks surface finish and color consistency; confirm the same specifications with us before every reorder, particularly when components or materials change."
+      }
+    ],
+    "customTitle": "From design direction to shelf-ready details",
+    "customIntro": "Build around an existing silhouette with a distinctive palette and finish. We coordinate decoration and packaging, confirm compatible hardware, and review a sample before your range goes into production.",
+    "customOptions": [
+      {
+        "title": "Color and surface",
+        "text": "Share your reference palette or Pantone target. We discuss suitable body-color and finish options, keeping existing component compatibility in mind."
+      },
+      {
+        "title": "Your own artwork",
+        "text": "We review logo size, placement and suitable decoration methods for the chosen surface. Confirm an artwork proof before approving the sample."
+      },
+      {
+        "title": "Retail-ready presentation",
+        "text": "Coordinate a gift box or custom retail packaging with your range. We confirm artwork, dimensions, quantities and final packaging requirements before production."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I develop private-label drinkware for my lifestyle store?",
+        "a": "Yes. We work with private-label drinkware brands, apparel businesses, independent retailers and importers. Choose a production-ready model and develop a palette, logo, artwork or individual box around that silhouette. We confirm which options are available for your selected cup and quantity."
+      },
+      {
+        "q": "What is the minimum order for custom tumblers?",
+        "a": "Minimum order quantities vary by product and customization. The listed minimum is 200 pieces for TB261202, TB261203 and TB261208, and 500 pieces for TB261204. Share your colorway split, desired finish and packaging; we will confirm the applicable minimum before quoting."
+      },
+      {
+        "q": "Can you match our apparel or brand colors?",
+        "a": "We offer custom body colors and a range of surface treatments, and can review Pantone targets or physical color references. Existing lid, handle and straw combinations must be compatible with the selected cup. Approve a physical sample where color and finish are critical to your collection."
+      },
+      {
+        "q": "Can I reorder a successful colorway after a seasonal launch?",
+        "a": "We can discuss repeat production around an approved sample and retained design specifications. Share the previous model, color, artwork and projected reorder volume. Component availability, finish and scheduling are confirmed with us for each new batch, so plan replenishment before your core stock runs low."
+      }
+    ],
+    "quoteTitle": "Bring your next collection into focus.",
+    "quoteCopy": "Tell us your audience, target retail positioning, palette, preferred models and starting quantity. We will help shape a drinkware range around your brand.",
+    "seo": {
+      "title": "Custom Drinkware for Lifestyle & Private Label Brands | OxyDiary",
+      "description": "Develop private-label drinkware collections with OxyDiary: insulated tumblers, coordinated colors, textured finishes, custom artwork and retail packaging.",
+      "canonical": "/solutions/drinkware-lifestyle",
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://oxylifediary.com/solutions/drinkware-lifestyle#webpage",
+            "url": "https://oxylifediary.com/solutions/drinkware-lifestyle",
+            "name": "Custom Drinkware for Lifestyle & Private Label Brands | OxyDiary",
+            "description": "Develop private-label drinkware collections with OxyDiary: insulated tumblers, coordinated colors, textured finishes, custom artwork and retail packaging.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "url": "https://oxylifediary.com/",
+              "name": "OxyDiary"
+            },
+            "breadcrumb": {
+              "@id": "https://oxylifediary.com/solutions/drinkware-lifestyle#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://oxylifediary.com/solutions/drinkware-lifestyle#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://oxylifediary.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://oxylifediary.com/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Drinkware & Lifestyle",
+                "item": "https://oxylifediary.com/solutions/drinkware-lifestyle"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "corporate-gifts": {
+    "key": "gifting",
+    "label": "Corporate Gifting",
+    "eyebrow": "CUSTOM DRINKWARE FOR CORPORATE GIFTS & PROMOTIONS",
+    "title": "Gifts they’ll reach for long after the occasion.",
+    "intro": "We make custom insulated drinkware for employee welcome kits, client appreciation, conferences and promotional programs. We start with how your recipients will use their gift, coordinating the drinkware, logo and packaging to create something worth keeping.",
+    "hero": {
+      "src": "/images/solutions/gifting/hero.webp",
+      "alt": "Matte black carry bottle and cork-base handled coffee mug in a minimal kraft gift presentation on a naturally lit wooden desk.",
+      "width": 1448,
+      "height": 1086
+    },
+    "opportunityTitle": "A thoughtful gift becomes part of someone’s day.",
+    "opportunityIntro": "Whether you’re planning a company milestone or sourcing recurring gifts for multiple brands, we help you turn an everyday object into a memorable part of the experience, with a design that makes sense beyond the handover.",
+    "benefits": [
+      {
+        "title": "A place in the routine",
+        "text": "A comfortable mug at the desk or a practical bottle in the commute gives recipients a reason to reach for their gift again."
+      },
+      {
+        "title": "A gift worth keeping",
+        "text": "Thoughtful color, a distinctive shape and restrained logo placement elevate a useful product into a gift that feels personal rather than disposable."
+      },
+      {
+        "title": "A program you can repeat",
+        "text": "Build your core gifting range around selected models and approved artwork, then adapt the palette or message for the next occasion."
+      }
+    ],
+    "stories": [
+      {
+        "title": "A welcome gift for every working day",
+        "text": "For new hires or team milestones, consider a neutral-toned tumbler with a small engraved logo and a simple welcome message. Choose a finish that complements your workplace identity and an everyday format that fits the desk.",
+        "image": {
+          "src": "/images/solutions/gifting/story-1.webp",
+          "alt": "Cream waisted tumbler beside a person working at a naturally lit studio desk.",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "A fresh direction for event gifting",
+        "text": "Give conferences, client events or seasonal campaigns a distinctive color signature. Pair an existing bottle silhouette with coordinated packaging and a personalized insert, and review the complete presentation before approving production.",
+        "image": {
+          "src": "/images/solutions/gifting/story-2.webp",
+          "alt": "A staff member placing a green and aqua insulated bottle beside an open, fitted kraft gift box in daylight.",
+          "width": 1536,
+          "height": 1024
+        }
+      }
+    ],
+    "productsTitle": "Four gifts for four everyday moments.",
+    "productsIntro": "We’ve selected practical, distinctive shapes for different recipients, from understated employee desk gifts to a reusable bottle for a traveling team.",
+    "products": [
+      {
+        "name": "Slanted-Handle Insulated Bottle · 16/20 oz",
+        "sku": "CF261006",
+        "href": "/products/insulated-bottle-slanted-carry-handle",
+        "image": {
+          "src": "/images/solutions/gifting/product-1.webp",
+          "alt": "Matte black straight-sided insulated bottle with integrated slanted rectangular carry handle.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "The slim profile, screw-on lid and integrated handle work well for commuter kits and practical client appreciation gifts."
+      },
+      {
+        "name": "Cork-Base Insulated Coffee Mug · 12 oz",
+        "sku": "CF261007",
+        "href": "/products/12oz-cork-base-insulated-coffee-mug",
+        "image": {
+          "src": "/images/solutions/gifting/product-2.webp",
+          "alt": "Black stainless steel coffee mug with clear sliding lid, rectangular handle and contrasting natural cork base.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A natural cork base, side handle and clear sliding lid bring a distinctive material contrast to desk-focused welcome gifts."
+      },
+      {
+        "name": "Waisted Insulated Tumbler · 20 oz",
+        "sku": "CF261009",
+        "href": "/products/20oz-waisted-insulated-tumbler",
+        "image": {
+          "src": "/images/solutions/gifting/product-3.webp",
+          "alt": "Cream waisted insulated stainless steel tumbler with a clear hinged-flap lid and tapered base.",
+          "width": 1024,
+          "height": 1536
+        },
+        "why": "Its sculpted, handle-free shape and hinged-flap lid suit modern office merchandise and restrained branding for senior client gifts."
+      },
+      {
+        "name": "Color-Block Insulated Bottle · 500 ml",
+        "sku": "WB261206",
+        "href": "/products/500ml-color-block-insulated-water-bottle-wb261206",
+        "image": {
+          "src": "/images/solutions/gifting/product-4.webp",
+          "alt": "Rounded pistachio-green insulated steel bottle with a contrasting shallow aqua screw cap.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "The compact 500 ml format and contrasting cap offer a distinctive starting point for color-coordinated promotional or event gifts."
+      }
+    ],
+    "procurementTitle": "Make the details work, not just the deadline.",
+    "procurement": [
+      {
+        "concern": "Premium feel, sensible unit budget",
+        "solution": "We help you compare existing cup and bottle formats against the occasion, quantity and budget per recipient. Coordinate a practical finish, subtle logo and an appropriate box rather than spending on unnecessary extras."
+      },
+      {
+        "concern": "Brand consistency across gift variants",
+        "solution": "We review the artwork size, placement, finish and color references against the selected model. Confirm the sample before production, and record separate quantities for each department, event or client artwork to support consistent execution."
+      },
+      {
+        "concern": "An arrival date you cannot miss",
+        "solution": "We plan backward from the required delivery date, covering product availability, artwork, samples, packing and transport. Tell us the destination and distribution plan upfront so we can assess the feasible schedule before you commit."
+      }
+    ],
+    "customTitle": "Plan the gift from the inside out.",
+    "customIntro": "We bring the product, logo and presentation together in one agreed specification. Share the event date, recipient profile and packaging format so we can work backward from your delivery requirements.",
+    "customOptions": [
+      {
+        "title": "Logo & artwork",
+        "text": "Share vector artwork, desired position and size. We’ll assess suitable methods, such as laser engraving or printing, against the chosen finish."
+      },
+      {
+        "title": "Color & material",
+        "text": "Choose from existing model colors or discuss custom matching. We confirm compatible finish, components and artwork with your approved sample."
+      },
+      {
+        "title": "Packaging & packing",
+        "text": "Discuss individual boxes, presentation inserts and artwork. Tell us how the gifts will be distributed so we can plan packaging and quantities together."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the minimum order quantity for custom corporate drinkware?",
+        "a": "MOQ depends on the model and customization. Our Slanted-Handle Bottle CF261006 and Cork-Base Mug CF261007 list a 100-piece minimum; CF261009 and WB261206 list 200 pieces. Share your quantity, artwork and packaging preference so we can confirm the applicable project MOQ."
+      },
+      {
+        "q": "Can you add a company logo, and should we choose engraving or printing?",
+        "a": "Yes. We offer logo customization, subject to the product and surface finish. Laser engraving can create a restrained metallic mark on compatible coated stainless steel; printing suits artwork requiring color. We review your vector file, preferred location and available area before the sample is approved."
+      },
+      {
+        "q": "Can corporate water bottles and tumblers come in personalized gift boxes?",
+        "a": "We can discuss custom individual boxes, printed artwork and fitted presentation formats alongside your drinkware order. Send your packaging reference, proposed message, artwork and distribution requirements. We confirm dimensions, material, assembly, MOQ and cost for the agreed product configuration."
+      },
+      {
+        "q": "How early should we order promotional drinkware for an event?",
+        "a": "Start with the date you need the gifts in hand, not simply the factory dispatch date. Share your destination, quantity and customization scope. We will assess stock, sample approval, production, packing and the transport option before confirming a workable timeline."
+      }
+    ],
+    "quoteTitle": "Let’s create a gift that belongs in their day.",
+    "quoteCopy": "Tell us the occasion, recipient profile, quantity, target budget, artwork, destination and arrival date. We’ll help you narrow the options.",
+    "proof": {
+      "title": "See our NOVA gift project",
+      "url": "/project-stories/nova-customer-gifts",
+      "summary": "Coordinated branded tumblers, printed gift boxes and referral cards."
+    },
+    "seo": {
+      "title": "Custom Corporate Drinkware & Promotional Gifts | OxyDiary",
+      "description": "Create custom branded insulated mugs, water bottles and tumblers for employee welcome kits, client gifts and events. Work directly with OxyDiary on logo, color and packaging.",
+      "canonical": "/solutions/corporate-gifts",
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://oxylifediary.com/solutions/corporate-gifts#webpage",
+            "url": "https://oxylifediary.com/solutions/corporate-gifts",
+            "name": "Custom Corporate Drinkware & Promotional Gifts | OxyDiary",
+            "description": "Create custom branded insulated mugs, water bottles and tumblers for employee welcome kits, client gifts and events. Work directly with OxyDiary on logo, color and packaging.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "url": "https://oxylifediary.com/",
+              "name": "OxyDiary"
+            },
+            "breadcrumb": {
+              "@id": "https://oxylifediary.com/solutions/corporate-gifts#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://oxylifediary.com/solutions/corporate-gifts#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://oxylifediary.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://oxylifediary.com/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Corporate Gifting & Promotions",
+                "item": "https://oxylifediary.com/solutions/corporate-gifts"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "travel-attractions": {
+    "key": "travel",
+    "label": "Travel & Attractions",
+    "eyebrow": "CUSTOM DRINKWARE FOR TRAVEL & ATTRACTIONS",
+    "title": "Bring a little of the journey home.",
+    "intro": "We create custom drinkware for museums, visitor centers, wildlife parks and destination retailers. From illustrated water bottles to insulated travel flasks and playful kids' cups, we help you turn the stories of your attraction into merchandise that visitors can use long after their visit.",
+    "hero": {
+      "src": "/images/solutions/travel/hero.webp",
+      "alt": "Navy insulated travel flask with a small mountain-themed print and striped mushroom-lid kids' tumbler in a daylit souvenir shop.",
+      "width": 1448,
+      "height": 1086
+    },
+    "opportunityTitle": "A souvenir worth taking everywhere",
+    "opportunityIntro": "A meaningful keepsake has a reason to come home with a visitor. We help you combine your destination's identity with practical drinkware formats, giving your shop a more distinctive collection for families, travelers and gift buyers.",
+    "benefits": [
+      {
+        "title": "Memories made tangible",
+        "text": "Turn local landscapes, flora, fauna or exhibition themes into original artwork that gives each bottle a recognizable sense of place."
+      },
+      {
+        "title": "Appeal across generations",
+        "text": "Build a family-friendly assortment around compact kids' bottles, colorful everyday water bottles and larger flasks for visitors planning a full day out."
+      },
+      {
+        "title": "Keep collections fresh",
+        "text": "Plan a core collection around familiar motifs, then introduce a seasonal palette or special exhibition design to give returning visitors something new to discover."
+      }
+    ],
+    "stories": [
+      {
+        "title": "A keepsake for the next adventure",
+        "text": "For park shops, resort boutiques and visitor centers, combine a practical travel flask with a compact illustrated bottle. A destination-inspired palette can connect the range while offering different capacities for different day trips.",
+        "image": {
+          "src": "/images/solutions/travel/story-1.webp",
+          "alt": "Navy travel flask and autumn artwork water bottle on a wooden picnic bench overlooking distant mountains in soft daylight.",
+          "width": 1500,
+          "height": 1000
+        }
+      },
+      {
+        "title": "A collection families can discover together",
+        "text": "For wildlife parks, museums and aquariums, pair existing playful lid designs with original artwork and coordinated colors. A thoughtfully planned assortment can make a shop feel like part of the experience, not an afterthought.",
+        "image": {
+          "src": "/images/solutions/travel/story-2.webp",
+          "alt": "A merchandiser reviewing color samples beside animal-cap and mushroom-lid kids' bottles and an illustrated stainless steel water bottle.",
+          "width": 1500,
+          "height": 1000
+        }
+      }
+    ],
+    "productsTitle": "An assortment for every kind of visitor",
+    "productsIntro": "Explore four existing insulated drinkware formats with different silhouettes, sizes and visual personalities for a curated destination gift shop.",
+    "products": [
+      {
+        "name": "1100 ml Travel Flask with Serving Cup & Spoon",
+        "sku": "TB261210",
+        "href": "/products/1100ml-travel-flask-with-serving-cup-and-spoon-tb261210",
+        "image": {
+          "src": "/images/solutions/travel/product-1.webp",
+          "alt": "Navy 1100 ml travel flask with serving-cup cap, handle and removable metal spoon.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "An insulated flask with a serving-cup cap and a side handle, designed for longer outdoor visits, picnics and sightseeing."
+      },
+      {
+        "name": "500 ml Paint-Splatter Insulated Bottle",
+        "sku": "WB261201",
+        "href": "/products/500ml-paint-splatter-insulated-water-bottle-wb261201",
+        "image": {
+          "src": "/images/solutions/travel/product-2.webp",
+          "alt": "Cream stainless steel water bottle with warm autumn paint-splatter artwork and marigold screw cap.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A compact, artwork-forward bottle with a screw cap and coordinated color, ideal for museum, gallery and seasonal merchandise collections."
+      },
+      {
+        "name": "300 ml Animal-Cap Kids' Bottle",
+        "sku": "KB261203",
+        "href": "/products/300ml-animal-cap-insulated-kids-water-bottle-kb261203",
+        "image": {
+          "src": "/images/solutions/travel/product-3.webp",
+          "alt": "Compact blue animal-cap insulated kids' bottle with sculpted silicone top and wrist loop.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "A sculpted animal cap, soft straw and wrist loop make this compact format an engaging choice for family and wildlife-themed shops."
+      },
+      {
+        "name": "450 ml Mushroom-Lid Kids' Tumbler",
+        "sku": "KB261207",
+        "href": "/products/450ml-mushroom-lid-kids-straw-tumbler-kb261207",
+        "image": {
+          "src": "/images/solutions/travel/product-4.webp",
+          "alt": "Navy and cream striped insulated kids' tumbler with a domed lid and yellow tethered straw plug.",
+          "width": 1152,
+          "height": 1152
+        },
+        "why": "Its distinctive domed lid and striped finish provide a playful collectible silhouette for nature-inspired gifts and children's merchandise collections."
+      }
+    ],
+    "procurementTitle": "Make every shelf and every season count",
+    "procurement": [
+      {
+        "concern": "Generic souvenirs are easy to overlook",
+        "solution": "We work with your destination's own artwork, colors and visual cues to create a collection that feels specific to your attraction. Our existing drinkware molds provide starting points for original decoration without requiring a new mold for every design."
+      },
+      {
+        "concern": "Seasonal demand is hard to predict",
+        "solution": "We can help you compare practical starting quantities by model, focus your first order on a few strong designs, and plan replenishment based on sell-through. We confirm production timing and shipping against your opening date or peak visitor season."
+      },
+      {
+        "concern": "Artwork, safety and quality need approval",
+        "solution": "We review your artwork and application method, confirm product specifications and packaging, and agree on an approved sample before bulk production. For children's merchandise, tell us the destination market and relevant testing requirements so we can address them in your quotation."
+      }
+    ],
+    "customTitle": "Build your destination's signature collection",
+    "customIntro": "We turn authorized destination artwork, venue colors and visitor needs into a coordinated range. Confirm the underlying models, artwork, packaging and order plan before production.",
+    "customOptions": [
+      {
+        "title": "Location-inspired artwork",
+        "text": "Bring your own authorized illustrations, attraction marks or color palette. We review the best suitable decoration method for each selected surface and design."
+      },
+      {
+        "title": "Coordinated retail packaging",
+        "text": "Develop a box around your approved artwork or a visitor story. Confirm barcode, labeling, material and shelf-ready presentation requirements with us."
+      },
+      {
+        "title": "Seasonal range planning",
+        "text": "Select a practical base assortment, agree on approved samples and plan reorder timing around your sales period. Model availability and quantities are confirmed individually."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you make custom souvenir water bottles for museums and visitor centers?",
+        "a": "Yes. We supply existing stainless steel drinkware models and can review custom body colors, artwork, logos and packaging for your souvenir range. Share your audience, venue theme, quantities and design files so we can recommend suitable models and decoration options."
+      },
+      {
+        "q": "Can we use our zoo mascot, exhibition artwork or attraction logo?",
+        "a": "Yes, for artwork and brand elements you own or have permission to reproduce. We review the artwork, placement, finish and technical feasibility with you, then use an approved sample as the reference for production. New sculpted shapes may require separate development."
+      },
+      {
+        "q": "What is the minimum order for custom attraction drinkware?",
+        "a": "The four recommended models on this page each list a 200-piece MOQ. Artwork, color combinations, packaging and quantities may change the configuration-specific requirements, so we confirm whether a mixed-design assortment is feasible before finalizing your quotation."
+      },
+      {
+        "q": "How can we prepare a souvenir collection in time for peak season?",
+        "a": "Send your desired delivery date, shipping destination, product models, quantities, artwork and packaging requirements as early as possible. We work with you to establish the sample approval and production schedule, then confirm shipping arrangements; timing depends on the approved order configuration."
+      }
+    ],
+    "quoteTitle": "Create your destination's next signature keepsake.",
+    "quoteCopy": "Tell us your attraction, target visitors, product ideas, required delivery date and artwork. We'll help you put together a collection to review.",
+    "seo": {
+      "title": "Custom Souvenir Drinkware for Attractions | OxyDiary",
+      "description": "Create custom souvenir water bottles, insulated travel flasks and kids' tumblers for museum shops, visitor centers, wildlife parks and destination retailers.",
+      "canonical": "/solutions/travel-attractions",
+      "jsonLd": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://oxylifediary.com/solutions/travel-attractions#webpage",
+            "url": "https://oxylifediary.com/solutions/travel-attractions",
+            "name": "Custom Souvenir Drinkware for Attractions | OxyDiary",
+            "description": "Create custom souvenir water bottles, insulated travel flasks and kids' tumblers for museum shops, visitor centers, wildlife parks and destination retailers.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "url": "https://oxylifediary.com/",
+              "name": "OxyDiary"
+            },
+            "breadcrumb": {
+              "@id": "https://oxylifediary.com/solutions/travel-attractions#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://oxylifediary.com/solutions/travel-attractions#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://oxylifediary.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://oxylifediary.com/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Travel & Attractions",
+                "item": "https://oxylifediary.com/solutions/travel-attractions"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
